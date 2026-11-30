@@ -1,6 +1,6 @@
 # aiweb01 部署（公司手冊「範本 A：純靜態網頁」）
 # 推送到 main 後，由 aiweb01 的 Shell Runner 把網站放到 /srv/www/case-repo/，網址為 https://aiweb01.honchuan.com.tw/case-repo/
-# 與範本的差異：複製檔案時排除 .git、tools 與本檔案（範本是整個資料夾直接複製，會把完整 git 歷史也放進網站）。
+# 與範本的差異：複製檔案時排除 .git、tools、/comics（漫畫製作用的腳本與草稿，網站用的圖在 assets/comics）與本檔案（範本是整個資料夾直接複製，會把完整 git 歷史也放進網站）。
 stages:
   - build
   - deploy
@@ -33,7 +33,7 @@ deploy:
       elif [ -d build ]; then SRC=build
       else SRC=.
       fi
-    - rsync -a --exclude='.git' --exclude='tools' --exclude='.gitlab-ci.yml' "$SRC"/ "$RELEASE_DIR"/
+    - rsync -a --exclude='.git' --exclude='tools' --exclude='/comics' --exclude='.gitlab-ci.yml' "$SRC"/ "$RELEASE_DIR"/
     - ln -sfn "$RELEASE_DIR" "${DEPLOY_ROOT}/${PROJECT_NAME}/current"
     - |
       cd "${DEPLOY_ROOT}/${PROJECT_NAME}/releases" && \

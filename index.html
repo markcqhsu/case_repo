@@ -581,6 +581,20 @@ if (!IS_INTRANET) {
   }
   .highlights .field { margin-bottom: 18px; }
 
+  /* 情境漫畫：手機一欄、桌機兩欄 */
+  .comic { margin-bottom: 32px; }
+  .comic-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .comic-panel { margin: 0; border: 2px solid var(--text); border-radius: 8px; overflow: hidden; background: var(--bg, #fff); }
+  .comic-panel .comic-img { position: relative; aspect-ratio: 3 / 2; background: var(--accent-soft); }
+  .comic-panel img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .comic-num {
+    position: absolute; top: 8px; left: 8px; width: 28px; height: 28px; border-radius: 50%;
+    background: #e88a2e; color: #fff; font-weight: 800; font-size: 15px;
+    display: flex; align-items: center; justify-content: center; border: 2px solid var(--text);
+  }
+  .comic-panel figcaption { padding: 10px 12px; font-size: var(--fs-base); line-height: 1.6; border-top: 2px solid var(--text); }
+  @media (min-width: 720px) { .comic-grid { grid-template-columns: 1fr 1fr; } }
+
   .field-group + .field-group { border-top: 1px solid var(--border); padding-top: 30px; }
   .field-group { margin-bottom: 8px; }
   .field { margin-bottom: 28px; }
@@ -1141,6 +1155,7 @@ const FIELD_LABELS = {
   tools: { zh: '使用工具', 'zh-CN': '使用工具', en: 'Tools Used' },
   results: { zh: '執行成果', 'zh-CN': '执行成果', en: 'Results' },
   value: { zh: '產生價值', 'zh-CN': '产生价值', en: 'Value Created' },
+  comic: { zh: '情境漫畫', 'zh-CN': '情境漫画', en: 'Scenario Comic' },
   extensions: { zh: '可複製與延伸應用', 'zh-CN': '可拷贝与延伸应用', en: 'Reusable & Extended Applications' },
   limitations: { zh: '使用限制與注意事項', 'zh-CN': '使用限制与注意事项', en: 'Limitations & Notes' },
   success_key: { zh: '成功關鍵', 'zh-CN': '成功关键', en: 'Key to Success' },
@@ -1541,6 +1556,14 @@ function renderDetail(c) {
       + chipsField('keywords', lc.keywords),
   ].filter(Boolean);
 
+  // 情境漫畫：放在執行成果／價值後面；圖是共用的，說明文字只有繁體與簡體（沒有說明的語言不顯示）
+  const comicImgs = Array.isArray(c.comic) ? c.comic.filter(Boolean) : [];
+  const comicCaps = Array.isArray(lc.comic_captions) ? lc.comic_captions : [];
+  const comicHtml = (comicImgs.length && comicCaps.length) ? `
+    <section class="field comic"><h2 class="field-title">${escapeHtml(flabel('comic'))}</h2>
+      <ol class="comic-grid">${comicImgs.map((src, i) => `<li><figure class="comic-panel"><div class="comic-img"><img src="${escapeHtml(src)}" alt="${escapeHtml(comicCaps[i] || '')}" loading="lazy" decoding="async" width="1200" height="800" /><span class="comic-num" aria-hidden="true">${i + 1}</span></div><figcaption>${escapeHtml(comicCaps[i] || '')}</figcaption></figure></li>`).join('')}</ol>
+    </section>` : '';
+
   const title = escapeHtml(lc.title);
   content.innerHTML = `
     ${videoEmbeds.map(src => `<div class="video-embed"><iframe src="${src}" title="${title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`).join('')}
@@ -1557,6 +1580,7 @@ function renderDetail(c) {
     ${metaItems.length ? `<dl class="meta-grid">${metaItems.map(([label, v]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(v)}</dd></div>`).join('')}</dl>` : ''}
 
     ${highlights ? `<div class="highlights" role="region" aria-label="${escapeHtml(s.highlightsLabel)}">${highlights}</div>` : ''}
+    ${comicHtml}
     ${groups.map(g => `<div class="field-group">${g}</div>`).join('')}
   `;
 
