@@ -1,0 +1,45 @@
+{
+  "number": 63,
+  "id": "case-063",
+  "title": "紙本單據線上取號系統",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a general affairs office with a whiteboard on the wall covered in scribbled number-like marks and tally strokes (no readable writing). Xiao Li, in a teal work uniform and white safety helmet, stands in front of the whiteboard holding a paper payment form, scratching his head, while two other staff (clearly different people: one in a grey suit holding a suitcase, one in a navy polo) queue behind him looking puzzled. A few paper forms with crossed-out marks lie on a desk. Ping-zai is not in this panel. Mood: confusing, easy to duplicate or skip numbers, nothing recorded.",
+      "caption": "紙本單據的編號要跑去總務部白板登記，出差或新進同仁常搞混，還會自己亂編。"
+    },
+    {
+      "role": "想法",
+      "scene": "an office desk. Lao Chen, grey hair, round glasses, dark blue jacket, sits at a laptop and points at a clean web page showing four big colored buttons, each with a different simple document icon (payment, advance, expense proof, purchase request) and no readable text. Xiao Li stands beside him, interested. Ping-zai stands on the desk next to the laptop, pointing at the buttons. Mood: a simple idea, one website issues the numbers.",
+      "caption": "財務主管想到：做一個線上取號網站，由系統統一發號。"
+    },
+    {
+      "role": "做法",
+      "scene": "Xiao Li at his desk, away from the general affairs office, clicks one of the big document-type buttons on his laptop; a big round get-number button glows and a single ticket-like card slides out with grey bars and a small icon. A paper form with a blank number box sits beside the keyboard. Ping-zai sits on the desk pointing at the ticket card. Mood: one click, unique number, no walking over.",
+      "caption": "選好單據類型、點一下，就拿到不重複的號碼，不必再跑到總務部。"
+    },
+    {
+      "role": "記錄",
+      "scene": "a cloud icon above the laptop with a counter/key-box icon inside, and a dotted line leading down to a database page icon with rows of grey bars, a small person icon and a calendar icon on each row, plus a little circular-arrow retry icon. Xiao Li fills the number into a paper form with a pen. Ping-zai stands on the desk next to the laptop holding a tiny notebook prop. Mood: every number is recorded with who and when, automatically backed up.",
+      "caption": "系統自動記下是誰、哪天取的號，並同步到雲端資料庫備份，出錯時能追查。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li at his desk holds the paper form with a pen, signing it by hand, while a small hourglass icon floats above the laptop showing the number takes a few seconds to arrive. Lao Chen stands behind pointing at an empty lock-shaped placeholder icon by the website window, meaning login is not set up yet. A paper approval folder sits at the corner of the desk. Ping-zai sits on the desk, tapping the hourglass. Mood: honest limits, forms still filled by hand, a few seconds wait, no login yet.",
+      "caption": "系統只負責發號，表單仍要人工填寫與簽核；取號要等幾秒，也還沒有登入驗證。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright office during the day. Several staff (clearly different people: Xiao Li, a woman in a navy polo, a man in a grey suit with a suitcase) each use laptops or phones to get numbers, while the whiteboard in the background is empty and clean. Lao Chen smiles near the door giving a thumbs-up. Ping-zai stands on the front desk holding a small flag. Mood: calm and satisfied, in use since launch, no numbers shown.",
+      "caption": "2026 年 5 月上線至今，同仁點一下就能取號，每個號碼都能追溯到人和日期。"
+    }
+  ],
+  "notes": [
+    "這個網站運作時沒有用 AI（Claude 只用在協助開發與部署），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。",
+    "案例限制：取號要等數秒、系統只發號不處理簽核、尚未設登入驗證。這些要在第 5 格表現出來，不要畫成完美無缺。",
+    "白板、單據、號碼一律不要畫出可讀的文字或數字，只用色塊與灰色色條。",
+    "成果只寫到「各部門反饋大致良好」與可追溯，沒有量化效益，所以不畫節省時間的數字。",
+    "案例若已有封面圖或截圖，漫畫放在「執行成果、產生價值」後面，不取代它們。"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "number": 62,
+  "id": "case-062",
+  "title": "AI 一般物件圖片辨識系統",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a shipping and logistics office with a warehouse window behind. Xiao Li, in a teal work uniform and white safety helmet, sits at a desk with a stack of photos and delivery paperwork, looking at one photo through a magnifying glass, then typing into a spreadsheet by hand, with a few crumpled sheets nearby. The photos show abstract boxes and labels with only grey bars. Ping-zai is not in this panel. Mood: slow, repetitive visual checking, easy to miss things.",
+      "caption": "要判讀圖片裡的物件，只能一張一張人工查看，再手動整理成表格。"
+    },
+    {
+      "role": "想法",
+      "scene": "the same logistics office. Lao Chen, grey hair, round glasses, dark blue jacket, holds up a tablet showing an abstract photo icon being scanned by a glowing grid of small squares and bounding frames drawn around a few objects. Xiao Li leans in with wide eyes. Ping-zai stands on the desk next to the tablet, pointing at it like a guide. Mood: curiosity, trying an in-house image-recognition tool.",
+      "caption": "自己開發一套圖片辨識系統，把圖片丟進去，讓 AI 找出裡面的物件。"
+    },
+    {
+      "role": "做法",
+      "scene": "a computer monitor with a simple tool window: an upload area with an image icon on the left and, on the right, the same image with colored frames around a shipping label and a delivery note, each frame linked by a line to a small tag icon with grey bars. Xiao Li drags a photo into the upload area. Ping-zai sits on the monitor stand watching the frames appear. Mood: photo goes in, objects are picked out.",
+      "caption": "把出貨標籤、出貨單的照片放進系統，由 AI 辨識圖片中的內容。"
+    },
+    {
+      "role": "輸出",
+      "scene": "a laptop where the recognized items are arranged into a neat table with grey bars, and a spreadsheet file icon with a green arrow is exported beside it. Xiao Li clicks the export button; a printer in the background and a stack of delivery notes show the real documents involved. Ping-zai stands on the laptop palm rest holding a small spreadsheet prop. Mood: results turn into an Excel file automatically.",
+      "caption": "已能辨識出貨標籤與出貨單，並把結果匯出成 Excel 檔案。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a desk with a tablet showing the recognition result on one side and the original photo on the other; Xiao Li compares them closely with a pen in hand, ticking a checklist, with an orange warning mark beside a blurry, dim, angled photo on the side. A small icon set around the desk shows a light bulb, an angle arrow and a blocked-object icon, suggesting lighting, angle and occlusion matter. Lao Chen stands by and nods. Ping-zai holds a tiny magnifying glass over the result. Mood: careful, AI results must be verified by a person.",
+      "caption": "辨識結果可能受光線、角度、遮蔽影響，仍要由人對照原圖核對。"
+    },
+    {
+      "role": "現況",
+      "scene": "a bright office wall with a simple progress bar that is about one third filled, next to a few test-photo folders and a tablet running the tool. Xiao Li gives a modest thumbs-up. Lao Chen and a second colleague (clearly a different person, a woman with short black hair in a light-blue shirt) review the folders together. Ping-zai stands in front holding a small flag. Mood: encouraging but still early, testing continues; no numbers shown.",
+      "caption": "系統還在持續開發與測試，先累積辨識成功與失敗的紀錄，再評估後續用途。"
+    }
+  ],
+  "notes": [
+    "這個系統運作時確實用了 AI 影像辨識，所以說明文字可以寫 AI，但要同時畫出人工核對的情節。",
+    "案例狀態只有約三成進度，成果只寫到已能辨識出貨標籤與出貨單並匯出 Excel，漫畫不要畫成已全面上線或大幅節省人力。",
+    "標籤、出貨單、照片裡的客戶與單號都用灰色色條代替，不要出現真實客戶名稱或單據內容。",
+    "ChatGPT 容易讓辨識框裡出現文字，請提醒它只畫色塊、框線與圖示。",
+    "案例沒有封面圖時，漫畫放在「執行成果、產生價值」後面，作為補充說明。"
+  ]
+}

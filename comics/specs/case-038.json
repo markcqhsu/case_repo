@@ -1,0 +1,45 @@
+{
+  "number": 38,
+  "id": "case-038",
+  "title": "THC LINE Insight：LINE 群組訊息 AI 分析平台",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a factory control room and a sales office split in two halves, both people looking at phones full of overlapping chat bubbles. Xiao Li scrolls through an endless chat on his phone looking for an earlier report about a machine breakdown, while Lao Chen at a desk with a stack of paper and a laptop spreadsheet tries to count how many times it happened. Small Thai-style and English speech-bubble icons mix in a corner (no readable text). Ping-zai is not in this panel. Mood: reports are buried in chat history, hard to search and count.",
+      "caption": "設備異常、生產批次和專案進度都在 LINE 群組裡回報，訊息一多就被洗掉，想統計只能往回翻。"
+    },
+    {
+      "role": "想法",
+      "scene": "a factory floor corner: an operator (clearly different person, a man in a light blue work shirt and a cap) reports a machine problem on his phone in a group chat just like always. A small friendly robot-like account icon (a plain chat-bubble with a sparkle, not a character) joins the group on the phone. Xiao Li smiles. Ping-zai stands on a workbench pointing at the phone. Mood: nobody changes their habit, the account just listens in.",
+      "caption": "現場照舊在 LINE 群組回報，只要讓官方帳號加入群組，自動收下每一則訊息。"
+    },
+    {
+      "role": "AI 萃取",
+      "scene": "a diagram-like illustration in a server and desk setting: chat bubbles float into a funnel; an AI icon (a sparkle brain-like chip) turns them into neat cards of different shapes: a warning triangle card for an event, a box card for a production batch, a project flag card. Xiao Li watches on a laptop. Ping-zai sits near the funnel holding a sorting tray. Mood: messy talk becomes structured records. No readable text.",
+      "caption": "AI 依群組類型，把口語回報整理成異常事件、生產批次、專案進度等結構化資料。"
+    },
+    {
+      "role": "儀表板",
+      "scene": "a big wall dashboard showing a bar chart of equipment breakdown ranking, a Pareto chart with a curve, a timeline strip with colored segments, and a translated message card with a language-swap icon from a foreign language to Chinese. Lao Chen taps a card that opens the original chat bubble beside it. Xiao Li gives a thumbs-up. Ping-zai stands on the table pointing at the chart. Mood: from scrolling chat to looking at a dashboard, traceable to original messages. No numbers.",
+      "caption": "管理者改看儀表板，能看到排行、趨勢和時間軸；泰文、英文訊息也自動翻成中文，還能回看原始對話。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "an admin desk: Lao Chen reviews a review queue on a laptop where a few cards have an amber low-confidence badge and an edit pencil icon; he corrects one card. A lock icon with a group icon shows access by category, and a calendar with a dashed line before a start point shows that older messages before joining are not included. Ping-zai sits on the desk holding a small magnifying glass. Xiao Li watches. Mood: AI results with low confidence get human review, short vague reports can be misjudged, permissions are controlled.",
+      "caption": "AI 沒把握的判斷會進入人工審核，回報太簡略也可能判錯；加入前的舊訊息不會被分析。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright office: several people from different units (Xiao Li, Lao Chen, and two colleagues, clearly different people: a woman in a green plant uniform and a man in a white shirt with a tie) each hold phones in a group chat as usual, while a dashboard on the wall shows accumulated colored charts. A daily summary notification icon pops on Lao Chen's phone. Ping-zai stands on the table holding a small flag. Mood: keep the same habit, data accumulates automatically. No numbers.",
+      "caption": "同仁照原本方式回報，資料自動累積成可查詢的紀錄，管理者每天也會收到摘要推播。"
+    }
+  ],
+  "notes": [
+    "這個平台**運作時有用 AI**（Claude 依模板萃取、翻譯、摘要），所以 caption 可以寫「AI」。",
+    "限制：AI 判斷可能出錯、低信心要人工審核、只分析官方帳號加入後的訊息、群組訊息屬敏感資訊要控權限，第 5 格刻意畫出，不要畫成 AI 全自動且永遠正確。",
+    "LINE 群組畫面只用抽象聊天泡泡，不要出現可讀文字、真實姓名、機台編號或實際數字；不要畫出 LINE 的商標。",
+    "官方帳號只用泡泡加星星的圖示表示，不要畫成另一個吉祥物，以免和瓶仔混淆。",
+    "案例若已有封面圖或截圖，漫畫放在「執行成果、產生價值」後面，不取代它們。"
+  ]
+}

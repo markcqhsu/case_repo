@@ -1,0 +1,45 @@
+{
+  "number": 66,
+  "id": "case-066",
+  "title": "宏全技術處專案管理平台",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "an engineering department office with a meeting-room wall behind. Lao Chen, grey hair, round glasses, dark blue jacket, stands surrounded by piles of progress sheets, approval documents, investment report folders and photos on a long table, looking for one project's status with a puzzled face. Xiao Li, in a teal work uniform and white safety helmet, holds two different-looking spreadsheets, unsure which is the latest version. All papers show only grey bars. Ping-zai is not in this panel. Mood: scattered data across years and plants, hard to trace changes.",
+      "caption": "技術處的專案跨年度、跨工廠，資料散在進度表、簽呈和照片裡，難追查變化。"
+    },
+    {
+      "role": "首頁",
+      "scene": "Lao Chen sits at a large monitor showing a dashboard home page: a row of colored summary cards with simple icons (a clock for stale updates, a calendar for due soon, a flag for needs help, a bell for notices) and grey bars, no readable text. Xiao Li looks over his shoulder, interested. Ping-zai stands on the desk next to the monitor, pointing at the flag card. Mood: key management points visible at a glance.",
+      "caption": "首頁直接把久未更新、即將到期、需協助的專案挑出來。"
+    },
+    {
+      "role": "總帳與時間軸",
+      "scene": "a wide monitor split in two: on the left a project ledger as a table of grey bars with filter chips, and on the right one project page with a cover picture, a progress bar and a vertical lifecycle timeline whose nodes expand to show attached documents and photos as small icons. Xiao Li clicks one timeline node. Ping-zai sits on the monitor stand, watching. Mood: every progress update is a node with its documents, history is kept.",
+      "caption": "專案總帳可篩選，進去後用時間軸看歷次進度，附件跟著當次更新。"
+    },
+    {
+      "role": "文件辨識",
+      "scene": "a desk with a scanner. Xiao Li feeds a document and a spreadsheet into an upload area on the monitor; a preview table appears where several cells are highlighted yellow, next to each is a small original-document thumbnail and a confidence meter drawn as a half-filled bar. Ping-zai stands on the keyboard pointing at the highlighted cells. Lao Chen watches from the side. Mood: AI suggests field values, shown side by side with the original.",
+      "caption": "上傳文件後，AI 提出欄位建議，並排顯示原件、辨識值與來源，供逐欄核對。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Lao Chen and Xiao Li sit together, ticking chosen fields with checkboxes in the preview table and comparing them with the original paper in hand using a magnifying glass; a small orange caution icon marks one blurry scanned page. A small server-with-key icon on the side reminds that AI needs server-side setup. Ping-zai sits on the table holding a tiny stamp prop. Mood: confidence is not a guarantee, humans confirm before anything is saved.",
+      "caption": "信心分數不是保證，圖片或掃描件可能讀錯，勾選確認後才會建立或更新專案。"
+    },
+    {
+      "role": "現況",
+      "scene": "a meeting room where Lao Chen presents the dashboard on a wall display to Xiao Li and two managers (clearly different people, one in a grey suit, one in a light-blue shirt). A progress path on the wall shows a few finished steps with check marks and one open step with a question-mark icon for company-environment rollout. Ping-zai stands on the table holding a small flag. Mood: functions built and tested locally, company rollout and user acceptance still to confirm; no numbers.",
+      "caption": "主要功能已完成並通過本機測試；公司環境的部署與使用者驗收仍待確認。"
+    }
+  ],
+  "notes": [
+    "這個平台設計上有 AI 文件分析，所以說明文字可以寫 AI，但案例強調 AI 只提建議、人工勾選確認後才寫入。",
+    "案例限制：公司環境部署、真實資料與使用者驗收狀態尚待確認，第 6 格刻意畫出未完成步驟，不要畫成已全面上線。",
+    "儀表板、總帳、文件都只畫色塊與灰色色條，不要出現專案名稱、金額、日期或真實姓名。",
+    "案例沒有實際成效數據，不要暗示節省多少時間。",
+    "ChatGPT 容易把儀表板畫得太複雜，請維持簡單的卡片與時間軸。"
+  ]
+}

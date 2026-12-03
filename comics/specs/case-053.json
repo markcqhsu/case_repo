@@ -1,0 +1,45 @@
+{
+  "number": 53,
+  "id": "case-053",
+  "title": "SOP制度標準化：建立一致、可追溯的作業管理機制",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a busy office with several desks. Xiao Li holds three different paper documents with different layouts and asks a colleague (clearly a different person, yellow cardigan) who points at a fourth different version on a screen. Files are scattered in piles, some folders marked with mismatched colors. Lao Chen stands with a puzzled look, scratching his head. Ping-zai is not in this panel. Mood: everyone does the same job differently, versions are mixed up.",
+      "caption": "同一件工作每個人做法不同，文件格式和版本也不一致。"
+    },
+    {
+      "role": "想法",
+      "scene": "a meeting room whiteboard sketch of a circular lifecycle diagram with simple icons (pen, magnifier, stamp, book, check). Lao Chen draws on the whiteboard with a marker, Xiao Li takes notes, Ping-zai sits on the table pointing at the circle. Mood: a clear idea, manage SOPs through their whole lifecycle.",
+      "caption": "想法是把 SOP 從編寫、審查、發布到修訂，都放進同一套管理制度。"
+    },
+    {
+      "role": "做法一",
+      "scene": "a work floor interview. Xiao Li, holding a tablet, interviews an operator (clearly a different person, in a teal uniform) at a workstation while the operator demonstrates the real steps. A laptop on a cart shows a unified document template made of grey bars and a flow-chart sketch with handover nodes. Ping-zai stands on the cart watching. Mood: write down what is really done, not just what is assumed.",
+      "caption": "先到現場訪談實際作業，再用統一範本寫下步驟、權責和異常處理。"
+    },
+    {
+      "role": "做法二",
+      "scene": "a review room. A document with a stamp-like check icon is placed on a central tablet-style document platform that shows version blocks, a lock icon and a small history list made of grey bars. Xiao Li and a colleague (clearly a different person, in a blue shirt) review a printed draft with a pen and role-play a scenario. Ping-zai holds a small stamp. Lao Chen approves. Mood: review, test in practice, publish only the valid version.",
+      "caption": "文件經審查和情境演練後核准發布，集中管理有效版本。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a training room. Xiao Li demonstrates a task for trainees (clearly different people, mixed outfits) following a printed SOP card, while Lao Chen watches with a checklist and an old crossed-out version of a document sits in an archive box. A small AI assistant window on a laptop shows a draft with a question mark and Ping-zai holds a clipboard with a check box, reviewing it. Mood: AI drafts only help, people confirm, practice it for real.",
+      "caption": "AI 只是輔助草稿，仍須人工審查、實際演練，不能只有文件沒有落實。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright office wall with a simple progress board of colored sticky notes moving toward a finished column, no numbers. Xiao Li pins a note. Lao Chen and a colleague (clearly a different person) look at it. Ping-zai stands on the desk with a small flag. Mood: planned, a pilot is moving forward, expected gains still to be measured.",
+      "caption": "目前是導入規劃，先試行高頻流程，成效要之後量測才能確認。"
+    }
+  ],
+  "notes": [
+    "本案例是「導入規劃中」，提案草案，實際進度待確認，所以第 6 格只畫試行進度板，不暗示成效已達成。",
+    "AI 只用來整理草稿、檢查一致性與製作教材，且都要人工審查；第 5 格用來呈現這個限制。",
+    "文件、看板、範本一律用灰色色條與圖示，不要出現文字或編號；ChatGPT 容易自己寫字。",
+    "漫畫不要畫出「機密資料輸入未核准工具」的情境；AI 視窗只畫成抽象草稿。",
+    "案例若已有封面圖，漫畫放在「執行成果、產生價值」後面，不取代它。"
+  ]
+}

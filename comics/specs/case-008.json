@@ -1,0 +1,45 @@
+{
+  "number": 8,
+  "id": "linebot-push-query",
+  "title": "LINEBOT 應用 : 推播功能與資料即時查詢",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a quality assurance office where Xiao Li sits at a desk with a smartphone showing a busy group chat full of speech bubble shapes (no readable text), while typing reminders manually on a keyboard. Several phones on the desk blink with notification dots. Lao Chen is out of focus in the background, looking at a wall calendar. Ping-zai is not in this panel. Mood: overwhelmed by manual reminders and repeated questions.",
+      "caption": "品保單位要在 LINE 群組手動發提醒、回報，還要隨時回答班表、分機和異常排除的詢問。"
+    },
+    {
+      "role": "想法",
+      "scene": "an office where Xiao Li and Lao Chen look at a whiteboard sketch: a chat bubble icon on the left, linking to two branches, a clock-and-bell icon and a database cylinder icon. Ping-zai stands on the desk pointing at the whiteboard. Mood: an idea, one bot with two paths, push reminders and instant lookup.",
+      "caption": "規劃兩個做法：LINE Bot 搭配 n8n 主動推播，另一個搭配雲端資料庫即時查詢。"
+    },
+    {
+      "role": "做法",
+      "scene": "a close view of a phone held by a person in a group chat: bubbles with small bell and calendar icons arrive on schedule, one with a document attachment icon. Behind the phone, a monitor shows a workflow canvas of connected nodes with a clock node. Xiao Li smiles. Ping-zai sits beside the monitor, pointing at the clock node. Mood: automatic, on time.",
+      "caption": "n8n 依排程推播待辦、會議提醒與每日回報，輸入指定關鍵字也能查班表與分機。"
+    },
+    {
+      "role": "功能亮點",
+      "scene": "a factory floor: a clearly different person, a line operator in a grey uniform and cap, holds a phone showing a menu of four product-type icons (plastic cap, aluminium cap, claw cap, PET bottle) as tiles; below, a reply card with a picture thumbnail, a few grey bars and a lightbulb icon. Xiao Li stands beside him pointing. Ping-zai stands on a nearby machine base, watching. Mood: quick help on site.",
+      "caption": "現場人員用選單點產品類別，bot 結合 AI 查雲端資料庫，回覆可能原因、對策和參考圖片。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a meeting corner where Lao Chen and a clearly different person, a quality engineer in a white lab coat with glasses, review a checklist board with empty tick boxes and icons of a database cylinder, a clock and a wrench next to a phone showing a reply card. Xiao Li updates data on a laptop. Ping-zai sits on the table next to the checklist board, looking thoughtful. Mood: serious, bot suggestions are not the final answer.",
+      "caption": "資料庫要持續更新，規則要調整避免誤發，實際的異常排除仍要專業人員確認。"
+    },
+    {
+      "role": "成果",
+      "scene": "the QA office: Xiao Li relaxes with a cup of tea while the group chat on a monitor shows tidy bubbles with bell icons arriving by themselves, and a coworker in a green shirt, clearly a different person, smiles at his phone. Lao Chen gives a thumbs-up. Ping-zai sits on the desk, happily waving. Mood: calm, information reachable anytime.",
+      "caption": "目前已在品保群組實際使用，減少手動發訊息和逐一回覆，同仁隨時用 LINE 就能查到。"
+    }
+  ],
+  "notes": [
+    "案例方案二整合 LLM 語言模型，運作時有使用 AI，因此 ai_in_operation 為 true。方案一的 n8n 推播則沒有用 AI。",
+    "第 5 格呈現案例限制：資料庫要持續維護、觸發規則需調整、異常排除仍須專業人員確認。",
+    "案例目前是雛型，已在品保群組使用，成果沒有量化數字，caption 不放數字。",
+    "聊天畫面與選單請只用圖示和色塊，不要出現可讀文字或真實人名。",
+    "現場作業員與品保工程師是不同於主要角色的人物，請維持穿著區別。"
+  ]
+}

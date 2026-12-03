@@ -1,0 +1,45 @@
+{
+  "number": 35,
+  "id": "case-035",
+  "title": "跨國員工績效自評與多階主管評核 Web App",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "an HR office in a Southeast Asian factory site, with a world map on the wall and pins in several countries. Xiao Li sits among stacks of paper evaluation forms and a spreadsheet with mismatched weights, trying to match each person's different KPI items by hand. A colleague (clearly different person, a woman in a purple polo with a nametag showing only a grey bar) looks over with a puzzled face. Ping-zai is not in this panel. Mood: every employee has different KPIs and reviewers, hard to manage with a generic form.",
+      "caption": "各國廠區每位員工的 KPI 與評核主管都不同，用一般表單很難處理，也不是人人都有公司帳號。"
+    },
+    {
+      "role": "想法",
+      "scene": "same office. Lao Chen points at a laptop showing a spreadsheet icon connected by arrows to a web page icon, while Xiao Li nods. A small badge-and-key icon floats near, suggesting login by ID and PIN. Ping-zai sits on the desk watching with wide eyes. Mood: use the spreadsheet as a database and build a web page on top, no extra software cost.",
+      "caption": "想法是用 Google Sheets 當資料庫、做成網頁，員工憑工號和 PIN 就能登入，不必買額外軟體。"
+    },
+    {
+      "role": "自評",
+      "scene": "a factory break room: a production operator (clearly different person, a man in a light blue work shirt and a cap) holds a phone and logs in with an ID badge icon and a numeric keypad icon. The phone shows a two-page form: a list of KPI rows with sliders and weight bars, and a second page with a teamwork section. A small language switch icon with a globe sits in the corner. Ping-zai stands on the table beside the phone, pointing at the form. Mood: simple self-evaluation, in his own language.",
+      "caption": "員工用工號和 PIN 登入，在手機上分兩頁完成自評，介面支援多種語言。"
+    },
+    {
+      "role": "多階評核",
+      "scene": "a row of three reviewers at three desks connected by arrows like a relay: the first reviewer is a woman manager in a green blazer, the second is a man in a white shirt with glasses, the third is Lao Chen. Each desk has a small tablet with a checkmark icon; the next desk's tablet is dimmed until the previous one is done. Ping-zai stands by the arrows like a guide holding a baton. Mood: reviewers evaluate in order, later ones can see the earlier comments.",
+      "caption": "主管 1 到 3 依序評核，後面的主管可以看到員工自評與前面主管的分數與評語。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li at the laptop carefully checks a settings sheet while Lao Chen holds a checklist; icons show a padlock with a key (PIN is only light security), a calendar clock for quota limits, a weight bar that must reach full length, and a button with a loop arrow to redeploy after code changes. Ping-zai sits on the desk, holding a tiny padlock. Mood: needs setup checks, access limited to administrators, language wording reviewed by native speakers.",
+      "caption": "上線前要檢查權重合計、權限與部署，PIN 只是輕量登入，各國用語也要請當地人複核。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright meeting room with a world map on the wall; Xiao Li, Lao Chen and two HR colleagues (clearly different people, one woman in a purple polo and one man in a teal shirt) look at a laptop showing a neat results dashboard with bars and a check mark. Ping-zai stands on the table holding a small flag. Mood: a low-cost evaluation process that was tested and works, still being finalized. No numbers.",
+      "caption": "在不採購付費 HR 系統的情況下，完成可操作的測試版本，持續進行多語言與正式上線驗證。"
+    }
+  ],
+  "notes": [
+    "這個案例的考核系統**運作時沒有用 AI**（AI 只用在協助開發程式、翻譯與文件），所以說明文字不寫「AI」。",
+    "案例目前是「可操作測試版本」，還在進行驗證，第 6 格不要畫成已全面上線。",
+    "考核資料屬個人敏感資料，漫畫裡不要出現真實姓名、分數、國家名稱或公司名稱；表單全用色條與圖示。",
+    "第 4 格的三位主管要請 ChatGPT 畫成明顯不同的三個人，並與小李、老陳區分開。",
+    "案例若已有封面圖或截圖，漫畫放在「執行成果、產生價值」後面，不取代它們。"
+  ]
+}

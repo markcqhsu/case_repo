@@ -1,0 +1,44 @@
+{
+  "number": 50,
+  "id": "case-050",
+  "title": "生成式 AI 輔助 CPR／AED 緊急救護教育訓練",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a training room in a factory. A projected slide shows a static diagram with arrows and a stick-figure CPR sequence (grey lines only). Trainees (clearly different people in factory uniforms) look confused, some tilting heads. Xiao Li stands at the front as instructor with a pointer, trying to explain the timing and teamwork. Ping-zai is not in this panel. Mood: sequence and teamwork are hard to show with still pictures.",
+      "caption": "CPR 和 AED 是連續動作又要多人分工，只看文字和靜態圖片，很難想像真正的救援流程。"
+    },
+    {
+      "role": "想法",
+      "scene": "Xiao Li at a laptop in the safety office with a storyboard of chibi 3D scenes in small thumbnails: finding a person, calling for help, pressing the chest, using the AED, ambulance crew arriving. Ping-zai sits on the desk pointing at the storyboard happily. Lao Chen stands behind, giving an approving nod. A lightbulb icon floats above. Mood: turn the whole rescue flow into a continuous animation.",
+      "caption": "把完整急救流程拆成連續場景，用 3D Q 版動畫在工廠情境裡演一遍。"
+    },
+    {
+      "role": "做法",
+      "scene": "a desk with a storyboard of chibi scenes pinned on a board and a laptop beside it, where a generated animation shows a chibi factory worker kneeling by a person lying on the floor. Xiao Li adjusts positions with a stylus on a tablet; a character reference sheet lies beside him so the characters stay the same across scenes. Ping-zai stands on the desk holding a clapperboard prop. Mood: scene-by-scene control of characters and actions.",
+      "caption": "逐幕控制人物、位置和動作，維持固定角色與工廠場景，再加上旁白和繁體中文字幕。"
+    },
+    {
+      "role": "AED 情境",
+      "scene": "a chibi factory scene on a big screen: a collapsed worker on the floor, a coworker pressing on the chest with straight arms, another coworker bringing an AED box with a heart-and-lightning icon and placing the pads on the chest. A phone icon with a siren icon suggests a call for help. Xiao Li watches the screen, Ping-zai stands beside it pointing at the pad placement. Mood: clear, orderly teamwork.",
+      "caption": "動畫呈現從發現患者、求援、胸外按壓到使用 AED，再到 119 救護人員接手的完整過程。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li and a safety-and-health officer (clearly a different person, navy vest, glasses) pause the animation and compare the chibi hand position and pad placement with a reference diagram, with a magnifying glass and a checklist. A CPR training dummy lies on a mat in the background for real hands-on practice. Ping-zai sits on the table holding a checklist prop. Mood: AI-made motion needs frame-by-frame checking, animation cannot replace practice.",
+      "caption": "AI 生成的人體動作要逐幕檢查，按壓和貼片位置須校正；動畫不能取代 CPR 實作訓練。"
+    },
+    {
+      "role": "成果",
+      "scene": "a training room: trainees (clearly different people in factory uniforms) watch the animation on a big screen, then a group practices on dummies on the floor with an instructor guiding. Xiao Li smiles, Lao Chen applauds. Ping-zai stands in front holding a small flag. Mood: animation and hands-on practice working together.",
+      "caption": "完成工廠情境的 CPR／AED 動畫教材，搭配實作訓練，也累積了可持續更新的應變影音素材。"
+    }
+  ],
+  "notes": [
+    "這個案例的 AI 用在製作教材（腳本、動畫、AI 旁白），不是某個軟體系統運作時用 AI；因為 AI 是核心做法，caption 有提到 AI，所以 ai_in_operation 設為 true。",
+    "案例限制：AI 動畫只是教育輔助，不能取代 CPR 實作，人體動作與 AED 貼片位置須逐幕檢查，第 5 格已呈現。",
+    "ChatGPT 很容易畫錯按壓姿勢、手的位置與 AED 貼片位置，請特別檢查；人物與場景不放文字或真實公司標誌。",
+    "案例已有動畫成果，漫畫放在「執行成果、產生價值」後面，不取代它們。"
+  ]
+}

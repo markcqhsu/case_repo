@@ -1,0 +1,45 @@
+{
+  "number": 17,
+  "id": "case-017",
+  "title": "最美發言人小工具（每日市場報告自動彙整）",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a company spokesperson office in the late afternoon. Xiao Li, acting as the spokesperson's assistant, has several browser windows open on two monitors, each showing different chart-like pages made of colored lines and grey bars, and copies figures by hand onto a paper form, looking rushed. A wall clock icon shows time pressure. Lao Chen stands at the door tapping his wrist. Ping-zai is not in this panel. Mood: many sites to check, easy to miss or mis-copy a figure.",
+      "caption": "每天要開好幾個網站查大盤、股價、匯率、原油與美股，再手動抄寫排版，很容易抄錯或漏掉。"
+    },
+    {
+      "role": "想法",
+      "scene": "a desk with a laptop showing a single clean page with a text box filled with grey lines and a big copy button icon. Xiao Li looks at it with relief. Ping-zai sits next to the laptop holding a small clipboard prop like a guide. Lao Chen leans in with interest. Mood: a spark of an idea, one page with a ready-made report.",
+      "caption": "打開一個頁面，就有當天預先組好的固定格式報告文字，可以直接複製。"
+    },
+    {
+      "role": "做法",
+      "scene": "a stylized scene of a calendar and a clock with two time markers, a smaller afternoon marker for a currency snapshot and a later evening marker for the other data, connected by arrows to a small gear icon and a file icon storing the text. Xiao Li points at the clock while Lao Chen watches. Ping-zai stands on the desk holding a small stopwatch prop. Mood: scheduled, automatic, orderly.",
+      "caption": "排程在每個交易日固定時間自動抓取各項資料，組成報告文字並存檔。"
+    },
+    {
+      "role": "做法（續）",
+      "scene": "a laptop where Xiao Li presses a refresh button, and the screen shows six small data cards in a row, five with green tick marks and one with a yellow warning triangle and grey bars, the others still showing normally. Ping-zai points at the yellow card with one arm. Lao Chen nods. Mood: refresh anytime, one failure doesn't break the others.",
+      "caption": "需要最新資料時按『重新讀取』；某個資料源失敗，其他項目照常顯示，並標出失敗的是哪一項。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a desk where Xiao Li compares the report on the laptop with a printed number slip from a manual check, using a small magnifying glass, the two lists matching closely but not exactly drawn with slightly different bar lengths. A small calendar icon beside shows an oil can icon with a once-a-day sun icon. Ping-zai sits beside with a tick-shaped sign. Lao Chen reminds with a raised finger. Mood: careful, reference figures may differ slightly.",
+      "caption": "成交量與人工查詢可能有些許落差，原油價為每日更新的參考價，資料源調整格式時也要跟著改。"
+    },
+    {
+      "role": "成果",
+      "scene": "a spokesperson's office where the spokesperson, clearly a different person in a formal suit, pastes the finished report text into a message window on a tablet to send to the chairman, shown only as a window with grey bars and a send icon. Xiao Li stands relaxed with a cup of tea. Ping-zai stands on the desk cheering. Lao Chen smiles at the door. Mood: relaxed, report ready, no more manual copying.",
+      "caption": "發言人不用再逐一開網站抄數字，開頁面就能拿到當日現成的報告文字。"
+    }
+  ],
+  "notes": [
+    "這個小工具運作時是排程與資料抓取，沒有用 AI（AI 只用在探查資料來源、開發與除錯），所以說明文字不寫『AI』。",
+    "案例的限制：成交量口徑可能與人工查詢有落差、原油為每日參考價、部分資料源非官方 API，第 5 格已呈現。",
+    "不要在畫面上出現具體股價、指數或匯率數字，一律用色條與圖示表示。",
+    "漫畫裡的『總裁』不畫出真人，只用一個簡單的訊息視窗表示，避免出現真實人物。",
+    "案例若已有封面圖或截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。"
+  ]
+}

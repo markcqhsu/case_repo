@@ -1,0 +1,45 @@
+{
+  "number": 6,
+  "id": "case-006",
+  "title": "COA 製作與寄送自動化流程",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a quality assurance office: Xiao Li sits at a desk with a monitor showing a spreadsheet and a stack of document pages, with a mail window half open and a list of recipient names as grey bars. His shoulders sag as he sends emails one by one; a pile of finished folders in different colours sits in front of him. Ping-zai is not in this panel. Mood: repetitive, error-prone, many customers.",
+      "caption": "品保人員要整理出貨資料、製作 COA，再一封一封查收件人、寄給客戶，重複又容易出錯。"
+    },
+    {
+      "role": "想法",
+      "scene": "the same office. Lao Chen points at a whiteboard sketch where icons flow in sequence: a delivery truck, a document, a folder, an envelope. Xiao Li nods with a lightbulb above his head. Ping-zai stands on the desk like a guide, pointing at the first icon. Mood: an idea, standardise the whole flow.",
+      "caption": "把製作和寄送整理成標準流程，用程式產生 COA，再用 n8n 負責寄信。"
+    },
+    {
+      "role": "做法",
+      "scene": "a computer screen with a simple flow diagram: a spreadsheet icon becomes a document icon through a gear. Xiao Li confirms the shipping figures on a clipboard with a pen while checking a warehouse sheet with abstract numbers as grey bars. Ping-zai sits on the desk beside the monitor, watching the documents pile up. Mood: careful preparation.",
+      "caption": "確認出貨日期與數量後，程式把出貨單整理成資料，再自動產生對應的 COA。"
+    },
+    {
+      "role": "功能亮點",
+      "scene": "a monitor showing a workflow canvas of connected nodes: a folder, a list, an envelope and a send arrow. Xiao Li places COA files into customer-named folders and clicks a run button. Letters with attachment clips fly out toward different small person icons, some marked as copy recipients. Ping-zai stands on the desk with one hand raised toward the run button. Mood: smooth batch sending.",
+      "caption": "COA 依客戶放進資料夾，n8n 讀取收件人清單，自動附上檔案並寄給主要與副本收件人。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a meeting corner where Xiao Li and Lao Chen review a checklist board with empty tick boxes and icons of a calendar, an inbox, a folder and an envelope. A clearly different person, a quality manager in a white lab coat with glasses, holds a COA document and points at it. Ping-zai sits on the table next to the checklist board, looking thoughtful. Mood: serious, double checking before running.",
+      "caption": "執行前要確認出貨資料、COA 內容、資料夾名稱和收件人清單都是對的，流程不取代專業確認。"
+    },
+    {
+      "role": "成果",
+      "scene": "the quality office afterwards: Xiao Li relaxes with tea, a short list of finished tasks on the wall, while a clearly different person, a customer service colleague in a red cardigan, holds a phone and smiles because the customer replied happily. Lao Chen gives a thumbs-up. Ping-zai stands on the desk next to the monitor, happily waving. Mood: efficient, reliable, easy to hand over.",
+      "caption": "COA 寄送更有效率、也較不容易出錯，清單建好後可重複使用，交接起來更容易。"
+    }
+  ],
+  "notes": [
+    "本流程使用 Python 與 n8n 自動化，運作時沒有使用 AI，因此 caption 不提 AI。",
+    "第 5 格呈現案例最重要的限制：出貨資料、COA 內容、收件人清單等仍需人工確認，且新增客戶要同步更新清單。",
+    "案例沒有量測具體省了多少時間，因此 caption 不放數字。",
+    "信件與 COA 文件請只用灰色線條與圖示，避免畫出可讀文字或真實客戶名稱。",
+    "品保主管與客服同事是不同於主要角色的人物，請維持穿著區別。"
+  ]
+}

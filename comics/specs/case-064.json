@@ -1,0 +1,45 @@
+{
+  "number": 64,
+  "id": "case-064",
+  "title": "廢料管理追蹤平台",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a factory scrap yard area with bins of scrap material and a platform scale. Xiao Li, in a teal work uniform and white safety helmet, writes on a paper tag beside the scale. In the background are small desk vignettes of four other departments (a warehouse clerk, a general affairs person, an auditor, a finance person, each clearly a different person) each holding their own different-looking spreadsheet and paper stack, with question marks over their heads. Ping-zai is not in this panel. Mood: every department keeps its own version, messy and inconsistent.",
+      "caption": "廢料橫跨五個單位，各自用紙本和 Excel 記錄，同一批廢料出現好幾個版本。"
+    },
+    {
+      "role": "想法",
+      "scene": "a meeting room table. Lao Chen, grey hair, round glasses, dark blue jacket, draws a simple flow diagram on a whiteboard with only arrows and icons: scale icon, label icon, warehouse icon, truck icon, linked to one shared database icon in the center. Xiao Li and two colleagues (clearly different people in light-blue shirts) watch. Ping-zai stands on the table pointing at the shared center icon. Mood: one label, one platform for everyone.",
+      "caption": "統一標籤、同一平台：廢料一產生就拿到唯一編號，所有異動都記在同一處。"
+    },
+    {
+      "role": "做法",
+      "scene": "beside the platform scale, Xiao Li taps a tablet on a stand showing a few big colored category buttons and a get-number button, while a small label printer next to it prints a sticker label with only a QR-style square and grey bars. A scrap bin sits on the scale. Ping-zai stands on the table beside the printer, watching the label come out. Mood: weigh, get a number, print the label right there.",
+      "caption": "秤重後在網站選廢料類別取號，標籤直接列印，貼在廢料上。"
+    },
+    {
+      "role": "共享庫存",
+      "scene": "a split scene: on the left the warehouse where a worker scans a labeled bin and a forklift moves it; on the right a general affairs office and a finance office where staff look at laptops showing the same dashboard of grey bars and inventory icons, all linked by dotted lines to one spreadsheet-style database icon in the middle. Ping-zai stands on the central desk pointing at the shared dashboard. Mood: everyone sees the same live inventory, no emails needed.",
+      "caption": "庫存即時共享，出售或粉碎直接在網站辦出庫，廠務不用再寄信通知。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "at the scale, Xiao Li reads the weight from the scale display (an abstract dial, no numbers) and types it into the tablet by hand, while an auditor (clearly a different person, in a grey suit with a clipboard) checks the scrap bin against the list. A warning icon floats beside a stack of old paper forms that are crossed out, meaning do not go back to offline records. Ping-zai sits on the scale platform edge pointing at the tablet. Mood: weight still keyed by humans, accuracy depends on the input, follow the platform.",
+      "caption": "重量仍要人工秤重、輸入，資料正確與否看輸入端；各部門也得照平台流程做。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright scrap-storage area where bins carry neat labels (QR-style squares only). Xiao Li, the warehouse clerk and the auditor (clearly different people) walk through checking bins with tablets, giving thumbs-up. Lao Chen watches from the side. A wall board shows a simple calendar-style timeline with one marker for trial and one marker for planned launch (icons only, no dates). Ping-zai stands in front holding a small flag. Mood: in trial, calm progress; no numbers shown.",
+      "caption": "目前各部門在試用，預計正式上線後再補充量化成效。"
+    }
+  ],
+  "notes": [
+    "這個平台運作時沒有用 AI（Claude 只用在協助開發），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。",
+    "案例狀態是測試中，成果沒有量化效益；漫畫的結尾只畫試用與規劃上線，不要暗示已省下多少時間或成本。",
+    "廢料重量需人工秤重輸入、各部門要依平台流程操作，第 5 格刻意畫出，避免像是全自動。",
+    "標籤與看板只用 QR 色塊、灰色色條與圖示，不要出現可讀文字、數字或廠名。",
+    "ChatGPT 容易把磅秤、標籤畫得很複雜，請維持簡單的工廠廢料區場景。"
+  ]
+}

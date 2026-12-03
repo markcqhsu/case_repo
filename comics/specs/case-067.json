@@ -1,0 +1,45 @@
+{
+  "number": 67,
+  "id": "case-067",
+  "title": "各站別不良率紀錄表",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a production line quality area with several workstations. Xiao Li, in a teal work uniform and white safety helmet, writes on a paper record sheet on a clipboard at a station, while on a table nearby a stack of many identical paper forms is piled up; another operator (clearly a different person, in a teal uniform with a green cap) fills another sheet. In a small office corner a clerk types the paper figures into a spreadsheet, looking tired. Ping-zai is not in this panel. Mood: lots of handwritten forms, slow retyping, risk of typos and delay.",
+      "caption": "四個組別早晚班共 8 張紙本表單，事後全靠人工打進 Excel，又慢又容易打錯。"
+    },
+    {
+      "role": "想法",
+      "scene": "a small meeting corner near the production floor. Lao Chen, grey hair, round glasses, dark blue jacket, points at a tablet showing a simple online sheet with columns for stations and a bar-chart icon. Xiao Li leans in, nodding. Ping-zai stands on the table next to the tablet pointing at the sheet. Mood: move the forms online and let the formulas do the calculating.",
+      "caption": "把紙本表單改成線上試算表，集中記錄各站別的生產與不良數據。"
+    },
+    {
+      "role": "做法",
+      "scene": "at a workstation, Xiao Li taps entries on a tablet on a stand showing a spreadsheet-style form with small columns and a green fill indicator, instead of a clipboard. Another operator in a teal uniform with a green cap does the same at the next station. A tiny calculator icon floats above the sheet and a percent-sign icon appears in a result column. Ping-zai stands on the workbench next to the tablet. Mood: record right on site, rates calculated automatically.",
+      "caption": "早晚班直接在 Google 試算表填資料，不良率由公式自動算出。"
+    },
+    {
+      "role": "比較",
+      "scene": "a monitor in the quality office displaying a bar chart comparing stations: several bars in grey and green, one bar taller and highlighted in orange to show an abnormal station, with no numbers or labels. Lao Chen points at the orange bar and Xiao Li notes it on a small notepad. Ping-zai sits on the desk pointing at the orange bar with a little stick. Mood: spot the abnormal station quickly and compare across stations.",
+      "caption": "各站別不良率可以直接比較，異常站別一眼就看得出來。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li and the operator in a teal uniform with a green cap stand by a whiteboard that shows only simple checklist icons: a ruler for unified standards, a lock for access rights and a ticked box for complete entries; a tablet shows a sheet with a few empty cells highlighted yellow. Lao Chen watches with arms folded, nodding. Ping-zai stands on the table pointing at the lock icon. Mood: data only helps if everyone fills it in the same way, with proper access control.",
+      "caption": "大家要依統一標準完整填寫，試算表也要設好存取權限，避免被誤改。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright production office. Xiao Li and the clerk (clearly a different person in a light-blue shirt) relax, with a much smaller paper pile in the corner and an online sheet displayed on a wall screen showing a clean chart. Lao Chen gives a thumbs-up. A small leaf icon floats above the paper bin hinting at less paper. Ping-zai stands in front holding a small flag. Mood: less paper, less retyping, in use now; no numbers shown.",
+      "caption": "紙本變少、資料集中，人員不用再重複打字，已上線使用。"
+    }
+  ],
+  "notes": [
+    "這個表單系統運作時沒有用 AI（Gemini 只協助規劃、設計表單），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。",
+    "案例寫了每日人時與每月小時的估算，但屬案例負責人的估計，漫畫與說明文字不放具體數字。",
+    "案例限制是統一不良項目、計算方式與填寫標準，並設定試算表權限，第 5 格刻意畫出。",
+    "圖表、表單只畫色塊與灰色長條，不要出現站別名稱、數值或可讀文字。",
+    "ChatGPT 容易把現場畫成不符實際的機台，請維持簡單的作業台與站別示意。"
+  ]
+}
