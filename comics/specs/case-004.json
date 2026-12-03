@@ -1,0 +1,45 @@
+{
+  "number": 4,
+  "id": "a700-regulations",
+  "title": "宏全職安衛法規整理網站",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "an office desk of a safety officer: a monitor with a government-style web page of grey text lines, and a spreadsheet beside it. Xiao Li copies and pastes line by line with a mouse, a long stack of printed pages at his side and a tired expression. Lao Chen glances over, concerned. Ping-zai is not in this panel. Mood: tedious copy-and-paste of legal articles, risk of missing items.",
+      "caption": "職安衛人員得把政府網站上的法規條文一條一條複製到 Excel，既費時又怕漏掉。"
+    },
+    {
+      "role": "想法",
+      "scene": "the same desk. Xiao Li pastes a link into a simple web page with one big input box and a convert button icon; Ping-zai stands on the desk pointing at the input box like a friendly guide. Lao Chen watches with interest. Mood: a simple idea, paste a URL and let the website do the rest.",
+      "caption": "改成做一個網站，只要貼上政府法規網址，就能自動整理出公司的法規鑑定登錄表。"
+    },
+    {
+      "role": "做法",
+      "scene": "a monitor displaying the formatted register table with neat columns in different colors and empty cells for filling in. Xiao Li fills in an empty cell with a finger on the keyboard; a small puzzle-piece icon in the browser toolbar indicates a browser extension. Ping-zai sits near the keyboard, pointing at the toolbar icon. Mood: smooth, focused.",
+      "caption": "網站依公司表格格式自動帶入法規名稱、條號與條文，另有瀏覽器擴充功能協助讀取。"
+    },
+    {
+      "role": "功能亮點",
+      "scene": "the monitor shows several government site icons in a row (drawn as simple colored badges) all pointing to one table; Xiao Li clicks an export button and two file icons, one spreadsheet and one document, pop out. Lao Chen holds a printed page, nodding. Ping-zai stands next to the monitor holding one of the files. Mood: convenient, many sources one format.",
+      "caption": "可讀取多種政府法規網站，整理後匯出成 Excel 或 PDF，方便填寫與保存。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a meeting corner where Xiao Li and a clearly different person, a senior safety officer woman with a gray bun and a high-visibility vest, compare the printed table with the original law page, using a checklist board with empty tick boxes and icons of a calendar, a document and a factory. Ping-zai sits on the table next to the checklist board, looking thoughtful. Mood: careful, the tool does not judge compliance.",
+      "caption": "系統只負責整理條文，是否適用、符合與否，仍要由專業人員確認版本與條號是否正確。"
+    },
+    {
+      "role": "成果",
+      "scene": "the office afterwards: Xiao Li now walks the factory floor with a clipboard beside a machine while his desk monitor shows the finished table in the background through a window. Lao Chen walks with him, smiling. Ping-zai is carried in Xiao Li's other arm. Mood: time freed for on-site checking and improvement tracking.",
+      "caption": "重複的整理工作交給網站，職安衛人員有更多時間做法規判斷、現場確認和改善追蹤。"
+    }
+  ],
+  "notes": [
+    "本網站與瀏覽器擴充功能運作時沒有使用 AI，AI 只用於協助開發，因此 caption 不提 AI。",
+    "第 5 格呈現關鍵限制：系統不會自動判斷符合性，也要確認法規版本、條號與適用範圍。",
+    "法規頁面請用灰色文字線條表示，避免畫出可讀文字或真實法規名稱。",
+    "案例提到需另外安裝 HC Regulation 擴充功能，圖中用工具列拼圖圖示簡單帶過即可。",
+    "資深職安人員是不同於主要角色的人物，請維持穿著區別。"
+  ]
+}

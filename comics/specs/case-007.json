@@ -1,0 +1,45 @@
+{
+  "number": 7,
+  "id": "case-007",
+  "title": "宏全半年報提醒系統",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a large meeting room during a presentation: a presenter, Xiao Li, stands at a projector screen showing abstract chart shapes, glancing nervously at his wrist watch. Around the table sit managers; Lao Chen at the head of the table taps his fingers while another clearly different person, a manager in a dark suit with a tie, looks at the clock on the wall. Ping-zai is not in this panel. Mood: tense, easy to run over time.",
+      "caption": "半年報會議的報告人很多，每個人時間有限，講著講著就容易忘了時間、超時。"
+    },
+    {
+      "role": "想法",
+      "scene": "a small office desk where Xiao Li and Lao Chen look at a laptop showing a big flip-clock style countdown made of abstract rounded cards. Ping-zai stands on the desk next to the laptop, pointing at the clock. Lao Chen smiles and nods. Mood: a bright idea, a big countdown clock for the meeting.",
+      "caption": "做一個倒數計時網站，用翻頁鐘的樣式顯示，讓大家一眼就看到剩多少時間。"
+    },
+    {
+      "role": "做法",
+      "scene": "a close view of a laptop screen: on the left a list of agenda bars with small clock icons, on the right a large flip clock. Xiao Li clicks one agenda bar and the flip clock jumps to the matching time. Ping-zai sits on the desk next to the keyboard, watching the clock flip. Mood: easy to use, one click to start.",
+      "caption": "議程表內建好，點一個項目就自動帶入時間，議程內容也能自己編輯。"
+    },
+    {
+      "role": "功能亮點",
+      "scene": "the meeting room: the flip clock is shown on the large projector screen in fullscreen, a small bell icon with a sound wave appears beside it, and the presenter hears it and smiles. Lao Chen nods on the side of the table. Ping-zai sits on the table near the projector remote, with one hand raised like reminding. Mood: gentle reminder, the clock turns red and counts upward when overtime.",
+      "caption": "快到時間會提醒，時間到再提醒一次，超時後改成正計時，全螢幕投影大家都看得到。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a meeting room preparation scene: Xiao Li and Lao Chen test the countdown before the meeting, with a laptop connected to a projector cable and a speaker on the table. Lao Chen holds a paper agenda with grey bars and compares it with the agenda on the laptop. Ping-zai sits on the table next to the speaker, looking thoughtful. Mood: careful, check agenda and sound before the meeting begins.",
+      "caption": "會議前要先確認議程時間與音效、投影都正常，避免現場出狀況。"
+    },
+    {
+      "role": "成果",
+      "scene": "the meeting room: the presentation proceeds calmly, a presenter finishes just as the clock shows the end, managers nod. Xiao Li smiles at the back of the room holding a laptop, Lao Chen applauds. Ping-zai stands on the table beside the projector, giving a thumbs-up. Mood: orderly and smooth meeting.",
+      "caption": "會議進行更守時，報告人和主持人都更容易掌握節奏。"
+    }
+  ],
+  "notes": [
+    "本案例資料只有摘要、功能與工具，沒有問題背景與量化成果，所以第 1 格痛點與第 6 格成果只做保守的情境推演，成果不放數字。",
+    "本工具運作時沒有使用 AI，Claude 只用於協助開發，caption 不提 AI。",
+    "案例沒有寫明「限制與注意事項」，第 5 格以會前測試議程、音效與投影作為合理的人工確認，請依需要調整。",
+    "時鐘與議程只用圖形表示，請避免 ChatGPT 畫出可讀數字或文字。",
+    "部署於 Vercel 與案例細節沒有畫入圖中。"
+  ]
+}
