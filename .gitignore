@@ -3,3 +3,5 @@ __pycache__/
 
 openai.key
 comics/out/
+comics/in/*
+!comics/in/case-074-source.png
