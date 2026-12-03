@@ -1,0 +1,45 @@
+{
+  "number": 58,
+  "id": "case-058",
+  "title": "肌肉骨骼症狀調查分析",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "an occupational health office. A nurse (clearly a different person, light blue uniform) sits in front of a spreadsheet printout with many rows and columns, marking cells with a highlighter, a clock on the wall and a calendar with several days crossed off in a big bracket. Xiao Li holds a pile of questionnaire printouts. Lao Chen looks concerned. Ping-zai is not in this panel. Mood: rows and rows checked by hand, slow and easy to miss.",
+      "caption": "每位員工要檢視十幾個部位的分數，一廠就要人工看上好幾天。"
+    },
+    {
+      "role": "想法",
+      "scene": "the same office. Xiao Li opens a chat-style assistant window with a document icon labelled by a book icon (the official guideline) and a spreadsheet icon; the nurse (clearly a different person) holds up the guideline binder. Ping-zai sits on the desk watching. Lao Chen nods. Mood: read the guideline first, then analyse.",
+      "caption": "想法是請 AI 先讀官方指引確認標準，再去分析問卷資料。"
+    },
+    {
+      "role": "做法一",
+      "scene": "a screen with a spreadsheet where some cells are crooked or marked with a small wrench icon, and a cleaning arrow turns them into aligned cells. A separate untouched original file is shown with a lock icon beside it. Xiao Li watches. Ping-zai stands on the desk holding a tiny broom prop. Mood: clean the data, keep the original untouched.",
+      "caption": "AI 先清理資料格式，原始檔案完全不動。"
+    },
+    {
+      "role": "做法二",
+      "scene": "a large screen shows a summary: a body outline icon with a few highlighted joints (neck, shoulder, wrist, back, knee, foot) in orange, a list of rows with some rows colored, and a small pie-like shape, no numbers. A second independent calculation window sits beside it with a double check mark. Xiao Li and the nurse (clearly a different person) look at it. Ping-zai points at the double check mark. Mood: judged one by one, double checked.",
+      "caption": "逐筆判定並統計，再用獨立計算逐筆複核，產出健康管理名單。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "the nurse (clearly a different person) and a doctor (clearly a different person, white coat) review the list; a question-mark icon floats above a few rows from a different factory, and a lock icon covers the staff ID column shown as grey bars. Xiao Li listens. Lao Chen points at the list. Ping-zai holds a clipboard with a check box. Mood: the list is only a first screening, professionals decide the scope and next steps.",
+      "caption": "名單只是初步篩選，分析範圍要確認，是否有危害仍由職護與醫師評估。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright meeting room. Four small factory icons connect to the same tidy list template shown on the wall (same layout in each). The nurse (clearly a different person) hands the lists to Lao Chen who smiles. Xiao Li gives a thumbs-up. Ping-zai holds a small flag. A small clock icon shows a short duration, drawn without numbers. Mood: quick, consistent, ready for follow-up.",
+      "caption": "四廠都產出版型一致的名單，分析時間縮短到一小時內，可立刻安排後續評估。"
+    }
+  ],
+  "notes": [
+    "案例有量測：每廠分析由約 2 天縮短到 1 小時內，這是案例寫到的成果，所以第 6 格可以說「一小時內」，但圖上不要出現數字。",
+    "健康資料屬敏感個資，漫畫裡的名單一律用灰色色條，工號欄用遮蔽，不要出現姓名或工號。",
+    "判定結果只是初步篩選，第 5 格要畫出職護與醫師的進一步評估；不要畫成 AI 診斷。",
+    "身體部位只畫簡單人形與關節標示，ChatGPT 容易畫得太寫實或加文字，請提醒。",
+    "漫畫放在「執行成果、產生價值」後面，不取代案例原有的圖片。"
+  ]
+}

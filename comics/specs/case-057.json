@@ -1,0 +1,45 @@
+{
+  "number": 57,
+  "id": "case-057",
+  "title": "呼吸防護計畫生理評估",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "an occupational health office. A nurse (clearly a different person, light blue uniform) sits at a desk piled with many assessment forms, a thick regulation binder and a company procedure folder, going through each form with a pen, looking tired. Xiao Li carries another stack of forms. In the background a worker in a respirator mask (clearly a different person, grey coveralls) waits on a bench. Lao Chen frowns. Ping-zai is not in this panel. Mood: scattered criteria, slow case by case, hard to keep one standard.",
+      "caption": "轉介判斷的條件分散在法規與辦法裡，逐人檢視費時，也不易用同一標準判斷。"
+    },
+    {
+      "role": "想法",
+      "scene": "the same office. Xiao Li opens a chat-style assistant window on a laptop with a document icon flowing into three stacked step boxes. The nurse (clearly a different person) points at the plan binder. Ping-zai sits next to the laptop, looking at the three steps. Lao Chen nods. Mood: let AI turn the scattered conditions into simple steps.",
+      "caption": "想法是請 AI 讀懂計畫，把轉介判斷整理成簡單的三個步驟。"
+    },
+    {
+      "role": "做法一",
+      "scene": "a large poster-like flowchart on the wall: three connected steps drawn as boxes with icons only: a locked gate icon (mandatory), a small branching icon for health history categories (heart, lungs, brain, bone, mind) and a load gauge. Colors mark mandatory steps in red and discretionary steps in blue. Xiao Li points at the chart. Ping-zai stands on the table holding a small pointer. The nurse (clearly a different person) nods. Mood: clear steps, rules separated from discretion.",
+      "caption": "三步驟依序判斷，並標明哪一步是法規強制、哪一步是公司裁量。"
+    },
+    {
+      "role": "做法二",
+      "scene": "a screen showing one summary table of a group of people, drawn as rows of tiny silhouettes without faces, with colored cells in green, yellow and red and small respirator icons. Beside it a document of per-case reasons made of grey bars. Xiao Li and the nurse (clearly a different person) review it together. Ping-zai stands on the desk with a magnifying glass prop. Mood: one table, reasons recorded.",
+      "caption": "評估結果彙整成一張總表，用顏色區分，並逐案寫下判定理由。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a three-person discussion: the nurse (clearly a different person, light blue uniform), a doctor (clearly a different person, white coat) and a safety officer (clearly a different person, white shirt). They review the table with a small flag on a row marked as an extension judgement. A lock icon shows sensitive health data. Xiao Li listens. Ping-zai holds a clipboard. Mood: the tool only helps, doctors and nurses make the final call.",
+      "caption": "三步驟只協助初步判斷，是否適合配戴由醫師與職護決定。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright office. The summary table is pinned on a board, the nurse (clearly a different person) hands a folder to the doctor (clearly a different person) who nods. A worker (clearly a different person, grey coveralls) puts on a respirator mask with confidence in the background. Xiao Li gives a thumbs-up, Lao Chen smiles and Ping-zai holds a small flag. Mood: consistent standard, nobody who needs a doctor is missed. No numbers.",
+      "caption": "每位配戴人員用同一套標準評估，判定都有紀錄可查。"
+    }
+  ],
+  "notes": [
+    "案例是 AI 整理判斷步驟與彙整，不是由 AI 決定能否配戴，第 5 格要畫出醫師與職護做最後判斷。",
+    "健康資料屬敏感個資，漫畫只畫無臉剪影的表格，不要出現姓名、病名或工號。",
+    "總表與流程圖只用顏色與圖示，不放數字；案例的 28 位人數不放進圖和說明。",
+    "配戴呼吸防護具的員工要畫得明顯與主角不同；防護具外觀請貼近一般半面罩，ChatGPT 容易畫錯。",
+    "漫畫放在「執行成果、產生價值」後面，不取代案例原有的圖片。"
+  ]
+}

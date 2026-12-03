@@ -1,0 +1,45 @@
+{
+  "number": 52,
+  "id": "case-052",
+  "title": "鄰氯苯酚樣品送驗鋁箔防逸散包裝指引",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a chemistry lab bench near a loading dock. A small glass sample bottle sits on the bench with faint wavy smell lines rising from it (abstract wavy lines only). Xiao Li, wearing safety glasses and gloves over his teal work clothes, wrinkles his nose and holds a loose zip bag and a roll of tape, unsure how to pack it. A courier (clearly a different person, brown uniform and cap) waits at the door with a parcel cart. Ping-zai is not in this panel. Mood: smell leakage worry, no clear packing method.",
+      "caption": "要送驗的樣品有氣味，包裝方式不統一，現場不知道怎麼包才安心。"
+    },
+    {
+      "role": "想法",
+      "scene": "a lab corner with a fume hood. Lao Chen, Xiao Li and Ping-zai stand around a table with a laptop showing a chat window, a small checklist of tick boxes made of grey bars and a sketch of nested layers (bottle, bag, foil, bag, box). Xiao Li points at the layered sketch. Ping-zai stands on the table next to the laptop looking at the sketch. Lao Chen nods. Mood: an idea, protect the sample in layers and explain it with picture cards.",
+      "caption": "想法是用多層包裝防護，並用圖卡把步驟講清楚，讓大家一看就懂。"
+    },
+    {
+      "role": "做法一",
+      "scene": "inside a ventilated hood, Xiao Li in safety glasses, gloves and lab coat tightens a screw-cap glass sample bottle with a gasket ring visible, then slides it into a first chemical-resistant zip bag and seals it. Wavy smell lines are contained. Ping-zai stands on the bench edge giving a thumbs-up. A small exhaust airflow arrow icon shows ventilation. Mood: careful, protected, step by step.",
+      "caption": "在通風處穿好防護具，旋緊玻璃樣品瓶，再放進第一層密封袋。"
+    },
+    {
+      "role": "做法二",
+      "scene": "a packing table. Xiao Li wraps the sealed bag completely in aluminum foil, folding the seams inward, then slides it into a second zip bag and places it in a rigid shipping box padded with cushioning material. A series of five abstract picture cards in a row on the wall shows the nesting order with simple icons. Ping-zai stands next to the box holding up a cushioning piece. Lao Chen watches. Mood: layered wrapping, tidy and protected.",
+      "caption": "鋁箔完整包覆、接縫向內折，再套第二層密封袋，放進硬質外盒並固定。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a lab desk. Xiao Li sniffs cautiously near a finished package while a red question-mark icon floats up; he looks at the bottle cap and gasket instead of adding more foil. On the desk are an SDS-style document icon with a stack of pages, a shipping rules folder and a phone call to the courier. Lao Chen points at the folder, reminding to check regulations. Ping-zai stands beside the folder. Mood: foil is only an extra layer, check the bottle and shipping rules first.",
+      "caption": "鋁箔只是輔助阻隔；仍聞到氣味要先檢查瓶蓋和墊片，並確認運輸規定。"
+    },
+    {
+      "role": "成果",
+      "scene": "a shipping area. A neat finished package with a hazard-icon sticker (abstract diamond shape, no text) sits on a cart, ready for the courier (clearly a different person, brown uniform) who nods. On the wall hangs a set of picture cards showing the packing order. Xiao Li gives a thumbs-up. Lao Chen smiles and Ping-zai stands on the cart beside the package holding a small flag. Mood: a standard method everyone can follow, calm and safe. No numbers.",
+      "caption": "完成標準包裝流程與圖卡，現場人員可以照圖示一致執行。"
+    }
+  ],
+  "notes": [
+    "案例重點是「不使用吸附材料」的多層包裝；漫畫第 3、4 格依序畫瓶、袋、鋁箔、外袋、硬質外盒，請 ChatGPT 不要多畫吸附材料。",
+    "第 5 格刻意呈現限制：鋁箔不能取代瓶子本身的密封，並要確認 SDS 與運輸規定。",
+    "瓶身、標示、圖卡一律用抽象圖樣，不要出現化學品名稱或危害文字；ChatGPT 容易自己加字，請提醒。",
+    "現場人員必須穿戴護目鏡與手套並在通風處作業，容易被畫漏。",
+    "案例有宣導圖卡，漫畫放在「執行成果、產生價值」後面，不取代它。"
+  ]
+}
