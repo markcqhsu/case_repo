@@ -1,0 +1,45 @@
+{
+  "number": 26,
+  "id": "case-026",
+  "title": "報價底價檢查系統",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a manager's office where Lao Chen sits at a desk with a tall stack of printed order cost sheets, checking each line with a pen and a magnifying glass, looking tired. Xiao Li waits beside the desk holding more sheets. Only grey bars and scribbles on the sheets, no readable text. Ping-zai is not in this panel. Mood: tedious line-by-line review, easy to miss a low price.",
+      "caption": "主管要逐筆核對訂單成本表上的業務報價，很花時間，也怕漏看低價。"
+    },
+    {
+      "role": "想法",
+      "scene": "Xiao Li and Lao Chen at a desk looking at a laptop; a thought cloud above shows many different part icons (a label, a cap, a bottle) grouped under a few shared price-floor tags. Ping-zai sits on the desk pointing at the grouping cloud. Mood: an idea, group similar products and set one floor per group instead of one per item.",
+      "caption": "想到把品名規格相近的產品分成群組，每組只設一個最低價。"
+    },
+    {
+      "role": "做法",
+      "scene": "Lao Chen at a laptop setting group floors on a simple screen made of four colored group cards (label, cap, bottle, filling service) each with a small slider and a grey bar. Xiao Li watches while holding a sheet. Ping-zai stands on the desk beside the laptop, holding a small tag prop. Mood: the manager sets a floor price per group, simple and short.",
+      "caption": "主管依產品群組設定核准的最低銷售單價，新增料號不必重設。"
+    },
+    {
+      "role": "功能亮點",
+      "scene": "a monitor showing a PDF file icon being dragged into a browser window; the file is read inside the browser, shown by a small shield icon around the window to indicate the document stays on the computer. Then a short exception list appears: a few rows with small red warning flags and grey bars. Xiao Li uploads the files, Ping-zai stands on the desk pointing at the short exception list. Mood: only the abnormal items are listed.",
+      "caption": "一次上傳多份 PDF 在瀏覽器內解析，只列出低於底價或要確認的品項。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Lao Chen and Xiao Li at a desk looking at an exception list with one row marked by a yellow question-mark flag for an unclassified new product, and a scanned-paper icon with a red cross to show scanned images may not work. A small single-computer icon shows settings are saved in one browser only. Lao Chen holds a pen to confirm the flagged row by hand. Ping-zai holds a small magnifying glass over the question-mark row. Mood: unknown items are marked for checking, not passed.",
+      "caption": "沒歸類的新產品會標示待確認，PDF 改版或掃描檔也可能需要調整規則。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright sales office where Xiao Li and a sales colleague (a clearly different person with a short bob haircut and a red scarf) check a quote on a laptop before sending it, with a green check icon beside a short exception list. Lao Chen nods approvingly in the background. Ping-zai stands on the desk holding a small flag. Mood: catching low quotes before approval, a test version in use.",
+      "caption": "測試版已用實際訂單驗證，業務送審前就能先發現低價報價。"
+    }
+  ],
+  "notes": [
+    "這個工具運作時是瀏覽器內解析 PDF 與比對底價，沒有用 AI；AI（Codex）只用於開發與整理規則，所以 ai_in_operation 為 false，說明文字不寫「AI」。",
+    "案例強調 PDF 在瀏覽器內解析、機密文件不上傳伺服器，所以第 4 格用盾牌圖示表示；不要把它畫成上傳到雲端。",
+    "訂單、品名、價格、底價一律用灰色色條與抽象圖示，不要出現數字或客戶名；案例中的群組數量也不放進圖裡。",
+    "案例目前是測試版 v0.2.0，底價設定只存在單一瀏覽器，漫畫成果格不要畫成已全面導入。",
+    "案例若有封面圖或截圖，漫畫放在「執行成果、產生價值」後面。"
+  ]
+}

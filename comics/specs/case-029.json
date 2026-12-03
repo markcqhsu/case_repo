@@ -1,0 +1,45 @@
+{
+  "number": 29,
+  "id": "case-029",
+  "title": "生產計畫密度檢核工具（HCFD Planning — เช็คความแน่นแพลน）",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a production planning office where Xiao Li looks at a wall calendar crowded with many order cards stuck on the same single date, forming a big messy pile that is falling off; a phone rings on the desk with an urgent rush order. Lao Chen stands with a hand on his forehead, sweating. Only blank cards and grey bars, no readable text. Ping-zai is not in this panel. Mood: too many orders due the same day, overtime and late delivery looming.",
+      "caption": "很多訂單的交期擠在同一天，產線一下子爆量，還不知道能不能接新單。"
+    },
+    {
+      "role": "想法",
+      "scene": "Xiao Li and Lao Chen at a desk with a laptop; a thought cloud above shows order cards sliding backward along a calendar arrow, each landing on its own start day with a small clock icon. Ping-zai sits on the desk pointing at the backward arrow. Mood: an idea, work backward from the due date to find the start date.",
+      "caption": "想到從交期往前回推，算出每張訂單應該哪天開工。"
+    },
+    {
+      "role": "做法",
+      "scene": "a monitor showing a monthly calendar grid where each day is filled with a color: green for relaxed days, orange for tight days and red for overloaded days, plus a small bar on each day that stands for how much of the production capacity is used. Xiao Li points at a red day. Ping-zai stands on the desk beside the monitor holding a small traffic-light prop. Mood: the capacity load is clear at a glance by color.",
+      "caption": "每天的產能占用用綠、橘、紅上色，哪天鬆、哪天緊、哪天爆單一眼看出。"
+    },
+    {
+      "role": "功能亮點",
+      "scene": "a laptop showing a calculator panel with a new-order input box and two switch modes (normal and overtime) side by side, with a result card showing the earliest feasible delivery date as a calendar icon with a check mark; a browser version of the tool shows an upload icon and a search box. Xiao Li enters a new order while a sales colleague, clearly a different person in a white shirt and a tie, watches over his shoulder. Ping-zai stands on the desk pointing at the overtime switch. Mood: quick answer for a new order on the spot.",
+      "caption": "新單進來輸入所需工時，就能試算正常或加班下最快的可交貨日。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Lao Chen and Xiao Li at a desk looking at a settings panel with sliders for capacity hours, buffer days and thresholds, and a holiday calendar icon; an arrow from a stack of order sheets to the laptop shows orders still have to be entered by hand, with a small clock icon beside an old-looking dusty database to show data must be kept up to date. Ping-zai holds a small checklist. Mood: the tool depends on people keeping parameters and data current.",
+      "caption": "產能參數和訂單資料仍要人工輸入並定期更新，過舊的資料看不出真實狀況。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright planning room where Xiao Li, Lao Chen and the sales colleague (a clearly different person in a white shirt and a tie) look at a calendar wall screen with a smooth mix of green and orange days and just one red day being resolved by an overtime icon. A customer phone call is being handled calmly. Ping-zai stands on the table holding a small flag. Mood: confident delivery promises, risk found early.",
+      "caption": "計畫人員接單前就能預估交期，提早找出撞期的日子，調整排程或安排加班。"
+    }
+  ],
+  "notes": [
+    "這個工具運作時是 Excel 與網頁的排程計算，沒有用 AI；AI（Claude）只用於分析資料、設計邏輯與開發網頁工具，所以 ai_in_operation 為 false，說明文字不寫「AI」。",
+    "案例成果提到的「單日需求達到正常產能 246%」是分析結果，漫畫不放具體百分比，只用紅色日期與色條表示過載。",
+    "限制是仍要人工輸入或上傳訂單、產能參數需保持更新，第 5 格已畫出，不要畫成與 ERP 自動同步。",
+    "原案例含泰文頁籤名稱，漫畫不要出現任何泰文或可讀文字，月曆只用色塊。",
+    "綠、橘、紅的門檻（鬆／緊／爆單）請畫成清楚的三種顏色，ChatGPT 容易把顏色畫亂。"
+  ]
+}
