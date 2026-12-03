@@ -1,0 +1,45 @@
+{
+  "number": 16,
+  "id": "case-016",
+  "title": "包材減碳效益計算機",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a sales office desk. Xiao Li, acting as a salesperson, sits with a thick pile of documents, a calculator and a scribbled notepad (only scribbles), searching through several folders for emission factor tables, looking stressed. A customer, clearly a different person in a business suit holding a tablet, waits on a video call icon on the monitor with an expecting look. Lao Chen stands behind with a worried look. Ping-zai is not in this panel. Mood: slow to find factors, afraid of miscalculating, hard to reply fast.",
+      "caption": "客戶問包材改善能減多少碳排，業務得翻文件查係數、套公式，又慢又怕算錯。"
+    },
+    {
+      "role": "想法",
+      "scene": "an office desk with a laptop. Xiao Li looks at a simple online calculator page made of two big tab buttons with icons, a lightweight bottle icon and a swap-arrows icon, and a few input boxes drawn as grey bars. Ping-zai stands on the desk next to the laptop pointing at the two tab buttons like a guide. Lao Chen leans in with interest. Mood: a spark of an idea, two simple modes.",
+      "caption": "把常用的算法做成線上計算機，分成輕量化與材料或工法替代兩種模式。"
+    },
+    {
+      "role": "做法",
+      "scene": "a close view of Xiao Li's hands entering values on the laptop: input boxes for weights and quantities drawn as grey bars, a dropdown list of material icons (a bottle, a cap, a label roll) for built-in factors, and a small pencil icon for custom input. Ping-zai sits on the desk holding a small ruler prop beside the bottle icon. Lao Chen watches. Mood: simple, choosing built-in values or typing your own.",
+      "caption": "選內建係數，或自己輸入係數與單位，再填重量、用量與出貨數量。"
+    },
+    {
+      "role": "做法（續）",
+      "scene": "the laptop shows a result area with a large leaf icon, a breakdown table of grey bars, and a small box icon showing conversion to cartons. Xiao Li copies the result with a copy icon button. A customer on a video call window nods in the corner of the monitor. Ping-zai stands on the desk next to the leaf icon. Lao Chen smiles. Mood: result and details shown at once.",
+      "caption": "系統自動算出減碳量與計算明細，也能換算出貨箱數。"
+    },
+    {
+      "role": "限制",
+      "scene": "a meeting table where Xiao Li and Lao Chen review the result. A simple lifecycle strip drawn as a row of icons: raw material, molding, transport, with only the first raw material icon highlighted in green and the others greyed out. A small gear icon beside the factor list indicates manual updates. Ping-zai sits on the table pointing at the greyed icons. Mood: careful, this only covers the raw material stage.",
+      "caption": "目前只估算原料生產階段，不含成型與運輸；係數有更新時要自行調整。"
+    },
+    {
+      "role": "成果",
+      "scene": "a sales office where Xiao Li confidently talks with the customer, a different person in a business suit, on a video call shown on the monitor, while the calculator result is visible on the laptop. Lao Chen gives a thumbs up. Ping-zai stands on the desk cheering with raised arms. Mood: quick and confident reply to the customer.",
+      "caption": "業務可自己快速回覆客戶的減碳詢問，也統一了計算邏輯與係數來源。"
+    }
+  ],
+  "notes": [
+    "這個計算機運作時只是公式計算，沒有用 AI（AI 只用在歸納公式與協助開發），所以說明文字不寫『AI』。",
+    "案例的限制是只估算原料生產階段，第 5 格用生命週期圖示強調其他階段沒有包含，不要畫成完整碳足跡。",
+    "案例說結果與內部既有案例交叉驗證一致，但沒有節省時間的量化數字，漫畫不放任何數值。",
+    "計算機畫面只用輸入框色條與圖示，不要出現數字、係數或化學名稱，ChatGPT 容易亂寫文字。",
+    "案例若已有封面圖或截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。"
+  ]
+}

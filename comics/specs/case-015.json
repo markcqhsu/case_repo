@@ -1,0 +1,45 @@
+{
+  "number": 15,
+  "id": "case-015",
+  "title": "訂單與財務智慧分析平台（THC Report）",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a group headquarters office. Xiao Li is surrounded by paper order sheets, folders and spreadsheet printouts in many colors and several envelopes marked by different colored coin icons, trying to combine them. A few sales staff, clearly different people in plain shirts, bring more reports. Lao Chen waits with an impatient look at a clock icon. Ping-zai is not in this panel. Mood: scattered reports, different currencies and formats, slow to combine.",
+      "caption": "訂單與財務資料散在各業務單位，格式、幣別都不同，管理層要彙整很費工。"
+    },
+    {
+      "role": "想法",
+      "scene": "a desk with a scanner and a laptop. Xiao Li feeds a paper order into a scanner while a PDF icon and an Excel icon appear on the monitor, both flowing into one funnel icon. Ping-zai stands on the desk watching the funnel like a guide. Lao Chen leans in with curiosity. Mood: a spark of an idea, bring all sources into one platform.",
+      "caption": "把紙本、PDF 訂單與 SAP 匯出的 Excel、財報檔，都匯入同一個平台。"
+    },
+    {
+      "role": "做法",
+      "scene": "a monitor showing an order upload result: a scanned order thumbnail on the left with colored highlight boxes, and extracted fields in a list of grey bars on the right, one pair marked with a small duplicate warning icon. Xiao Li compares the thumbnail and the fields carefully. Ping-zai sits beside the monitor holding a small magnifying glass prop. Mood: recognized, but check suspected duplicates.",
+      "caption": "OCR 辨識訂單內容並建立結構化資料，疑似重複的訂單會標示出來讓人確認。"
+    },
+    {
+      "role": "做法（續）",
+      "scene": "a dashboard on a large monitor with a bubble chart in several greens, a ranked bar list, a regional split drawn as simple colored blocks, and a currency exchange icon with a small settings gear. Xiao Li adjusts the gear setting while Lao Chen watches the charts. Ping-zai stands on the desk pointing at the biggest bubble. Mood: many angles from one dataset, exchange rate set by an administrator.",
+      "caption": "集團總覽、區域與客戶分析一次看，金額依公司匯率設定換算後再加總。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a meeting table with a laptop showing a chart where a few bars are patterned as incomplete with a small note icon, and a finance staff member, clearly a different person with glasses, checks a printed order against the screen. Ping-zai sits on the table beside a small hand icon showing that someone must set the exchange rate manually. Xiao Li and Lao Chen discuss. Mood: careful, some data still incomplete, humans confirm.",
+      "caption": "部分成本還沒登入時毛利率會排除並提示，匯率要手動維護，OCR 結果也要人工確認。"
+    },
+    {
+      "role": "成果",
+      "scene": "a conference room where managers in business wear, clearly different people, look at a wall display of the dashboard in green tones, one pointing at a bubble in the chart. Xiao Li presents, Lao Chen smiles. Ping-zai stands on the table cheering with raised arms. Mood: shared view, core customers visible, confident discussion.",
+      "caption": "管理層可即時看到集團與各單位的銷售與毛利表現，也能找出核心客戶。"
+    }
+  ],
+  "notes": [
+    "這個平台的訂單辨識有用 OCR／AI，開發也用了 Claude Code，ai_in_operation 設為 true。",
+    "案例的限制很重要：成本未登入會排除毛利、匯率手動維護、OCR 需人工確認、僅限帳號權限內使用，第 5 格已呈現，不要畫成全自動。",
+    "案例有列出訂單筆數、客戶數等數字，漫畫與說明刻意不放具體數字。",
+    "畫面一律用色塊、泡泡與灰色色條，不要出現客戶名、金額或網址。",
+    "案例若已有封面圖或截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。"
+  ]
+}

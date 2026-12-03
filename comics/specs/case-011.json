@@ -1,0 +1,45 @@
+{
+  "number": 11,
+  "id": "ehs-training-materials",
+  "title": "AI 職安衛教育訓練教材製作",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a safety and health training room in a factory office. A projector wall shows a dense, grey, text-heavy slide made only of tiny grey lines (no readable writing). Several coworkers in work clothes, clearly different people from the main cast (one yawning, one resting his chin on his hand, one looking at a phone), sit at a long table. Xiao Li stands at the front holding a thick binder of regulation pages, looking worried. Lao Chen sits at the back with arms crossed. Ping-zai is not in this panel. Mood: boring, heavy text, nobody absorbing the safety rules.",
+      "caption": "職安衛教育訓練教材多半是大量文字，內容枯燥，同仁不容易吸收。"
+    },
+    {
+      "role": "想法",
+      "scene": "an office desk with a laptop. Xiao Li types a request in a chat window shown only as abstract bubbles and grey bars, with a pile of regulation pages beside the laptop. Ping-zai sits on the desk next to the laptop, waving one arm at the screen like a friendly guide. Lao Chen leans in from the side and points at the pile of pages with a curious look. Mood: a spark of an idea, ask GPT to reorganize the key points.",
+      "caption": "小李把法規與安全知識交給 GPT，請它先整理重點、換成簡單易懂的說法。"
+    },
+    {
+      "role": "做法",
+      "scene": "a bright office where the laptop screen shows a colorful safety poster being generated: abstract icons only, such as a car, a motorcycle, a sun with heat waves, a rain cloud, a person on a ladder, a chemical bottle with a warning triangle, each with grey bars. Xiao Li watches the poster appear with delight. Ping-zai stands on the desk holding a small paper poster like a showcase. Lao Chen smiles beside them. Mood: text turning into pictures, excited.",
+      "caption": "GPT 把文字內容做成圖文並茂的宣導海報，像防禦駕駛、預防中暑、高空墜落等主題。"
+    },
+    {
+      "role": "做法（續）",
+      "scene": "a factory work area. Xiao Li holds up a phone to take a photo of a machine area with a rotating part and a stack of boxes. Next to it, the laptop shows the same photo with red circles and arrows marking risk spots, and a second image of an improved, tidier version with a guard fitted, all drawn only as abstract shapes and grey bars. Ping-zai stands on a nearby crate pointing at the red circles. Lao Chen studies the before and after pictures. Mood: curious, practical, risk spots found.",
+      "caption": "依現場照片標註風險位置，並產生改善前後的模擬對比圖。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a meeting room table. A safety and health specialist, clearly a different person with a green safety vest and glasses, carefully reviews a printed poster with a pen, checking beside an open regulation book with abstract page lines. Xiao Li waits nearby holding the laptop. Ping-zai sits on the table beside the poster with a small checkmark-shaped sign made only of a tick shape. Lao Chen nods slowly with a serious expression. Mood: careful review before anything is released.",
+      "caption": "產出的圖像與說明，要由職安衛專業人員確認符合法規與現場，才能正式對外宣導。"
+    },
+    {
+      "role": "成果",
+      "scene": "a training room again, now with a colorful poster wall of abstract safety icons (car, sun, ladder, chemical bottle, rotating gear) on the projector and on the walls. The same coworkers from the first panel now sit upright, looking at the posters with interest, one pointing and smiling. Xiao Li presents happily at the front. Ping-zai stands on the table cheering with raised arms. Lao Chen gives a thumbs up from the back. Mood: lively, easier to understand, willing to learn.",
+      "caption": "圖像化的教材更直觀，職安衛中心也能自己快速做出宣導教材。"
+    }
+  ],
+  "notes": [
+    "這個案例的核心是用 GPT 協助整理教材與產生海報，AI 在製作教材時使用，所以說明文字可以提到 GPT。",
+    "案例的限制是 AI 產生的圖像與說明必須由職安衛專業人員確認，第 5 格刻意畫出複核過程，不要畫成『一鍵完成就能發佈』。",
+    "案例沒有提供量化效益，成果只寫『更直觀、更容易理解』，不要畫出分數或比例。",
+    "ChatGPT 容易在海報裡畫出亂碼文字，請提醒它所有海報只用圖示與灰色色條，不要有文字。",
+    "案例若已有封面圖或海報截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。"
+  ]
+}

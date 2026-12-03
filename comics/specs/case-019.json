@@ -1,0 +1,45 @@
+{
+  "number": 19,
+  "id": "case-019",
+  "title": "宏全集團 AI 授權需求評估計算機",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a management meeting room. Several department heads, clearly different people in business wear, each hold a request form with a different size of stack, while one points at a big headcount board made of colored blocks. Xiao Li sits with a laptop at the end, looking unsure how to judge them. Lao Chen frowns with arms crossed. Ping-zai is not in this panel. Mood: requests based on headcount or feeling, hard to explain and compare.",
+      "caption": "工具授權常依部門人數或主觀感覺申請，缺少一致標準，也很難說明理由。"
+    },
+    {
+      "role": "想法",
+      "scene": "a laptop showing a simple calculator page: a few question cards each with a slider icon and a set of option buttons, and a result card with a meter icon, all with grey bars. Xiao Li smiles at it. Ping-zai stands on the table next to the laptop pointing at the question cards like a guide. Lao Chen leans in with interest. Mood: a spark of an idea, answer a few questions to get a suggestion.",
+      "caption": "用簡單問答，把工作頻率、節省時間、適用程度等需求轉成可說明的授權建議。"
+    },
+    {
+      "role": "做法",
+      "scene": "a close view of a department head, clearly a different person, answering on a laptop, with input boxes for team size and potential users drawn as grey bars, and a small warning icon where the user count would exceed the team total. Ping-zai sits on the desk beside the laptop pointing at the warning icon. Xiao Li looks on. Mood: easy input, mistakes caught.",
+      "caption": "填單位人數和潛在使用人數，再回答工作需求與使用模式，輸入不合理時會提醒。"
+    },
+    {
+      "role": "做法（續）",
+      "scene": "the laptop shows a result area with a gauge, a seat count icon and a bundle of key icons for license groups, and a rule panel opened with weights drawn as bars of different lengths. Xiao Li clicks a copy icon. Ping-zai stands on the desk holding a small tape measure prop. Lao Chen nods. Mood: transparent rules, result updates instantly.",
+      "caption": "選項一改，需求指數、使用人數與授權組數立即更新，計算規則也公開。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "a meeting table where Lao Chen and a budget officer, clearly a different person with a calculator and a folder, discuss the printed result together with icons of a money bag, a policy book and a shield. Xiao Li listens. Ping-zai sits on the table pointing at the three icons. Mood: the result is a reference, budget and policy still apply.",
+      "caption": "計算結果只是配置參考，還要搭配預算、政策與資安規範，填答也要以多數實際使用者為準。"
+    },
+    {
+      "role": "成果",
+      "scene": "a meeting room where a department head, a different person, shows the copied summary on a tablet to the management reviewers, and a comparison board of several units uses colored bars. Xiao Li and Lao Chen nod. Ping-zai stands on the table cheering with raised arms. Mood: clear basis, easy to compare, fair allocation.",
+      "caption": "申請單位有了一致的依據，管理單位也能用同一標準比較各單位需求。"
+    }
+  ],
+  "notes": [
+    "這個計算機運作時只是加權計分的公式，沒有用 AI（AI 只用在協助開發與畫面裝飾），所以說明文字不寫『AI』，改用『工具授權』。",
+    "案例的限制：結果只是資源配置參考，仍須配合預算、政策與資安規範，第 5 格已呈現，不要畫成計算機決定一切。",
+    "案例寫到 2～3 分鐘可取得建議，但這是單位自述的使用感受，說明文字刻意不放具體數字。",
+    "畫面只用滑桿、卡片與灰色色條，不要出現數字或單位名稱；PET 包材品牌線稿只是畫面裝飾，漫畫不必畫。",
+    "案例若已有封面圖或截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。"
+  ]
+}
