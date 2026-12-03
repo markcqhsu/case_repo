@@ -1,0 +1,45 @@
+{
+  "number": 71,
+  "id": "case-071",
+  "title": "BF 整合式生產管理系統",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a factory production line where a machine winds material onto rolls with paper cores; finished rolls are stacked on a cart and packed cartons sit nearby. Xiao Li sits at a small table hand-writing on a paper core roll with a marker, a messy pile of paper slips and crossed-out scribbles beside him (only scribbles, no readable writing), looking slow and frustrated. In the background Lao Chen walks briskly toward the machine with a worried look and a drop of sweat, to check the machine in person. Ping-zai is not in this panel. Mood: slow manual work, mistakes, supervisor having to run to the floor.",
+      "caption": "紙芯標籤靠手寫，又慢又容易出錯；主管想知道機台狀況，還得走到現場。"
+    },
+    {
+      "role": "標籤站（想法）",
+      "scene": "a tablet is mounted on a stand next to the machine as a label station. On the screen are three big abstract buttons: a work-order document icon, a roll icon and a printer icon (highlighted), each with only a grey bar. Xiao Li presses the print icon with a finger. Beside the tablet a small desktop label printer is printing a strip label that shows only a small QR-style square and grey bars. Ping-zai stands on the table next to the tablet like a friendly guide, pointing at the screen. Lao Chen watches nearby, impressed. Mood: a spark of an idea, enter once and print automatically.",
+      "caption": "平板上的標籤站，工單資料只要輸入一次，就能自動編捲號、列印每一捲的標籤。"
+    },
+    {
+      "role": "資料送到中央伺服器",
+      "scene": "Xiao Li sticks a freshly printed label (abstract QR-style square and grey bars only) onto a paper-core roll. Behind him, glowing Wi-Fi wave icons rise from the tablet and travel along a dotted line through the air to a small server computer on a shelf with a few blinking indicator lights and a folder-archive icon. Ping-zai stands beside the server, looking at the incoming data cards with a pleased expression. Mood: every roll is recorded automatically, traceable.",
+      "caption": "每一捲的資料即時送到中央伺服器，保存成可追溯的紀錄。"
+    },
+    {
+      "role": "即時看板",
+      "scene": "Lao Chen sits comfortably in the office holding a phone, with a laptop beside him. The screen shows a live dashboard: four machine cards in a row, each with a colored status light (green or yellow), a small person icon and grey bars, a round speed gauge with a small flag marking the target, and a shift timeline bar made of colored segments (many green segments with a few grey gaps). He smiles and does not need to leave his seat. Xiao Li can be seen small in the background at the machine giving a thumbs-up. Ping-zai sits on the desk next to the laptop, waving. Mood: relaxed, instantly knowing the machine status without walking to the floor.",
+      "caption": "主管用手機或電腦看即時看板，機台狀態、速度和班別時間軸一目了然。"
+    },
+    {
+      "role": "班別摘要與歷史資料",
+      "scene": "end of shift. Xiao Li enters good-piece and scrap quantities on the tablet; a small scale icon and an arrow turn the scrap into a number of sheets (shown only as abstract icons). A summary sheet comes out with a chat-bubble icon and a spreadsheet icon next to it (no brand logos). Another small screen shows a magnifying-glass icon over a list of history records. Ping-zai holds a little magnifying glass prop over the history list. Lao Chen nods approvingly. Mood: quick shift summary, history available to look up.",
+      "caption": "工單結束輸入良品與廢料，系統自動換算並產生班別摘要，可複製到 LINE 或匯出 Excel。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright view of the production floor: four machines in a row, each with a small green light on top and a small tablet on a stand. Xiao Li stands happily by the first machine with a thumbs-up. Lao Chen and a second operator (a clearly different person, in a teal uniform with a green cap) look at a wall screen that shows a simple upward arrow and bar icons (no numbers). Ping-zai stands in front holding a small flag. Mood: rolled out on several machines, a calm, satisfied team. Do not show specific numbers.",
+      "caption": "已在 4 台機台上線，生產單位回報產能提升；實際幅度仍需用明確的量測方法確認。"
+    }
+  ],
+  "notes": [
+    "這套系統是**標籤站、伺服器與看板**，運作時沒有用 AI（AI 只用在協助開發與分析歷史資料）。所以瓶仔在漫畫裡只是導覽吉祥物，說明文字不寫「AI」。",
+    "案例的限制：裝置要和伺服器在同一個網路、需固定 IP 和資訊部門設定、閒置原因還無法區分。這些細節不畫進漫畫，但**不要畫成不用任何網路設定就能用**。",
+    "案例 71 的畫面截圖原本就遮掉了作業員姓名與客戶欄位，漫畫裡**不要出現真實姓名、客戶名、工單號或機台編號**，看板一律用灰色色條。",
+    "產能數字（每小時 5.6 箱到 9 箱以上）是生產單位回報的，漫畫與說明文字都**不放具體數字**。",
+    "這個案例已有封面圖與看板截圖，漫畫放在頁面「執行成果、產生價值」後面，不取代它們。"
+  ]
+}
