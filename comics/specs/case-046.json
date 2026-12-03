@@ -1,0 +1,44 @@
+{
+  "number": 46,
+  "id": "case-046",
+  "title": "生成式 AI 輔助飲料廠噪音作業危害預防教育訓練",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a training room in a beverage factory. A projected slide shows a static page with dense text lines and a few small icons (grey bars only). Several trainees (clearly different people in factory uniforms) sit with glazed, sleepy faces; one yawns. Xiao Li stands at the front as the instructor with a pointer, looking a bit helpless. Ping-zai is not in this panel. Mood: abstract noise rules are hard to connect with real work.",
+      "caption": "傳統噪音教育訓練多是文字、法規和靜態簡報，員工很難和自己的工作連結起來。"
+    },
+    {
+      "role": "想法",
+      "scene": "a safety officer's desk. Xiao Li sits at a laptop where a chat window and an image-generation panel are open, showing cute chibi-style factory characters, a conveyor, a forklift and filling machines as small thumbnails. Ping-zai sits on the desk next to the laptop looking at the thumbnails with excitement. Lao Chen stands behind, nodding. Mood: why not turn noise topics into familiar factory scenes.",
+      "caption": "職安人員決定用生成式 AI 把抽象的噪音知識，變成飲料工廠裡熟悉的 Q 版情境。"
+    },
+    {
+      "role": "做法",
+      "scene": "Xiao Li places a row of storyboard cards on a table, each card a tiny chibi scene (a conveyor with sound-wave arcs, a motor, a forklift, a packer). A tablet beside him shows a short animation preview with a play-button triangle. Ping-zai stands on the table holding a clapperboard prop. Mood: scripting and storyboarding scenes one by one.",
+      "caption": "他先規劃課程架構，再設計腳本與分鏡，用 AI 生成 Q 版人物、設備和噪音情境動畫。"
+    },
+    {
+      "role": "情境教材",
+      "scene": "a lively chibi-style illustration on a large screen in the training room: a bottling line with machines, motors and a conveyor; curved sound-wave arcs radiate from the machines and grow toward a worker figure wearing earplugs. Beside it, small icons of an earmuff and a sound-barrier panel. Xiao Li explains while Ping-zai stands on the lecture table pointing at the screen. Mood: visual, easy to understand.",
+      "caption": "動畫呈現噪音怎麼產生、傳到人身上，也說明耳塞耳罩和工程改善。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li and a safety-and-health officer (clearly a different person, in a navy vest with glasses) review slides on a monitor, checking earplug placement and machine details with a magnifying glass icon and a checklist, with a tiny warning triangle on a slide where a detail looks wrong. Lao Chen holds a regulation binder. Ping-zai sits on the desk holding a checklist prop. Mood: professional content must be verified by humans.",
+      "caption": "法規與專業內容要由職安人員確認，設備、PPE 和動作都要逐頁檢查，動畫不能取代風險評估。"
+    },
+    {
+      "role": "成果",
+      "scene": "the training room again, now lively: trainees (clearly different people in factory uniforms) watch the animated screen attentively, a few nodding and one raising a hand. Xiao Li teaches with a smile, Lao Chen stands at the back with a satisfied look. Ping-zai sits on the front desk holding a small flag. Mood: engaged learning, a reusable approach.",
+      "caption": "完成噪音教育訓練教材與情境動畫，並建立可延伸到其他職安主題的 AI 教材製作模式。"
+    }
+  ],
+  "notes": [
+    "這個案例的 AI 用在製作教材（課程整理、Q 版圖像、動畫），不是某個軟體系統運作時用 AI；因為 AI 是案例的核心做法，caption 有提到 AI，所以 ai_in_operation 設為 true。",
+    "案例限制：AI 生成的法規、設備、PPE 與動作都需人工確認，第 5 格已呈現；不要畫成「AI 做完就能直接用」。",
+    "ChatGPT 容易畫錯耳塞耳罩的佩戴方式與機台外觀，請檢查；投影片與標示只用圖示，不要出現文字。",
+    "案例已有的教材與動畫成果不被取代，漫畫放在「執行成果、產生價值」後面。"
+  ]
+}

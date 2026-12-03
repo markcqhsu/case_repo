@@ -1,0 +1,44 @@
+{
+  "number": 48,
+  "id": "case-048",
+  "title": "生成式 AI 輔助危險能量控制、上鎖掛牌與感電危害預防教育訓練",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a factory maintenance area with a packing machine whose stop button has been pressed and indicator light is off, yet a hose with pressure icons, a raised heavy part held up by a spring icon and a cable with small spark icons hint at hidden energy. Xiao Li leans toward the machine with a wrench, about to reach in, relaxed and unaware. Ping-zai is not in this panel. Mood: machine stopped but not truly safe, danger about to happen.",
+      "caption": "按下停止鈕只是設備停了，電、氣、壓力和重力的能量可能還在，一伸手就可能受傷。"
+    },
+    {
+      "role": "想法",
+      "scene": "a training room. Lao Chen stands next to a projector showing a big stop-sign icon beside a lock icon and a battery icon with a not-equal sign (abstract). Xiao Li and other trainees (clearly different people in factory uniforms) listen. Ping-zai stands on the lecture table pointing at the projected image. Mood: stopped does not mean isolated.",
+      "caption": "核心觀念只有一句：設備停止運轉，不代表危險能量已經隔離。"
+    },
+    {
+      "role": "做法",
+      "scene": "a step-by-step flow shown as cute chibi illustrations along a wall: a machine with its power switch off, a lock and tag icon on a disconnect switch, a hose valve being closed, a pressure gauge dropping, and a check-mark with a tester icon. Xiao Li follows the steps in order. Ping-zai stands beside the wall pointing to each step. Mood: clear order from isolating to locking to releasing.",
+      "caption": "教材把流程視覺化：辨識、隔離、上鎖掛牌、釋放殘留能量，再做零能量驗證。"
+    },
+    {
+      "role": "角色界線",
+      "scene": "three workers side by side: Xiao Li in the teal work uniform, an operator (clearly a different person, yellow vest) pointing at the stop and lock icons, and an electrician (clearly a different person, blue coverall with insulated gloves) at an electrical cabinet with a lightning icon. Colored lines on the floor mark three zones. Ping-zai stands in the middle holding a small flag. Mood: each role knows how far it can go.",
+      "caption": "不同角色可以做到哪一步不一樣，電氣作業還是要由專業人員依公司規範執行。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li and a safety officer (clearly a different person, navy vest, glasses) stand at a real machine with a checklist and a flashlight, locating isolation points. Lao Chen holds a procedure binder. A hardhat and gloves lie on a table with a crossed-out icon beside them, showing PPE does not replace isolation. Ping-zai sits on a toolbox holding a magnifying glass. Mood: each machine needs its own check.",
+      "caption": "每台設備的隔離點和釋能方式都要實際確認，教材不能取代，PPE 也不能取代上鎖掛牌。"
+    },
+    {
+      "role": "成果",
+      "scene": "a training room scene with a quiz slide of multiple-choice icons on a projector; trainees (clearly different people in factory uniforms) raise cards, Xiao Li smiles, Lao Chen applauds. A chibi poster on the wall shows four simple icons for isolate, lock, release and verify. Ping-zai stands in front holding a small flag. Mood: key idea understood, a reusable training model.",
+      "caption": "完成正式教育訓練教材，結合情境圖、影片與判斷題，也能延伸到不同設備。"
+    }
+  ],
+  "notes": [
+    "這個案例的 AI 用在製作教材，不是系統運作時用 AI，且說明文字不需要提 AI，所以 ai_in_operation 設為 false。",
+    "案例的限制（教材不能取代每台設備的實際隔離程序、PPE 不能取代斷電隔離）已放進第 5 格，請不要畫成「看完教材就可以自己動手維修」。",
+    "畫面中的鎖、牌、儀表只用圖示，不要出現文字或實際機台編號；ChatGPT 容易畫錯上鎖掛牌的位置與電氣設備外觀，請檢查。",
+    "案例已有教材與影片成果，漫畫放在「執行成果、產生價值」後面，不取代它們。"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "number": 45,
+  "id": "case-045",
+  "title": "健康管理系統",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "an occupational-health nurse office in a factory. Xiao Li, wearing a white nurse-style coat over his teal work uniform to indicate his role, is surrounded by paper health-check reports, spreadsheet printouts and email icons, with sticky notes marking overdue items, trying to match them. Lao Chen looks concerned in the doorway. Ping-zai is not in this panel. Mood: scattered records, easy to miss follow-ups.",
+      "caption": "健檢報告、文件和追蹤紀錄散在紙本、試算表和郵件裡，待簽核和逾期案件很容易漏掉。"
+    },
+    {
+      "role": "想法",
+      "scene": "Xiao Li at a desk looking at a planning whiteboard that shows a person icon in the center with arrows to document, doctor, nurse and calendar icons (grey bars only). Ping-zai stands on the desk pointing at the central person icon like a guide. Lao Chen nods. Mood: an idea to build everything around each employee.",
+      "caption": "規劃以員工為中心，建立健康資料與追蹤案件的管理平台。"
+    },
+    {
+      "role": "做法",
+      "scene": "a web platform shown on a monitor: an employee profile card with a person icon, a document upload area, and a step flow of colored dots from file creation to review to doctor approval to follow-up, all with icons only. A second employee (clearly a different person, in a light-blue shirt) enters a measurement on a phone with a small cuff icon. Ping-zai stands next to the monitor holding a pointer stick. Mood: employee self-report and files in one place.",
+      "caption": "員工可自填血壓血糖、補交文件，職護審核後送醫師簽核，流程集中在同一平台。"
+    },
+    {
+      "role": "逾期提醒",
+      "scene": "calendar and bell icons on a monitor, with a list of cases shown as colored bars (red for overdue, yellow for pending, green for done), and a notification bubble popping on a phone held by Xiao Li. A doctor (clearly a different person, in a white coat with a stethoscope and short dark hair) reviews an approval list at a desk in the background. Ping-zai sits on the desk holding a bell prop. Mood: reminders sent by clear rules, doctor approves.",
+      "caption": "待簽核與逾期案件依期限規則自動通知，醫師簽核、分級變更和處理情形都有紀錄。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li and the doctor (clearly a different person, white coat and stethoscope) review a document-extraction panel: a medical report icon on the left, and on the right extracted fields drawn as grey bars with a small check-mark button waiting for a human hand to approve. A lock icon with an eye icon beside it suggests limited access. Ping-zai sits on the desk holding a checklist prop. Mood: AI suggestions are only drafts, professionals confirm.",
+      "caption": "AI 擷取只是草稿，必須由職護核對；分級與處置由專業人員確認，個資依權限控管。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright office with a roadmap board on a wall showing three stages as simple icons, the first marked as planned and the last as future. Xiao Li, Lao Chen and the doctor (clearly a different person, white coat) stand together looking at it. A desk monitor shows a tidy dashboard with grey bars. Ping-zai stands in front holding a small flag. Mood: hopeful but cautious, still a plan awaiting validation.",
+      "caption": "這是規劃中的案例，預期能讓追蹤進度更清楚；實際成效仍待導入後驗證。"
+    }
+  ],
+  "notes": [
+    "這是「案例規劃」，尚未實際建置上線，所以第 6 格用路線圖表示規劃階段，不要畫成已完成。",
+    "案例中 AI 用於文件擷取與歷程摘要，且由職護核對，第 5 格已呈現；分級、簽核、處置都由專業人員決定。",
+    "健康資料屬敏感個資，圖中不放真實姓名、數值或診斷；血壓等只用圖示，不放數字。",
+    "畫面與報告請只用灰色色條與圖示，ChatGPT 容易自己生出亂碼文字，請檢查。"
+  ]
+}

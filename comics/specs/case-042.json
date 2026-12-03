@@ -1,0 +1,44 @@
+{
+  "number": 42,
+  "id": "case-042",
+  "title": "國內COA 自動建立",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a warehouse next to a beverage factory with stacked pallets of bottle cartons. Xiao Li holds a phone to photograph a pallet, and a paper shipping form on a clipboard in his other hand is covered in scribbles only. In the foreground of the same panel a second Xiao Li-sized inset shows him at a computer typing entries one by one, with a clock icon and a tired, sweating face. Ping-zai is not in this panel. Mood: repeated hand-writing and typing, a busy peak season.",
+      "caption": "出貨要先拍照、手寫出貨表，再到 EIP 逐筆登打 COA，旺季尤其辛苦，也曾打錯日期和數量。"
+    },
+    {
+      "role": "想法",
+      "scene": "an office desk. Xiao Li looks at a familiar spreadsheet shipping table on his monitor with columns of grey bars and date and quantity icons. Ping-zai stands on the desk beside the monitor, pointing at the table as if saying just fill this one in. Lao Chen leans in with an interested expression. A lightbulb icon floats above. Mood: just use the familiar table and let a program do the rest.",
+      "caption": "想法很簡單：同仁只在熟悉的 Excel 出貨表輸入資料，其餘交給程式。"
+    },
+    {
+      "role": "做法",
+      "scene": "Xiao Li types the manufacturing date and quantity into the spreadsheet shipping table, then clicks a run button on a small Python tool window (icons only, a play-button triangle). Ping-zai sits on the keyboard side of the desk watching with a thumbs-up. Lao Chen stands behind with a coffee cup, impressed. Mood: easy input, no new system to learn.",
+      "caption": "出貨資訊輸入出貨表後執行程式，不需要學新系統。"
+    },
+    {
+      "role": "自動建立",
+      "scene": "a split-view scene: on the left a database icon marked only by a magnifying glass, representing daily audit data, with data cards flowing along a dotted line; on the right an internal company web system where a form fills itself in and a PDF document icon pops out. Xiao Li watches with a satisfied smile; Ping-zai stands beside the monitor holding a stopwatch prop. Mood: data matched automatically, document produced in minutes.",
+      "caption": "程式比對 IRP 的每日稽核數據，自動登入 EIP 建立 COA 並產生 PDF。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li holds a printed document sheet (only grey bars and a seal-shaped icon) and checks it against the shipping table with a pen. Small warning icons nearby: a table with misaligned columns, an hourglass for audit data not yet filled in. Lao Chen stands next to him and reviews too. Ping-zai sits on the desk holding a checklist prop. Mood: careful verification before shipping.",
+      "caption": "出貨表格式要固定、當日稽核數據要先填好，產出的 COA 仍要同仁確認後才能隨貨出貨。"
+    },
+    {
+      "role": "成果",
+      "scene": "a dispatch dock: a truck loads pallets of cartons, a staff member (clearly a different person, in a teal uniform with a green cap) hands a PDF document sheet to a driver. Xiao Li gives a thumbs-up with a relaxed face; Lao Chen smiles. Ping-zai stands in front holding a small flag. A small clock icon with a short arc suggests saved time (no numbers). Mood: peak-season shipments handled calmly.",
+      "caption": "一廠與二廠國內出貨已上線，登打時間大幅縮短、錯字減少，旺季也能穩定出 COA。"
+    }
+  ],
+  "notes": [
+    "這個工具是 Python 自動化程式，運作時沒有用 AI（Claude 只用在協助寫程式與除錯），說明文字不寫「AI」。",
+    "案例寫到每日約 45 分鐘縮短為約 3～5 分鐘，caption 只用「大幅縮短」，不放具體數字，避免與實測不一致。",
+    "第 5 格呈現限制：出貨表格式固定、IRP 數據要先填、COA 仍需人工確認。不要畫成「按一下就直接出貨」。",
+    "畫面上的 COA、出貨表、系統畫面請只用灰色色條與圖示，ChatGPT 容易自己生出亂碼文字；不要出現客戶名、料號或真實數字。第 1 格若 ChatGPT 畫不好「兩個動作」，可改成單一動作。"
+  ]
+}

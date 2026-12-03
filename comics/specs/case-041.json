@@ -1,0 +1,44 @@
+{
+  "number": 41,
+  "id": "case-041",
+  "title": "工作日誌彙整優化",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a quality-assurance office beside a beverage factory floor. Xiao Li sits at a desk with a tablet leaning on a stand on his left and a large spreadsheet on a monitor on his right, copying from one to the other by hand, with a tired look and a stack of paper forms beside him. A clock-shaped icon floats above his head to show time passing. Through the window, machines run in a row. Ping-zai is not in this panel. Mood: tedious repeated copying, risk of typing mistakes.",
+      "caption": "每天早晚班都要把平板上的稽核資料，一台一台謄寫到 Excel 工作日誌，費時又容易抄錯。"
+    },
+    {
+      "role": "想法",
+      "scene": "the same office. Xiao Li holds the tablet showing a simple audit form with checkboxes and grey bars (abstract icons only). Ping-zai stands on the desk next to the tablet, pointing at it like a guide. Lao Chen leans in from the side with a curious, interested expression. A dotted arrow icon goes from the tablet to a spreadsheet icon on the monitor. Mood: a spark of an idea, the data already exists digitally so why copy it again.",
+      "caption": "稽核資料早就在 IRP 系統裡了，何必再用人工搬一次？"
+    },
+    {
+      "role": "做法",
+      "scene": "Xiao Li sits at the desk using a small tool window on the monitor: two simple input boxes (a calendar icon and a person icon) and one big start button, all shown as abstract icons with grey bars. Ping-zai sits on the desk beside the keyboard pointing at the start button. Lao Chen stands behind, nodding. Mood: simple, only two things to enter.",
+      "caption": "只要輸入報表日期和稽核人員姓名，按下開始，程式就接手。"
+    },
+    {
+      "role": "自動匯出",
+      "scene": "a split-view scene: on the left a browser window with a report-system icon logging in by itself (a cursor arrow moves on its own), a CSV file icon flying out; on the right a spreadsheet work-log with rows filling in automatically, with colored cells appearing one after another. Xiao Li watches with arms crossed and a pleased face. Ping-zai stands on the desk holding a small stopwatch prop. Mood: automatic, quick, no hand copying.",
+      "caption": "程式自動登入 IRP 下載當天報表檔，再依各產品格式填進工作日誌，約一到兩分鐘完成。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li carefully reviews the filled spreadsheet on the monitor with a pen in hand and a magnifying glass icon over a few rows, while a small calendar and an hourglass icon float nearby to suggest the audit must be recorded first. Another monitor shows a browser window that he must keep open, with a small warning triangle icon. Ping-zai sits on the desk holding a checklist prop. Lao Chen stands nearby reading the work-log with a thoughtful look. Mood: careful checking, steady and responsible.",
+      "caption": "同仁要先完成稽核記錄、執行時不關視窗，匯出後仍要確認內容，每種產品用各自的版本。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright factory-side office. Xiao Li smiles, relaxed, standing up to walk out toward the production line with his tablet, leaving the finished work-log on the monitor. Lao Chen reads the work-log on a laptop and writes a reply with a pen icon. A second staff member (clearly a different person, in a teal uniform with a green cap) gives a thumbs-up in the background. Ping-zai stands in front holding a small flag. Mood: time saved for floor audits, no more copying.",
+      "caption": "已在一廠與二廠上線，免去逐台謄寫、避免抄錯，省下的時間可投入現場稽核。"
+    }
+  ],
+  "notes": [
+    "這個工具是 Python 匯出程式，運作時沒有用 AI（Claude 只用在協助寫程式與設計操作介面），所以說明文字不寫「AI」。",
+    "案例的限制（各產品要用各自版本、須先完成稽核記錄、執行中不可關視窗、網站格式變更要改程式）已放進第 5 格，不要畫成「完全不用人看」。",
+    "螢幕、報表、日誌一律只用圖示和灰色色條，ChatGPT 容易在畫面上亂生文字，請檢查並重畫；不要出現真實機台編號、料號或人名。",
+    "案例寫到約 1～2 分鐘完成，是案例自己的成果描述，caption 有保留；若有封面圖或截圖，漫畫放在「執行成果、產生價值」後面。"
+  ]
+}
