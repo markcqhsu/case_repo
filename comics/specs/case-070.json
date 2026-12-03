@@ -1,0 +1,45 @@
+{
+  "number": 70,
+  "id": "case-070",
+  "title": "標籤廢料單位換算系統",
+  "ai_in_operation": false,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a label slitting production area with a slitting machine and rolls of film. Xiao Li, in a teal work uniform and white safety helmet, sits at a small table with a calculator and a waste report form, tapping buttons with a frown, a scrap box and a roll of cut-off film beside him. A warehouse assistant (clearly a different person, in a navy polo) checks his work with a pencil and looks tired near a wall clock hinting at overtime. Ping-zai is not in this panel. Mood: slow hand calculation of kilograms, pieces and meters, easy to make mistakes.",
+      "caption": "分切後的廢料要手算公斤、片數和公尺才能填報表，慢又容易算錯。"
+    },
+    {
+      "role": "想法",
+      "scene": "near the machine. Lao Chen, grey hair, round glasses, dark blue jacket, holds up a printed QR-style square and sticks it onto the machine's side panel, while Xiao Li watches with a spark of interest. A small spreadsheet icon with grey rows floats above, linked to the QR square by a dotted line to suggest one shared data file. Ping-zai stands on the machine's work table pointing at the QR square. Mood: a QR code on every machine, one shared data source.",
+      "caption": "在每台機台貼上換算用 QR Code，數值都取自全廠共用的同一份 BOM。"
+    },
+    {
+      "role": "做法",
+      "scene": "Xiao Li scans the QR square on the machine with a phone; the phone shows a simple converter page with a work-order dropdown icon, three input boxes shown as grey bars with icons (a weight scale, a stack of sheets, a ruler), and one box filled in with a green highlight. Ping-zai sits on the machine table beside the phone, pointing at the filled box. Mood: scan, pick the work order, enter one value.",
+      "caption": "掃 QR Code、選工單代號，輸入公斤、片數或公尺任一個數值。"
+    },
+    {
+      "role": "結果",
+      "scene": "a phone close-up held in Xiao Li's hand: the three value boxes are all filled in green with a small equals-sign icon between them, plus a small conversion-ratio badge under them. He copies the numbers onto a waste report form on a clipboard with a pen. A tiny calculator icon is set aside with a cross over it. Ping-zai stands on the clipboard edge, giving a thumbs-up. Mood: the other two values appear instantly, ready to fill in.",
+      "caption": "系統立刻算出其餘兩個數值和換算率，直接填進廢料報表。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Xiao Li looks at the phone showing an orange warning bar and a work-order icon with a half-empty data card (missing data), then picks up the calculator and the paper method again. In the background Lao Chen and a planning staff member (clearly a different person, a woman with short black hair in a light-blue shirt) edit the spreadsheet icon on a laptop to fix data. A small Wi-Fi icon shows the phone must be on the same network as the server. Ping-zai stands on the table pointing at the warning bar. Mood: when data is missing or odd, report it and calculate by hand.",
+      "caption": "工單不在 BOM 或資料不全時不換算，要通報並改用手算；也需連同一個 Wi-Fi。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright factory floor with several slitting machines in a row, each with a small QR-style square on its side panel. Xiao Li and the warehouse assistant in a navy polo (clearly different people) smile, with the assistant finishing earlier and closing the report folder. Lao Chen nods near a wall dashboard of simple colored bars that look the same everywhere. Ping-zai stands in the foreground holding a small flag. Mood: officially rolled out, consistent numbers across stations; no numbers shown.",
+      "caption": "2026/11/24 起正式上線，各站別與儀表板的數值都來自同一份 BOM。"
+    }
+  ],
+  "notes": [
+    "這個換算工具運作時沒有用 AI（AI 只用在協助寫換算邏輯與驗證公式），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。",
+    "案例限制：只適用單排分切產品與 BL、BF、BFR、BCC 站別，且 BOM 資料不完整的代號不換算、須改手算；第 5 格刻意畫出，不要畫成萬能。",
+    "案例沒有量化的工時或加班節省，成果格只寫已上線與數值一致，不放數字。",
+    "工單代號、公斤、片數、公尺等數值一律不要畫出，輸入框只用色塊與灰色色條。",
+    "ChatGPT 容易把分切機畫得不像，請它維持簡單的機台與膜捲示意；案例若已有截圖，漫畫放在成果後面。"
+  ]
+}

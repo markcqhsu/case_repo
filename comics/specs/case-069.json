@@ -1,0 +1,45 @@
+{
+  "number": 69,
+  "id": "case-069",
+  "title": "THC 情報中心：月報週報整合與業績分析平台",
+  "ai_in_operation": true,
+  "panels": [
+    {
+      "role": "痛點",
+      "scene": "a sales department office. A sales manager (clearly a different person, a man in a grey suit) sits in front of a laptop with many spreadsheet windows stacked and overlapping, each with a different layout of grey bars, flipping between monthly and weekly reports with a puzzled face. Xiao Li, in a teal work uniform and white safety helmet, brings yet another report file on a tablet. Ping-zai is not in this panel. Mood: reports scattered across different formats, months and worksheets, hard to follow one customer over time.",
+      "caption": "各單位的月報、週報格式不同、分散在多份 Excel，要看同一客戶的歷月變化很費力。"
+    },
+    {
+      "role": "想法",
+      "scene": "a meeting room. Lao Chen, grey hair, round glasses, dark blue jacket, points at a wall display showing a platform concept: several report file icons flowing into a single hub with a customer icon in the center and key-and-lock icons around it. Xiao Li and the sales manager in a grey suit watch. Ping-zai stands on the meeting table pointing at the hub. Mood: one place to read the reports, with permissions.",
+      "caption": "整合成一個內部平台，各單位有自己的報告空間，只有被授權的人能看。"
+    },
+    {
+      "role": "匯入核對",
+      "scene": "a laptop where an Excel file icon is dropped into an import window; a preview shows rows as grey bars, with hidden worksheets faded and skipped with a small crossed-eye icon, and a comparison panel with two bars of slightly different lengths and an orange difference marker between them. Xiao Li drags the file in. Ping-zai sits on the laptop edge, holding a small magnifying glass over the difference marker. Mood: check the source, show differences honestly instead of hiding them.",
+      "caption": "匯入時檢查期間與來源，隱藏內容不解析，金額差異直接標出來。"
+    },
+    {
+      "role": "查閱與摘要",
+      "scene": "a large monitor with a performance dashboard: horizontal bars comparing budget and actual per team in green and grey, a trend line, and a customer card expanded to show a timeline of monthly notes with a small sparkle-icon summary box beside a small original-document excerpt icon linked by a thin line. The sales manager in a grey suit points at it. Ping-zai stands on the desk next to the monitor pointing at the excerpt link. Mood: AI-organized progress summaries sit beside the original source.",
+      "caption": "主管看圖表與客戶歷程，AI 整理的進度摘要旁邊都附有原文依據。"
+    },
+    {
+      "role": "核對與限制",
+      "scene": "Lao Chen and the sales manager in a grey suit sit together reviewing a customer card: a summary box on one side and the original excerpt on the other, joined by a line, with an orange question-mark icon on an unconfirmed customer match. A small calculator icon with a gear stands for formal amounts being computed by the program, separate from the AI sparkle icon, and a padlock icon shows login is required. Ping-zai sits on the table holding a tiny stamp. Mood: amounts computed by rules, AI only organizes text, people confirm uncertain matches.",
+      "caption": "正式金額由程式計算，AI 只整理文字；未確認的客戶對應仍要人工核對。"
+    },
+    {
+      "role": "成果",
+      "scene": "a bright office. Xiao Li, the sales manager in a grey suit and a section chief (clearly a different person, a woman with short black hair in a light-blue shirt) look at the platform on a laptop and on a phone, giving thumbs-up; a green check mark icon floats on the wall display. Lao Chen smiles. Ping-zai stands in front holding a small flag. Mood: officially launched and in use for monthly and weekly reports, effects not yet measured; no numbers shown.",
+      "caption": "平台已正式發布，可查閱月報與週報；實際節省工時與使用率尚未量測。"
+    }
+  ],
+  "notes": [
+    "這個平台運作時有用 AI（整理進度、問題與下一步並附來源），所以可寫 AI；但案例強調正式金額由程式計算、AI 不決定權限，第 5 格刻意畫出分工。",
+    "案例明說尚未量測工時節省、使用率或營收影響，成果格不放任何效益暗示或數字。",
+    "案例註明對外展示應使用合成資料，漫畫的報表、客戶、金額、帳號一律只畫色塊與灰色色條。",
+    "隱藏工作表不解析也不送 AI、需登入授權才可閱讀，這些限制要保留，不要畫成人人都能打開。",
+    "ChatGPT 容易在儀表板上亂寫數字與文字，請提醒只畫圖形。"
+  ]
+}
