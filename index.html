@@ -1561,7 +1561,7 @@ function renderDetail(c) {
   const comicCaps = Array.isArray(lc.comic_captions) ? lc.comic_captions : [];
   const comicHtml = (comicImgs.length && comicCaps.length) ? `
     <section class="field comic"><h2 class="field-title">${escapeHtml(flabel('comic'))}</h2>
-      <ol class="comic-grid">${comicImgs.map((src, i) => `<li><figure class="comic-panel"><div class="comic-img"><img src="${escapeHtml(src)}" alt="${escapeHtml(comicCaps[i] || '')}" loading="lazy" decoding="async" width="1200" height="800" /><span class="comic-num" aria-hidden="true">${i + 1}</span></div><figcaption>${escapeHtml(comicCaps[i] || '')}</figcaption></figure></li>`).join('')}</ol>
+      <ol class="comic-grid">${comicImgs.map((src, i) => { const sz = (Array.isArray(c.comic_sizes) && c.comic_sizes[i]) || [1200, 800]; return `<li><figure class="comic-panel"><div class="comic-img" style="aspect-ratio:${Number(sz[0]) || 1200} / ${Number(sz[1]) || 800}"><img src="${escapeHtml(src)}" alt="${escapeHtml(comicCaps[i] || '')}" loading="lazy" decoding="async" width="${Number(sz[0]) || 1200}" height="${Number(sz[1]) || 800}" /><span class="comic-num" aria-hidden="true">${i + 1}</span></div><figcaption>${escapeHtml(comicCaps[i] || '')}</figcaption></figure></li>`; }).join('')}</ol>
     </section>` : '';
 
   const title = escapeHtml(lc.title);
