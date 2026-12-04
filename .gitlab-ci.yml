@@ -34,9 +34,11 @@ deploy:
       else SRC=.
       fi
     - rsync -a --exclude='.git' --exclude='tools' --exclude='/comics' --exclude='.gitlab-ci.yml' "$SRC"/ "$RELEASE_DIR"/
+    - touch "$RELEASE_DIR"           # rsync -a 會把目錄時間設成來源資料夾的舊時間，清理舊版（ls -t）會誤刪最新一版，所以要重設為現在
     - ln -sfn "$RELEASE_DIR" "${DEPLOY_ROOT}/${PROJECT_NAME}/current"
     - |
       cd "${DEPLOY_ROOT}/${PROJECT_NAME}/releases" && \
-      ls -1t | tail -n +$((KEEP_RELEASES + 1)) | xargs -r rm -rf
+      ls -1t | tail -n +$((KEEP_RELEASES + 1)) | xargs -r rm -rf; \
+      echo "current -> $(readlink ${DEPLOY_ROOT}/${PROJECT_NAME}/current)"; ls -lt --time-style=full-iso . | head -8; test -f "${DEPLOY_ROOT}/${PROJECT_NAME}/current/index.html"
   only:
     - main
