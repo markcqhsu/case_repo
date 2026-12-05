@@ -268,6 +268,14 @@
           "AI Development",
           "Rapid Prototyping",
           "Proof of Concept"
+        ],
+        "comic_captions": [
+          "Sales can only explain QR code bottle caps with slides and words, so customers struggle to picture how \"one bottle, one code\" actually works.",
+          "The idea: build a test website and pair it with real cap samples from the closure plant, so customers can scan and try it on the spot.",
+          "The customer scans the cap with a phone, with no app to install, and sees the full interactive page on the first scan.",
+          "Scanning the same code again shows an \"already used\" notice, and the interface can switch between Chinese, English and Thai.",
+          "This is only a demo test version. Going live would still require reviewing personal data, anti-copying, the database, traffic and operations.",
+          "Sales go from \"explaining the feature\" to \"showing it directly\". Customers understand it more easily and are more willing to raise follow-up needs."
         ]
       },
       "zh-CN": {
@@ -613,6 +621,14 @@
           "Claude",
           "GitHub Pages",
           "AI Development"
+        ],
+        "comic_captions": [
+          "When a customer states a need, sales has to dig through various files and ask around before getting a first idea of which production line might fit.",
+          "Production line, equipment, specification and certification data from the group's sites was compiled into a website that can be filtered.",
+          "Users select beverage type, packaging specification, equipment and certification conditions one by one, and the website filters out the lines that fit better.",
+          "Chinese, English and Japanese interfaces are available, and customers can run searches themselves to learn the group's contract manufacturing capability faster.",
+          "Results are only a preliminary reference. Recipes, capacity and scheduling must still be confirmed by the relevant units, and the data must be updated regularly.",
+          "Sales can run a preliminary search on their own, which shortens cross-unit confirmation time and means they no longer depend only on people who know the lines well."
         ]
       },
       "zh-CN": {
@@ -933,6 +949,14 @@
           "Automation",
           "Frontline Operations",
           "Data Organization"
+        ],
+        "comic_captions": [
+          "On site, a stack of transfer orders arrives and has to be read one by one and typed into Excel line by line. With high volume it is slow and error-prone.",
+          "Instead, the transfer orders are photographed or uploaded as PDF, and Claude OCR first reads the date, item number and quantity.",
+          "Upload multiple images or multi-page PDFs at once, and the system recognizes the fields and organizes them into one consistent table.",
+          "After recognition, a person must confirm first. Item numbers not on the list or blurry documents must be checked or filled in by staff.",
+          "Once confirmed, export to Excel with one click in a consistent format, which makes later lookup and inventory management easier.",
+          "On-site staff no longer type line by line. They just upload, confirm and export, leaving time for other work."
         ]
       },
       "zh-CN": {
@@ -1285,6 +1309,14 @@
           "Government Regulations",
           "Administrative Efficiency",
           "Regulatory Management"
+        ],
+        "comic_captions": [
+          "EHS staff have to copy regulation articles from government websites into Excel one by one, which takes time and risks missing something.",
+          "A website was built instead: paste a government regulation URL, and it automatically produces the company's regulation identification register.",
+          "The website fills in the regulation name, article number and article text according to the company's table format, and a browser extension helps with reading.",
+          "It can read several government regulation websites, and the organized result is exported to Excel or PDF for easy filling in and storage.",
+          "The system only organizes the articles. Whether they apply or are complied with, and whether the version and article numbers are correct, must still be confirmed by professionals.",
+          "With the repetitive organizing handled by the website, EHS staff have more time for regulatory judgment, on-site checks and improvement follow-up."
         ]
       },
       "zh-CN": {
@@ -1617,6 +1649,14 @@
           "Flutter",
           "Firebase",
           "AI Development"
+        ],
+        "comic_captions": [
+          "Product specifications are scattered across catalogs, spec sheets and various files, so sales spends time searching when replying to customers.",
+          "The group's product specifications were compiled in one place and built into an iOS product catalog app that can be checked anywhere.",
+          "Enter conditions or tap filters to look up the size, weight, neck type and production site of caps and preforms.",
+          "Data is updated from the backend, so the app does not need to be re-released each time, and sales can see the latest information right at the customer's site.",
+          "App data is for lookup and communication reference only. Official specifications, capacity, minimum order quantity and lead time must still be confirmed by the relevant units.",
+          "The app is officially released on iOS, so sales no longer relies on paper catalogs and finds products more easily."
         ]
       },
       "zh-CN": {
@@ -1990,6 +2030,14 @@
           "Automated Email Dispatch",
           "Batch Processing",
           "Workflow"
+        ],
+        "comic_captions": [
+          "QA staff have to compile shipment data, make COAs, then look up recipients and email customers one by one, which is repetitive and error-prone.",
+          "Creation and dispatch were turned into a standard process: a program generates the COA, and n8n handles sending the email.",
+          "After the shipment date and quantity are confirmed, the program organizes the shipping order into data and automatically generates the matching COA.",
+          "COAs are placed in folders by customer. n8n reads the recipient list, attaches the file automatically and sends it to the main and CC recipients.",
+          "Before running, confirm that the shipment data, COA content, folder names and recipient list are all correct. The process does not replace professional confirmation.",
+          "COA dispatch is more efficient and less error-prone. Once the lists are set up they can be reused, which makes handover easier."
         ]
       },
       "zh-CN": {
@@ -2306,6 +2354,14 @@
           "agenda",
           "flip clock",
           "utility"
+        ],
+        "comic_captions": [
+          "Many people present at the semi-annual report meeting and each has limited time, so it is easy to lose track of time and run over.",
+          "A countdown website was built in a flip-clock style, so everyone can see at a glance how much time is left.",
+          "The agenda is built in. Click an item and its time is filled in automatically, and the agenda content can also be edited.",
+          "It reminds you when time is nearly up and again when time is up, then switches to counting up after overtime. Shown full-screen on a projector, everyone can see it.",
+          "Before the meeting, confirm that the agenda times, sound and projection all work, to avoid problems on the spot.",
+          "Meetings run more on time, and both presenters and the host can keep the pace more easily."
         ]
       },
       "zh-CN": {
@@ -2664,6 +2720,14 @@
           "LLM",
           "Automation",
           "Quality Assurance"
+        ],
+        "comic_captions": [
+          "The QA unit has to send reminders and reports by hand in LINE groups, and also answer questions about shift schedules, extensions and fault troubleshooting at any time.",
+          "Two approaches were planned: a LINE Bot with n8n for proactive push notifications, and another with a cloud database for real-time lookup.",
+          "n8n pushes to-dos, meeting reminders and daily reports on a schedule, and typing a specified keyword also looks up shift schedules and extensions.",
+          "On-site staff tap a product category in the menu, and the bot combines AI with the cloud database to reply with possible causes, countermeasures and reference images.",
+          "The database must be kept updated, rules must be adjusted to avoid wrong sends, and actual fault troubleshooting must still be confirmed by professionals.",
+          "It is already in actual use in the QA group, reducing manual messages and one-by-one replies, and colleagues can look things up on LINE at any time."
         ]
       },
       "zh-CN": {
@@ -3020,6 +3084,14 @@
           "Subtitle Generation",
           "Multilingual",
           "EHS"
+        ],
+        "comic_captions": [
+          "Training videos need a real person to record narration, someone to type out subtitles and a translator, so recording alone takes at least two days per video.",
+          "AI-generated narration voice is used instead, and ChatGPT and Codex help organize transcripts and connect the production workflow.",
+          "Once the script and visuals are ready, AI generates the narration and subtitles automatically, and a first version of the video can be done the same day.",
+          "The same video can quickly output narration and subtitles in multiple languages, without re-recording for each language.",
+          "AI narration and subtitles must still be proofread by people, and multilingual versions should be reviewed by someone familiar with the local language.",
+          "Production time is clearly shorter, content updates are faster, and communication across plants and languages is more efficient."
         ]
       },
       "zh-CN": {
@@ -3399,6 +3471,14 @@
           "Occupational Health Nursing",
           "Excel Automation",
           "AI Collaboration"
+        ],
+        "comic_captions": [
+          "Occupational health nurses compare three sets of data record by record in Excel, which takes several days per plant and is prone to errors in matching and grading.",
+          "AI was asked to first read the official guidelines to confirm the grading criteria, then merge the three data sets by employee ID.",
+          "AI grades automatically according to the guidelines and produces a health management list split into tabs and color-coded. The original files are not modified.",
+          "A separate independent calculation recalculates record by record as a cross-check, and headcount and employee IDs must both match.",
+          "The result is only a preliminary screening. Borderline values need manual review, whether to hold an interview is decided by the nurse and physician, and personal data must be protected.",
+          "Lists were completed for all four plants, analysis time was greatly shortened, nurses can spend more time on interviews and follow-up, and high-risk colleagues are noticed earlier."
         ]
       },
       "zh-CN": {
@@ -3728,6 +3808,14 @@
           "Hazard Identification",
           "Defensive Driving",
           "Awareness Posters"
+        ],
+        "comic_captions": [
+          "EHS training materials are mostly large blocks of text. The content is dry and colleagues find it hard to absorb.",
+          "Xiao Li gave the regulations and safety knowledge to GPT and asked it to first pull out the key points and rephrase them in simple, easy-to-understand language.",
+          "GPT turned the text into illustrated awareness posters on topics such as defensive driving, heatstroke prevention and falls from height.",
+          "Risk locations are marked on site photos, and simulated before-and-after comparison images of improvements are generated.",
+          "The images and explanations produced must be confirmed by EHS professionals as consistent with regulations and the site before they can be formally used for outreach.",
+          "Visual materials are more intuitive, and the EHS center can also quickly produce awareness materials on its own."
         ]
       },
       "zh-CN": {
@@ -4104,6 +4192,14 @@
           "Vercel",
           "AIOS",
           "Digital Development Department"
+        ],
+        "comic_captions": [
+          "Each unit's adoption progress is scattered across different reports and meeting minutes, so management struggles to see the whole picture.",
+          "Adoption is first grouped into six maturity levels, so everyone measures with the same yardstick.",
+          "The home dashboard shows maturity, number of project cases, number of adopting units and costs at a glance, and can be filtered by month and region.",
+          "Projects, cases, talent and costs are managed in one place. Accounts are by whitelist invitation only, with no public sign-up.",
+          "It is still under development. Some features still need to connect to each unit's real data, and the numbers depend on units reporting honestly and being reviewed regularly.",
+          "Management gets one consistent data source, and each unit's projects become easier to see and to replicate."
         ]
       },
       "zh-CN": {
@@ -4458,6 +4554,14 @@
           "Order Processing",
           "Google Vision",
           "Internal Tool"
+        ],
+        "comic_captions": [
+          "One PDF mixes orders from several customers, and the only way is to flip page by page, compare company names page by page and split them by hand.",
+          "After the PDF is uploaded, only the company name area at the top of each page is extracted for recognition, rather than sending the whole document.",
+          "The system uses OCR to read the page headers, automatically groups pages from the same company, and shows thumbnails and a confidence status.",
+          "Users confirm or correct the recognition results company by company, and every company must be approved before export.",
+          "Orders need to follow a specific layout for accurate recognition, and the results still need human confirmation. It is not fully automatic.",
+          "After confirmation, each company's PDF can be downloaded individually or all at once as a ZIP, which makes sorting mixed orders much easier."
         ]
       },
       "zh-CN": {
@@ -4822,6 +4926,14 @@
           "Role-based Sign-off",
           "Document Export",
           "Digital Transformation"
+        ],
+        "comic_captions": [
+          "Acceptance defects are scattered across LINE groups, photos and meeting minutes, so everyone has a different version.",
+          "When a defect is spotted on site, take a photo with a phone, fill in a description, and record it all in one system.",
+          "Select photos on the phone and they are compressed and uploaded automatically. Before-and-after photos, descriptions and handling status of each defect are in one place.",
+          "The construction contractor reports the improvement, the supervising party first confirms the key points, and then the owner accepts and signs off.",
+          "Uploading photos on site needs a stable network, and photos and results must still be checked before submitting. Production and test data must also be kept separate.",
+          "All parties report and confirm on the same record, and acceptance records and defect improvement reports can also be exported as Word documents."
         ]
       },
       "zh-CN": {
@@ -5259,6 +5371,14 @@
           "BI Dashboard",
           "Group Management",
           "Data Dashboard"
+        ],
+        "comic_captions": [
+          "Order and financial data are scattered across business units with different formats and currencies, so management has to put in a lot of effort to consolidate them.",
+          "Paper and PDF orders, plus Excel and financial report files exported from SAP, are all imported into the same platform.",
+          "OCR reads the order content and builds structured data, and suspected duplicate orders are flagged for people to confirm.",
+          "Group overview, regional and customer analysis can be seen at once, with amounts converted at each company's exchange rate settings before being totaled.",
+          "When some costs have not been entered, gross margin is excluded with a notice, exchange rates must be maintained manually, and OCR results also need human confirmation.",
+          "Management can see sales and gross margin performance for the group and each unit in real time, and can also identify key customers."
         ]
       },
       "zh-CN": {
@@ -5617,6 +5737,14 @@
           "Packaging Lightweighting",
           "rPET",
           "Sustainability"
+        ],
+        "comic_captions": [
+          "When customers ask how much carbon a packaging improvement can cut, sales has to look up factors in documents and apply formulas, which is slow and risks miscalculation.",
+          "Commonly used calculation methods were built into an online calculator with two modes: lightweighting, and material or process substitution.",
+          "Choose a built-in factor, or enter your own factor and unit, then fill in weight, usage and shipment quantity.",
+          "The system automatically calculates the carbon reduction and the calculation details, and can also convert to the number of shipping cartons.",
+          "It currently estimates only the raw material production stage, not molding or transport. When factors are updated, you need to adjust them yourself.",
+          "Sales can quickly answer customers' carbon reduction questions on their own, and the calculation logic and factor sources are also standardized."
         ]
       },
       "zh-CN": {
@@ -5949,6 +6077,14 @@
           "Crude Oil Futures",
           "GitHub Actions",
           "Cloudflare Workers"
+        ],
+        "comic_captions": [
+          "Every day, several websites must be opened to check the market index, stock prices, exchange rates, crude oil and US stocks, then copied and formatted by hand, which easily leads to mistakes or omissions.",
+          "Open one page and the report text for that day is already assembled in a fixed format, ready to copy directly.",
+          "A schedule automatically fetches each item at a fixed time on every trading day, assembles the report text and saves it.",
+          "When you need the latest data, press \"Reload\". If one data source fails, the other items still display, and the failed item is marked.",
+          "Trading volume may differ slightly from manual lookups, the crude oil price is a reference price updated daily, and changes must follow whenever a data source changes its format.",
+          "The spokesperson no longer has to open websites and copy numbers one by one, and gets the day's ready-made report text just by opening the page."
         ]
       },
       "zh-CN": {
@@ -6311,6 +6447,14 @@
           "Python",
           "Data Integration",
           "Existing Chemical Substances"
+        ],
+        "comic_captions": [
+          "Every time an SDS is added or updated, ingredients, CAS numbers and concentrations must be looked up by hand and combined with annual purchase weights for calculation, which is tedious and error-prone.",
+          "Put the SDS files in the designated folder and double-click once to reload all the data.",
+          "The tool reads SDS files in PDF and Excel formats and extracts ingredients and maximum percentages by part number.",
+          "After converting by purchase weight and summing across part numbers, it determines whether a declaration is needed and compares against the existing substance list, with traceable formulas.",
+          "Scanned PDFs or those with special layouts may not be readable, items to be checked need human confirmation, and then approval from staff familiar with the regulations.",
+          "It produces three result worksheets and the automated tests also pass, so declarations and items to be checked are easier to review."
         ]
       },
       "zh-CN": {
@@ -6671,6 +6815,14 @@
           "Resource Allocation",
           "AI Governance",
           "Internal Tool"
+        ],
+        "comic_captions": [
+          "Tool licenses are often requested based on department headcount or gut feeling, with no consistent standard and little ability to explain the reasons.",
+          "Through simple questions, needs such as work frequency, time saved and degree of fit are turned into an explainable license recommendation.",
+          "Fill in the unit headcount and potential number of users, then answer questions on work needs and usage patterns. Unreasonable inputs trigger a reminder.",
+          "As soon as an option changes, the demand index, number of users and number of license sets update immediately, and the calculation rules are public.",
+          "The result is only a reference for allocation. It must be combined with budget, policy and information security rules, and answers should reflect most actual users.",
+          "Requesting units have a consistent basis, and the management unit can compare each unit's needs using the same standard."
         ]
       },
       "zh-CN": {
@@ -7006,6 +7158,14 @@
           "Algolia Search",
           "Whitelist Access Management",
           "React Frontend Development"
+        ],
+        "comic_captions": [
+          "Product data is large and messy, search is slow, and when customers visit it takes a long time to find the beverage they want.",
+          "A catalog platform was built where typing a keyword quickly finds products, and the language can be switched.",
+          "Users sign in once with a company account, and the system checks in the background whether they are on the whitelist or are an administrator before entering the home page.",
+          "Search combines full-text search with native queries, and there is a fallback when the search quota is used up.",
+          "Only designated administrator email addresses can add, edit and delete products, and regular users can only view. It is also currently only a test version.",
+          "Sales can find and showcase beverage products quickly, making marketing and presentations smoother."
         ]
       },
       "zh-CN": {
@@ -13355,6 +13515,14 @@
           "New hires",
           "Manual adjustment",
           "Codex"
+        ],
+        "comic_captions": [
+          "Every month, attendance has to be judged person by person and day by day from the punch-card file exported from the system, including night shifts, cross-day shifts and leave. It takes a lot of time.",
+          "The judgment rules were first agreed with the requester, then turned into a reusable Excel formula template.",
+          "Each month you only set the month and paste in the exported data, and the formulas calculate attendance days, days without attendance and date remarks automatically.",
+          "Missing punches or contradictory records are flagged. A person confirms them and fills in the adjustment and reason, and the original data is never overwritten.",
+          "The statistics only reflect days that have data, and no data does not mean absence. Two records also differ from the manual expectation and are waiting for the requester to confirm.",
+          "A test version with data, a blank template and operating instructions are provided, reusable every month. The actual time saved has not been measured yet."
         ]
       },
       "zh-CN": {
@@ -14425,6 +14593,14 @@
           "Supabase",
           "Vercel",
           "Digital Development Department"
+        ],
+        "comic_captions": [
+          "Equipment faults, production batches and project progress are all reported in LINE groups. Messages get buried quickly, and counting anything means scrolling back.",
+          "The shop floor keeps reporting in LINE groups as usual. Once the official account joins a group, it receives every message automatically.",
+          "Depending on the group type, AI turns casual reports into structured data such as fault events, production batches and project progress.",
+          "Managers switch to a dashboard with rankings, trends and a timeline. Thai and English messages are translated into Chinese automatically, and the original conversation can still be viewed.",
+          "Judgments the AI is unsure about go to human review, and reports that are too brief may be misjudged. Messages from before the account joined are not analyzed.",
+          "Colleagues report the way they always have, the data builds up into searchable records, and managers also receive a daily summary push."
         ]
       },
       "zh-CN": {
@@ -16839,6 +17015,14 @@
           "Checklists",
           "Document Management",
           "AI-Assisted Development"
+        ],
+        "comic_captions": [
+          "Plant construction specifications, meeting minutes, contracts and design changes are scattered across many documents, which makes searching and tracking hard work.",
+          "The project team described needs with text and screenshots and refined the system as they went, ending up with a web system organized by plant site.",
+          "Each site has a checklist, requirement specs, meeting minutes, data management and an engineering ledger, all in one place.",
+          "Civil, mechanical and electrical, and renovation work are managed separately, and amount summaries add up automatically from valid contract and design-change cards.",
+          "The original contract amount must be set up as a card first, exchange rates are set by the user and need re-checking, and attachments and the database must be backed up regularly.",
+          "It currently runs locally and keeps improving. Data is centralized and easy to find, and it can be extended to other plant sites."
         ]
       },
       "zh-CN": {
