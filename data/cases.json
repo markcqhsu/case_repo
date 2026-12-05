@@ -7525,6 +7525,14 @@
           "Cross-Border Plants",
           "Photo/Video Evidence",
           "AI Collaboration"
+        ],
+        "comic_captions": [
+          "Plant construction add/deduct reports, acceptance text and site photos are scattered everywhere, and data from different plant sites easily gets mixed up.",
+          "Reports, photos and videos are gathered into one database, with all original supporting evidence kept.",
+          "Users must log in first and then choose a plant site. The two plants' data is kept separate and never mixed in calculations.",
+          "Changes can be searched by engineering category and amount, photos and videos switch within the same window, and new colleagues can follow it too.",
+          "Amounts, statuses and acceptance results still follow the approved reports and the latest site records, and the website must be updated regularly.",
+          "The website is officially live, so sales and customers can explain engineering decisions clearly with evidence-backed data."
         ]
       },
       "zh-CN": {
@@ -7884,6 +7892,14 @@
           "Google Flow",
           "CapCut",
           "YouTube"
+        ],
+        "comic_captions": [
+          "Scaffolding regulations are full of dense text and diagrams, and people forget them after reading.",
+          "The idea: use AI to turn static text and images into a moving video, with no need to find people to act and film.",
+          "AI generates footage of actual scaffolding assembly, combined with an animated character and narration.",
+          "The footage is then edited with subtitles and key points to demonstrate safe-use situations such as weight limits.",
+          "The AI-generated visuals and narration must be checked by people to confirm they match real safety regulations, and sensitive areas must also be controlled.",
+          "Two tutorial videos are finished and uploaded to the platform. Colleagues can watch them anytime, and safety awareness has more impact."
         ]
       },
       "zh-CN": {
@@ -8254,6 +8270,14 @@
           "SQLite",
           "Access Control",
           "Innovation Management"
+        ],
+        "comic_captions": [
+          "For exploration cases, nobody can tell whether one is paused, completed or stopped, and the reason behind the decision cannot be found.",
+          "Four statuses and the allowed transition paths are defined first, and every change leaves a history.",
+          "Each time the creator wants to change a status, a reason must be filled in before submitting.",
+          "Every transition records the before and after status, the operator, the time and the reason, and the record cannot be rewritten.",
+          "Once completed or stopped, a case cannot be reopened. Exploring again means creating a new case, and reasons should not include sensitive personal data.",
+          "The test version is finished and has passed verification, so the current state and decision context of each case are clear at a glance."
         ]
       },
       "zh-CN": {
@@ -8642,6 +8666,14 @@
           "Next.js",
           "FastAPI",
           "Vercel"
+        ],
+        "comic_captions": [
+          "Each plant's waste sheet has a different format, so staff must check file by file and fill the group summary by hand, which is slow and easily puts data in the wrong row.",
+          "A web tool is built so each plant's Excel files can be uploaded in one go.",
+          "The system automatically recognizes each file's plant, product and total row, and can read both old and new formats.",
+          "A preview is shown before download, and duplicate files and items not yet configured are flagged.",
+          "Source files must contain the plant name, product and total row. The variance adjustment column is not calculated automatically and still needs confirmation from auditors.",
+          "It can already process files from more than ten plant sites in a batch and export the group summary report, and it is officially in use."
         ]
       },
       "zh-CN": {
@@ -9022,6 +9054,14 @@
           "Material Number",
           "Quarterly Tracking",
           "AI Collaboration"
+        ],
+        "comic_captions": [
+          "Every quarter, staff must look up the previous period's handling method entry by entry and copy it into the new summary, which takes time and risks pasting errors.",
+          "The idea: use an Excel VBA button so the computer compares the historical data itself.",
+          "After selecting the latest summary and the historical source files, the tool automatically finds each department's worksheet.",
+          "It matches by material number, brings in the previous period's handling method, and fills in any missing tracking columns.",
+          "When finished it reports the number of successful, not found and duplicate entries. The period and version of the source files still need to be confirmed by a person.",
+          "One run completes the backfill of historical handling methods, saving a lot of effort on the repetitive work each quarter."
         ]
       },
       "zh-CN": {
@@ -9420,6 +9460,14 @@
           "Southeast Asia",
           "Indonesia",
           "Vercel"
+        ],
+        "comic_captions": [
+          "Managers have to check each sales quotation on the order cost sheet one by one, which takes time, and low prices could be missed.",
+          "The idea: group products with similar names and specifications, and set just one minimum price per group.",
+          "Managers set the approved minimum selling unit price by product group, so new item numbers do not need to be reset.",
+          "Multiple PDFs can be uploaded at once and parsed in the browser, and only items below the floor price or needing confirmation are listed.",
+          "New products not yet categorized are marked as pending confirmation, and PDF layout changes or scanned files may require adjusting the rules.",
+          "The test version has been verified with real orders, so sales can spot low-price quotations before submitting for approval."
         ]
       },
       "zh-CN": {
@@ -9930,6 +9978,14 @@
           "Front-of-house interface",
           "localStorage",
           "SheetJS"
+        ],
+        "comic_captions": [
+          "The lottery screen looks like a back-office interface, so the next step is hard to tell, and when projected the audience finds it dull.",
+          "The idea is to improve only the front-of-house screen and the on-site flow, leaving the original lottery rules unchanged.",
+          "It becomes a prize wall: pick a prize and the draw starts, and prizes already drawn are marked as done.",
+          "A glass-dome lottery machine, light beams and coin animations come on stage, and the results show several winners at once.",
+          "The animations and themes are only visual effects and do not affect fairness. Note that data is stored only in the same browser.",
+          "The lottery website has more of a stage feel, the live audience can see clearly, and the operators find it easier to run."
         ]
       },
       "zh-CN": {
@@ -10365,6 +10421,14 @@
           "Printing process",
           "Assembly process",
           "Claude Skill"
+        ],
+        "comic_captions": [
+          "The weekly quality and waste data is large and scattered, making it hard to see which person, machine or defect the problem comes from.",
+          "The idea: hand the weekly Excel to AI and have it organized automatically into a dashboard that is easy to read.",
+          "AI compiles indicator cards, comparison charts for people and machines, and a defect ranking, and the interface can switch between two languages.",
+          "Printing and assembly processes are viewed separately, and causes can be found by machine, shift, operator and film material.",
+          "For now, the Excel must still be exported and uploaded manually every week, and the printing and assembly logic are maintained separately.",
+          "The time spent preparing weekly reports is shorter, and the assembly process has been packaged as a skill that produces output whenever new data is uploaded each week."
         ]
       },
       "zh-CN": {
@@ -10751,6 +10815,14 @@
           "Capacity calendar",
           "Order feasibility check",
           "Claude"
+        ],
+        "comic_captions": [
+          "Many orders have delivery dates crowded onto the same day, so the production line suddenly overloads, and it is unclear whether new orders can be accepted.",
+          "The idea: work backward from the delivery date to calculate which day each order should start.",
+          "Daily capacity usage is colored green, orange and red, so loose days, tight days and overloaded days are visible at a glance.",
+          "When a new order comes in, entering the required hours gives a trial calculation of the earliest delivery date under normal hours or overtime.",
+          "Capacity parameters and order data must still be entered manually and updated regularly, and outdated data cannot show the real situation.",
+          "Planners can estimate delivery dates before accepting orders, find conflicting days early, and adjust the schedule or arrange overtime."
         ]
       },
       "zh-CN": {
@@ -11121,6 +11193,14 @@
           "Shop-floor digitization",
           "MES readiness",
           "Claude"
+        ],
+        "comic_captions": [
+          "Roll-core labels are handwritten, so the writing is unclear, errors are easy to make, and tracing them afterward is difficult.",
+          "The idea: enter information step by step on a tablet and print the label directly, replacing handwriting.",
+          "Following the three steps on screen, users enter the roll number, pass number and number of splices, which is very intuitive.",
+          "Press print and the label is printed directly, and each print record is kept so it can be looked up.",
+          "For now, staff still have to enter data manually, and a tablet and a label printer are needed for it to work.",
+          "Rollout and training are completed on site. Labels are no longer handwritten, and the accumulated records lay the groundwork for connecting to MES."
         ]
       },
       "zh-CN": {
@@ -11480,6 +11560,14 @@
           "Printing process",
           "Assembly process",
           "Claude"
+        ],
+        "comic_captions": [
+          "Each day's production and quality data for every machine is scattered across several Excel files, and preparing it by hand before each weekly KPI meeting is slow and error-prone.",
+          "Xiao Li gives the raw daily production Excel files to AI and asks it to consolidate them by machine and by person.",
+          "Using the company's existing weighted OEE formula, AI calculates Availability, Performance and Quality for each machine and person.",
+          "The resulting production monitoring dashboard shows output and whether the target is met by machine, and trends can be compared across months.",
+          "For now, the Excel must still be exported and uploaded manually every week before the dashboard updates, and the results are checked by people.",
+          "Data preparation time before the weekly meeting is greatly reduced, so everyone can spend their time discussing the key improvements."
         ]
       },
       "zh-CN": {
@@ -11825,6 +11913,14 @@
           "OEE",
           "Machine networking",
           "Claude"
+        ],
+        "comic_captions": [
+          "Scheduling, working hours, work in process and downtime information rely mostly on manual reporting and Excel, and departments have no unified real-time platform.",
+          "Rather than build one large system at once, requirements interviews come first to plan the module scope of the full system.",
+          "Interface drafts are planned in turn for modules such as scheduling, machine queues, shop-floor operation, quality defects, uptime and downtime, and reports.",
+          "For the production overview board, three presentation styles were designed first and checked with draft data to see which suits the shop floor best.",
+          "For now these are only interface drafts and draft data, not yet connected to real production data, and control panels of different machine brands still need separate planning.",
+          "Planning and interface drafts for 11 major modules are completed, serving as a reference blueprint for phased implementation and data connection later."
         ]
       },
       "zh-CN": {
@@ -12161,6 +12257,14 @@
           "Team collaboration",
           "Production planning",
           "Claude"
+        ],
+        "comic_captions": [
+          "The planning team runs several projects at once, and work is mostly assigned verbally, so it is unclear who is responsible for what and how far along it is.",
+          "The team decided to manage work with a kanban board: each project and task becomes a card placed in columns for different stages.",
+          "Task cards can have an owner and a backup assigned, be marked with priority and deadline, and progress is updated by dragging.",
+          "The interface is deliberately simplified and a Thai user manual is prepared, so colleagues unfamiliar with the system can get started quickly.",
+          "The board is not yet linked automatically to the production system, so progress and priority still depend on people's judgment and manual updates.",
+          "Work assignment becomes transparent, everyone can follow each project's progress and completion at any time, and collaboration across people runs more smoothly."
         ]
       },
       "zh-CN": {
@@ -12493,6 +12597,14 @@
           "Aseptic Beverage",
           "Gantt Chart",
           "Internal Tool"
+        ],
+        "comic_captions": [
+          "The monthly schedule for the PET1 line is made in Excel or on paper, and whenever a batch changes, the case and ton counts must be recalculated.",
+          "The idea is to build a web page that draws the schedule as a timeline and lets the computer do the conversions automatically.",
+          "Drag a batch's filling time slot, choose the pallet paper item number and enter the case count, and the Gantt chart and statistics update in sync immediately.",
+          "Once the schedule is done, one click exports a PDF, so the shop floor and related units all get the same result.",
+          "Data is temporarily stored in this computer's browser and may be lost if the cache is cleared or the device changes, so PDFs must be exported regularly, and it is not yet connected to ERP.",
+          "Schedule changes no longer need to be recalculated by hand, adjustments are faster, and the schedule results are more transparent and easier to keep and review."
         ]
       },
       "zh-CN": {
@@ -12999,6 +13111,14 @@
           "Reviewer",
           "Leadership",
           "Individual"
+        ],
+        "comic_captions": [
+          "Each employee in each country's plant has different KPIs and reviewing managers, which a standard form can hardly handle, and not everyone has a company account.",
+          "The idea: use Google Sheets as the database and build a web page, so employees can log in with their employee ID and PIN without buying extra software.",
+          "Employees log in with employee ID and PIN and complete the self-evaluation on their phone in two pages, in an interface that supports multiple languages.",
+          "Managers 1 to 3 review in order, and later managers can see the employee's self-evaluation and the earlier managers' scores and comments.",
+          "Before going live, the weight totals, permissions and deployment must be checked, the PIN is only a lightweight login, and local wording in each country should be reviewed by local people.",
+          "Without purchasing a paid HR system, a working test version is completed, and multilingual and official go-live verification continue."
         ]
       },
       "zh-CN": {
@@ -14040,6 +14160,14 @@
           "Claude Code",
           "Southeast Asia Headquarters",
           "Digital Development Department"
+        ],
+        "comic_captions": [
+          "Each country's subsidiary must export its orders, shipments and work reports to Excel separately and consolidate them by hand, with different currencies and a risk of double counting.",
+          "The idea: let each unit upload the Excel exported from ERP to a single website, and have the platform organize it uniformly.",
+          "After upload, a preview and validation come first, and the import is confirmed only if everything passes. If any one file has a problem, nothing in the whole batch is written.",
+          "The dashboard can be viewed level by level by group, country, company and site, and compared with the same period last year.",
+          "Every number can be traced back to its row in the original Excel, but the data depends on regular uploads and exchange rates must be maintained by the users themselves.",
+          "The platform is live, covering countries across Southeast Asia and multiple sites, so headquarters sees consistent and traceable operations data."
         ]
       },
       "zh-CN": {
@@ -15079,6 +15207,14 @@
           "To-do items",
           "Process automation",
           "Quality assurance"
+        ],
+        "comic_captions": [
+          "Assigned tasks, sample tests and meeting notices rely mostly on managers' verbal reminders, so colleagues easily forget and managers must repeat themselves every day.",
+          "Managers only need to enter the date and item in a cloud Excel to count as registered, with no new system to learn.",
+          "At a set time every day, the workflow reads the Excel, AI decides whether anything needs a reminder today, and organizes it into an easy-to-read notice.",
+          "At 08:00 in the morning the reminder is pushed automatically to each section's LINE group. On days with no items it stays quiet, and on Fridays it previews next week's key points.",
+          "The reminders depend on the Excel being filled in correctly, the push also has a monthly usage limit, and if any service fails, there may be no push that day.",
+          "It has been rolled out to the bottle, cap and free-trade sections, managers no longer need to remind people every day, and missed tasks have clearly decreased."
         ]
       },
       "zh-CN": {
@@ -15503,6 +15639,14 @@
           "Business support",
           "LDAP",
           "Intranet platform"
+        ],
+        "comic_captions": [
+          "Sales staff need to find similar products in front of customers, but the information is scattered across catalogs and forms and cannot be found quickly.",
+          "The idea is to build an internal group product search platform, with a single entry point to look up all products.",
+          "Search by category, name, specification and place of origin, and products and detailed information can be found quickly on a phone or tablet.",
+          "Product pages label \"plants confirmed to supply\" separately from \"plants with production capability only\", to avoid confusion.",
+          "Production capability does not mean supply is confirmed, so confirm before making commitments to customers. A product that is not found does not mean it cannot be made.",
+          "The platform is live on the intranet, with login accounts, tiered permissions and change records, so sales queries and data maintenance are better grounded."
         ]
       },
       "zh-CN": {
