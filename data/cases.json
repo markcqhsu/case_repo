@@ -23544,6 +23544,14 @@
           "Data visualization",
           "IRP",
           "Claude"
+        ],
+        "comic_captions": [
+          "Audit findings are just individual records, so managers can hardly tell at a glance where in the plant the findings are concentrated.",
+          "The idea is to plot the findings on the plant floor plan and let color make the hot spots stand out.",
+          "Load the audit Excel file into the tool, and the findings are marked on the plant map by location.",
+          "Findings over a period are stacked together. The more occurrences, the darker the color, so hot spots are visible at a glance.",
+          "Location records must match the plant map. The heatmap only shows counts, so severity still has to be judged from the content.",
+          "A test version is done, and managers can see directly where findings concentrate. The actual improvement has not been verified."
         ]
       },
       "zh-CN": {
@@ -24033,6 +24041,14 @@
           "Multilingual",
           "Google Apps Script",
           "ChatGPT"
+        ],
+        "comic_captions": [
+          "Appraisals are scattered across Excel, forms and manual compilation, so HR keeps copying and pasting and chasing progress.",
+          "The idea is to use Google Sheets as the back end and build a web portal that both employees and managers use.",
+          "Employees without a company email log in with their employee ID and a PIN, and fill in their self-assessment in a language they know.",
+          "First-, second- and third-level managers score independently in sequence, and comments can be translated as needed.",
+          "Back-end fields must not be changed casually, permissions for each plant must be set separately, and managers still need to check that translated comments keep the original meaning.",
+          "A working version is complete and is still being refined through trial entries. How much time it saves still needs to be quantified."
         ]
       },
       "zh-CN": {
@@ -24533,6 +24549,14 @@
           "Process automation",
           "AI-assisted development",
           "Data comparison"
+        ],
+        "comic_captions": [
+          "Foreign employee payroll comes in two batches each month, and every entry must be checked between the register and Excel, while image-based PDFs are often misread.",
+          "Saving from the e-filing system with Microsoft Print to PDF produces a PDF whose text can be read.",
+          "On the local machine, pick the PDF, the Excel file and the results folder. The interface is in Traditional Chinese and no commands need to be typed.",
+          "Records are matched one to one by residence permit number, then names, codes and amounts are compared, so differences and omissions are easy to see.",
+          "An image-based PDF triggers a warning and stops first. Items pending confirmation still have to be checked against the original files by a person.",
+          "The July register was tested and compared successfully, and a report can be exported for follow-up checks. The actual time saved has not been measured yet."
         ]
       },
       "zh-CN": {
@@ -24923,6 +24947,14 @@
           "General Object Recognition",
           "In-house Development",
           "System Testing"
+        ],
+        "comic_captions": [
+          "To read the objects in a picture, someone has to look at each image one by one and then compile the results into a table by hand.",
+          "An image recognition system was developed in-house. Drop in an image and let AI find the objects in it.",
+          "Photos of shipping labels and delivery notes are put into the system, and AI recognizes the content in the images.",
+          "It can already recognize shipping labels and delivery notes and export the results to an Excel file.",
+          "Recognition results may be affected by lighting, angle and obstruction, so a person still has to check them against the original image.",
+          "The system is still under development and testing. Records of successful and failed recognitions are collected first, and later uses will be evaluated afterward."
         ]
       },
       "zh-CN": {
@@ -25319,6 +25351,14 @@
           "Cloudflare",
           "Notion",
           "Claude"
+        ],
+        "comic_captions": [
+          "Numbers for paper forms are registered on a whiteboard in the General Affairs department, and business travelers or new colleagues often get confused or make up their own numbers.",
+          "The finance manager came up with the idea of an online numbering website where the system issues all numbers.",
+          "Choose the form type, click once, and get a unique number, with no more trips to General Affairs.",
+          "The system automatically records who took the number and on what day, and syncs it to a cloud database as backup, so errors can be traced.",
+          "The system only issues numbers. Forms still have to be filled in and signed off by people. Getting a number takes a few seconds, and there is no login verification yet.",
+          "Live since May 2026, colleagues can get a number with one click, and every number can be traced back to a person and a date."
         ]
       },
       "zh-CN": {
@@ -25729,6 +25769,14 @@
           "Google Sheets",
           "Cloudflare",
           "Claude"
+        ],
+        "comic_captions": [
+          "Scrap spans five units, each recording it on paper and in Excel, so the same batch of scrap appears in several versions.",
+          "One standard label and one platform: as soon as scrap is generated it gets a unique number, and all changes are recorded in one place.",
+          "After weighing, choose the scrap category on the website to get a number, print the label directly, and attach it to the scrap.",
+          "Inventory is shared in real time, and sales or shredding are handled as stock-outs directly on the website, so plant affairs no longer need to send emails.",
+          "Weights are still weighed and entered by hand, so data accuracy depends on the person entering it. Each department also has to follow the platform process.",
+          "Departments are currently trying it out, and quantified results are expected to be added after the official launch."
         ]
       },
       "zh-CN": {
@@ -26147,6 +26195,14 @@
           "Automated Form Preparation",
           "Claude Skill",
           "Document Reading"
+        ],
+        "comic_captions": [
+          "Government filing forms have to be filled in by hand against the exemption letter, invoices and customs declarations, and finance must repeat the review for every one.",
+          "The form-filling rules were organized into a Claude Skill. Documents go into the case folder and AI prepares the form.",
+          "AI reads the exemption letter, invoices and K1 declarations, even scanned copies, and fills in the filing form according to the rules.",
+          "Before output, amounts and quantities are cross-checked. If the check fails it stops and does not adjust the numbers on its own.",
+          "This is a government filing document. After AI produces it, staff still check it before submission, and special cases are left to people to judge.",
+          "AI now prepares the form and staff only need to review it. It has been built as a Skill for finance colleagues to use, and testing is still ongoing."
         ]
       },
       "zh-CN": {
@@ -26577,6 +26633,14 @@
           "Document Recognition",
           "Email Reminders",
           "Permission Management"
+        ],
+        "comic_captions": [
+          "The Technical Division's projects span years and plants, with data scattered across schedules, approval requests and photos, making changes hard to trace.",
+          "The home page picks out projects that have not been updated for a long time, are about to expire, or need help.",
+          "The project ledger can be filtered. Inside a project, a timeline shows each progress update, with attachments kept with that update.",
+          "After a document is uploaded, AI suggests field values and shows the original, the recognized value and its source side by side for field-by-field checking.",
+          "A confidence score is not a guarantee, and images or scans may be misread. A project is created or updated only after the checks are ticked and confirmed.",
+          "The main features are complete and passed local testing. Deployment in the company environment and user acceptance are still to be confirmed."
         ]
       },
       "zh-CN": {
@@ -26943,6 +27007,14 @@
           "Production Management",
           "Automated Statistics",
           "Gemini"
+        ],
+        "comic_captions": [
+          "Four groups on day and night shifts use 8 paper forms in total, and everything is typed into Excel by hand afterward, which is slow and error-prone.",
+          "The paper forms were replaced by an online spreadsheet that records production and defect data for each station in one place.",
+          "Day and night shifts enter data directly in Google Sheets, and the defect rate is calculated automatically by formulas.",
+          "Defect rates for each station can be compared directly, and abnormal stations are easy to spot.",
+          "Everyone must fill in completely according to a common standard, and the spreadsheet needs proper access permissions to prevent accidental changes.",
+          "There is less paper and data is in one place, so staff no longer retype it. It is already in use."
         ]
       },
       "zh-CN": {
@@ -27368,6 +27440,14 @@
           "PDF",
           "Claude Code",
           "Spec-Driven Development"
+        ],
+        "comic_captions": [
+          "Sales staff have to take the schedule and go back and forth with customers by email and phone to confirm the pallet paper allocation for each batch.",
+          "The process was moved online: sales schedule, customer allocation, sales confirmation, and customer online confirmation.",
+          "The production control Excel schedule can be uploaded directly. The system previews the differences first and writes them in only after sales confirms.",
+          "Customers log in themselves and allocate pallet paper for each batch. The system calculates the number of pallets in real time and checks that the allocation is complete.",
+          "Sales review can send it back for changes, and a formal PDF is produced once finalized. The production control Excel must also include a column for the customer part number code.",
+          "One contract-manufacturing customer has tried it on three production lines, and the whole flow from scheduling and allocation to customer confirmation can be completed online."
         ]
       },
       "zh-CN": {
@@ -27891,6 +27971,14 @@
           "Codex",
           "Vercel",
           "Supabase"
+        ],
+        "comic_captions": [
+          "Monthly and weekly reports from each unit come in different formats and are spread across many Excel files, so seeing a customer's month-by-month changes takes a lot of effort.",
+          "They are integrated into one internal platform. Each unit has its own report space, and only authorized people can view it.",
+          "On import, the period and source are checked, hidden content is not parsed, and amount differences are flagged directly.",
+          "Managers view charts and customer histories, and every AI-prepared progress summary comes with its source text alongside.",
+          "Official amounts are calculated by the program, and AI only organizes text. Customer mappings that are not yet confirmed still have to be checked by people.",
+          "The platform has been officially released and monthly and weekly reports can be viewed. The actual time saved and the usage rate have not been measured yet."
         ]
       },
       "zh-CN": {
@@ -28346,6 +28434,14 @@
           "Production Planning",
           "Hon Chuan FD Packaging",
           "AI"
+        ],
+        "comic_captions": [
+          "Scrap after slitting has to be converted by hand into kilograms, pieces and meters before it can be entered in the report, which is slow and error-prone.",
+          "A QR code for conversion is attached to each machine, and all values come from the same BOM shared across the plant.",
+          "Scan the QR code, choose the work order code, and enter any one of the values: kilograms, pieces or meters.",
+          "The system immediately calculates the other two values and the conversion rate, which go straight into the scrap report.",
+          "If the work order is not in the BOM or the data is incomplete, no conversion is done. It must be reported and calculated by hand instead, and the device must be on the same Wi-Fi.",
+          "Officially live since 2026/11/24, and the figures at each station and on the dashboard all come from the same BOM."
         ]
       },
       "zh-CN": {
@@ -28820,6 +28916,14 @@
           "Production Planning",
           "Hon Chuan FD Packaging",
           "AI"
+        ],
+        "comic_captions": [
+          "Paper core labels are handwritten, which is slow and error-prone, and managers have to walk to the floor to learn the machine status.",
+          "At the label station on a tablet, work order data is entered only once, and roll numbers are assigned and labels for each roll are printed automatically.",
+          "Data for each roll is sent to the central server in real time and saved as a traceable record.",
+          "Managers use a phone or computer to see a live board, where machine status, speed and the shift timeline are clear at a glance.",
+          "When a work order ends, good product and scrap are entered, and the system converts them automatically and produces a shift summary that can be copied to LINE or exported to Excel.",
+          "It is live on 4 machines, and the production unit reports higher output. The actual size of the gain still needs to be confirmed with a clear measurement method."
         ]
       },
       "zh-CN": {
@@ -29230,6 +29334,14 @@
           "CO2 solubility",
           "Recipe calculation",
           "Digital tool"
+        ],
+        "comic_captions": [
+          "For carbonation tests, you have to look up water temperature and pressure in a reference table with thousands of cells and then work out the amounts by hand, which takes time and invites misreading.",
+          "Open the web tool and enter the liquid volume, water temperature and target GV value (or gauge pressure).",
+          "The tool calculates the mix ratio in grams of baking soda and citric acid granules, and the corresponding equilibrium pressure.",
+          "The water temperature or GV value does not have to be a whole number, and the standard reference table can also be clicked to fill in values directly.",
+          "The result is the theoretical weight in grams. The sealed container actually used must leave headspace at the top, and its pressure rating must be confirmed.",
+          "It is a single web file that also opens offline, so sales can run quick calculations on site."
         ]
       },
       "zh-CN": {
@@ -29645,6 +29757,14 @@
           "Layout diagram",
           "Google Apps Script",
           "AI-assisted development"
+        ],
+        "comic_captions": [
+          "When planning packaging, you have to convert by hand item by item across bottle type, carton, pallet and container, which is tedious and time-consuming.",
+          "Open the web tool and choose carton, pallet-only or container mode.",
+          "Enter the dimensions of the bottle, carton, pallet or container, and the tool instantly estimates how many fit.",
+          "The result also includes top-view and side-view layout diagrams, so you can see at a glance how to arrange and stack.",
+          "It warns when dimensions are unreasonable or the height is insufficient. The estimated quantity still has to be confirmed by trial loading on site.",
+          "Once confirmed, it can be printed or saved as a PDF, as a reference for packaging planning and discussion."
         ]
       },
       "zh-CN": {
@@ -30033,6 +30153,14 @@
           "Version lookup",
           "Google Apps Script",
           "Process knowledge management"
+        ],
+        "comic_captions": [
+          "When changing molds, no past process sheet with matching conditions can be found, so the settings have to be worked out from scratch.",
+          "Setup technicians log in and choose, item by item, the machine, preform weight, mold number and version date.",
+          "With each choice, the next field lists only the options that match the earlier conditions, so the range keeps narrowing.",
+          "After opening the parameter sheet, first check that the work order, the actual machine and the mold are consistent.",
+          "Trial adjustment follows the current procedure and quality is confirmed. Old settings are only a reference starting point.",
+          "New usable settings are saved with a date record, so at shift handover you can say which version was used as the reference."
         ]
       },
       "zh-CN": {
@@ -30397,6 +30525,14 @@
           "Part number",
           "Knowledge base",
           "Retrieval-augmented generation"
+        ],
+        "comic_captions": [
+          "At shift handover all that was said was \"the turntable is stuck at startup\", yet the panel showed an alarm and the paper records were too many to flip through.",
+          "Li asked the system directly in the floor's own words: \"The turntable cannot position at startup. How was this handled before?\"",
+          "The system lists past handling records, the parts used and the data sources.",
+          "When there are many records, AI helps summarize the key points so staff can compare them with the current machine condition.",
+          "Staff check the machine model and the actual situation, then decide on inspection and action, and the machine returns to operation.",
+          "A supervisor reviews usage statistics and fills in missing records, so the experience is passed on to the next shift."
         ]
       },
       "zh-CN": {
