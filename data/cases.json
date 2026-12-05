@@ -16029,6 +16029,14 @@
           "Claude",
           "Paperless",
           "Process Automation"
+        ],
+        "comic_captions": [
+          "Every morning and evening shift, audit data from the tablets has to be copied unit by unit into the Excel work log, which is slow and easy to get wrong.",
+          "The audit data is already in the IRP system, so why move it by hand again?",
+          "Just enter the report date and the auditor's name, press start, and the program takes over.",
+          "The program logs into IRP automatically, downloads that day's report file, and fills it into the work log in each product's format, in about one to two minutes.",
+          "Colleagues must finish the audit records first and keep the window open while it runs. The exported content still needs to be checked, and each product uses its own version.",
+          "It is live at Plant 1 and Plant 2, removing unit-by-unit copying and copy errors, and the time saved can go to on-site audits."
         ]
       },
       "zh-CN": {
@@ -16401,6 +16409,14 @@
           "EIP",
           "IRP",
           "Process Automation"
+        ],
+        "comic_captions": [
+          "For each shipment, staff first take photos and handwrite a shipping sheet, then key in the COA one entry at a time in EIP. This is especially hard in the peak season, and dates and quantities have been mistyped.",
+          "The idea is simple: colleagues only enter data in the Excel shipping sheet they already know, and the program does the rest.",
+          "After the shipping information is entered in the sheet, they just run the program, with no new system to learn.",
+          "The program compares it with IRP's daily audit data, logs into EIP automatically to create the COA, and generates a PDF.",
+          "The shipping sheet format must stay fixed and the day's audit data must be filled in first. The generated COA still has to be confirmed by a colleague before it ships with the goods.",
+          "Domestic shipments at Plant 1 and Plant 2 are live. Data entry time is greatly reduced, typos are fewer, and COAs can be issued steadily even in the peak season."
         ]
       },
       "zh-CN": {
@@ -16768,6 +16784,14 @@
           "Claude",
           "IRP",
           "Process Automation"
+        ],
+        "comic_captions": [
+          "Export COAs differ in format for every customer and contain a lot of information. Manual entry one by one is slow, and box numbers and serial numbers often go wrong.",
+          "Shipping information is captured from on-site barcodes and saved as a file, which the program loads directly instead of being typed by hand.",
+          "The program combines the shipping file, IRP inspection data and the Excel of additional measurements, then finds the customer-specific template in the template folder by product part number.",
+          "Depending on the customer's needs, it automatically produces an English COA in Word or Excel format, which is converted to PDF after confirmation.",
+          "The shipping file format must be fixed and templates must be placed in the right location. The content is converted to PDF only after a colleague confirms it is correct.",
+          "It already supports the dedicated formats of several export customers, and preparation time is clearly shorter. Two other products are still under development."
         ]
       },
       "zh-CN": {
@@ -17596,6 +17620,14 @@
           "Blood Pressure & Sugar",
           "Special Health Checkup",
           "Health Follow-up"
+        ],
+        "comic_captions": [
+          "Health check reports, documents and follow-up records are scattered across paper, spreadsheets and email, so cases awaiting sign-off and overdue cases are easily missed.",
+          "The plan is to build a management platform for health data and follow-up cases, centered on the employee.",
+          "Employees can enter their own blood pressure and blood sugar and submit missing documents. After the occupational health nurse reviews them, they go to the physician for sign-off, all in one platform.",
+          "Cases awaiting sign-off and overdue cases trigger automatic notifications based on deadline rules, and physician sign-offs, grade changes and handling status are all recorded.",
+          "AI extraction is only a draft and must be verified by the occupational health nurse. Grading and handling are confirmed by professionals, and personal data is controlled by permissions.",
+          "This is a case under planning. It is expected to make follow-up progress clearer, but actual results still need to be verified after adoption."
         ]
       },
       "zh-CN": {
@@ -18052,6 +18084,14 @@
           "Training",
           "Animation",
           "Chibi-style Materials"
+        ],
+        "comic_captions": [
+          "Traditional noise training is mostly text, regulations and static slides, so it is hard for employees to connect it to their own work.",
+          "The safety officer decided to use generative AI to turn abstract noise knowledge into cartoon-style scenes familiar from a beverage plant.",
+          "He first planned the course structure, then designed the script and storyboard, and used AI to generate cartoon characters, equipment and noise scenario animations.",
+          "The animations show how noise is produced and how it reaches people, and also explain earplugs, earmuffs and engineering improvements.",
+          "Regulations and professional content must be confirmed by the safety officer, and equipment, PPE and actions must be checked page by page. Animation cannot replace a risk assessment.",
+          "Noise training materials and scenario animations are complete, and an AI-based method for producing training materials has been set up that can extend to other safety topics."
         ]
       },
       "zh-CN": {
@@ -18483,6 +18523,14 @@
           "Smart Safety",
           "Smart Factory",
           "R&D"
+        ],
+        "comic_captions": [
+          "Surveillance cameras are mostly used only for playback after the fact, so safety officers have to watch large amounts of footage by hand to check whether forklift operations are safe.",
+          "Could existing cameras be given AI image recognition to help identify operating risks proactively?",
+          "The R&D team used real camera footage to test, step by step, person recognition, walking tracking and helmet detection.",
+          "The tests also produced misjudgments, such as a person who was actually wearing a helmet being judged as not wearing one. Both successful and failed results were recorded.",
+          "Angle, occlusion and lighting all affect recognition, and the AI may misjudge. Measures such as separating people from vehicles are still essential.",
+          "It is still in the R&D stage. The person walking recognition test is done, helmet detection still needs to be corrected, and event logging will be planned later."
         ]
       },
       "zh-CN": {
@@ -18953,6 +19001,14 @@
           "Energy Isolation",
           "Zero-Energy Verification",
           "Generative AI"
+        ],
+        "comic_captions": [
+          "Pressing the stop button only stops the equipment. Electrical, pneumatic, pressure and gravity energy may still be present, and reaching in can cause injury.",
+          "The core idea is a single sentence: equipment that has stopped running does not mean the hazardous energy has been isolated.",
+          "The materials visualize the process: identify, isolate, lock out and tag out, release residual energy, then verify zero energy.",
+          "Different roles can go different distances, and electrical work must still be carried out by qualified personnel according to company rules.",
+          "The isolation points and energy release methods of every machine must be confirmed on site. The materials cannot replace that, and PPE cannot replace lockout/tagout.",
+          "Formal training materials are complete, combining scenario illustrations, videos and judgment questions, and can also be extended to different equipment."
         ]
       },
       "zh-CN": {
@@ -19401,6 +19457,14 @@
           "Manager Dashboard",
           "Environmental Monitoring",
           "Waste Contracts"
+        ],
+        "comic_captions": [
+          "Permits, attachments and approval documents are scattered in different places, deadlines rely on manual reminders, and supervisors cannot tell how far each application has progressed.",
+          "The plan is to organize around plant sites and permits, bringing permits, deadlines, extensions and changes together on one platform.",
+          "Permits, validity periods and versions are recorded in one place, deadline reminders go out at the milestones set by the handler, and extensions and changes also follow a case workflow.",
+          "The supervisor dashboard consolidates cases that are expiring soon, overdue, being extended or changed, and can be filtered by plant site.",
+          "Permit numbers and validity periods extracted by AI are only drafts and must be verified by the handler. Deadlines follow the approved documents.",
+          "This is a case under planning. It is expected to make documents easier to find and progress clearer, but actual results still need to be verified after adoption."
         ]
       },
       "zh-CN": {
@@ -19864,6 +19928,14 @@
           "Generative AI",
           "3D Animation",
           "Training"
+        ],
+        "comic_captions": [
+          "CPR and AED involve continuous actions and teamwork among several people, and text and static images alone make it hard to picture a real rescue.",
+          "The complete first-aid process is broken into continuous scenes and acted out in 3D cartoon animation in a factory setting.",
+          "Characters, positions and actions are controlled scene by scene, keeping fixed characters and a consistent factory setting, with narration and Traditional Chinese subtitles added.",
+          "The animation shows the full process, from finding the patient, calling for help and chest compressions to using the AED and the 119 paramedics taking over.",
+          "AI-generated body movements must be checked scene by scene, and compression and pad positions need correction. Animation cannot replace hands-on CPR training.",
+          "The CPR/AED animated material for a factory setting is complete. Used together with hands-on training, it also builds up emergency response video material that can keep being updated."
         ]
       },
       "zh-CN": {
@@ -20287,6 +20359,14 @@
           "Info Cards",
           "Posters",
           "QR Code"
+        ],
+        "comic_captions": [
+          "Making an awareness poster means a long back-and-forth of coordination, content updates are slow, and on-site employees do not always understand it.",
+          "The idea is to give AI only company-approved material and have it produce first drafts of copy and images.",
+          "One topic can be turned into a short pre-shift talk, picture cards, a poster and multilingual versions.",
+          "EHS, the occupational health nurse and HR review the content item by item, and multilingual versions must also be rechecked by qualified personnel.",
+          "QR codes must be tested in practice before release, and no personal health or counseling data is entered.",
+          "Awareness materials become clearer and easier to understand, but this is currently an application plan, and actual results still need to be verified after adoption."
         ]
       },
       "zh-CN": {
@@ -20695,6 +20775,14 @@
           "Occupational Safety & Health",
           "Chemical Management",
           "AI Info Cards"
+        ],
+        "comic_captions": [
+          "The samples to be sent for testing have an odor and there is no uniform packaging method, so people on site are not sure how to pack them with confidence.",
+          "The idea is to use multi-layer protective packaging and explain the steps with picture cards, so everyone understands at a glance.",
+          "In a ventilated area, put on protective equipment, tighten the glass sample bottle, and place it in the first sealed bag.",
+          "Wrap it completely in aluminum foil with the seams folded inward, put it in a second sealed bag, then place it in a rigid outer box and secure it.",
+          "Aluminum foil is only a supplementary barrier. If an odor can still be smelled, check the cap and gasket first and confirm the transport regulations.",
+          "The standard packaging procedure and picture cards are complete, so on-site staff can follow the illustrations and do it consistently."
         ]
       },
       "zh-CN": {
@@ -21128,6 +21216,14 @@
           "Training",
           "Continuous Improvement",
           "AI-Assisted"
+        ],
+        "comic_captions": [
+          "Everyone does the same task differently, and document formats and versions are inconsistent too.",
+          "The idea is to put SOPs, from drafting and review to release and revision, into one management system.",
+          "First interview staff on site about actual operations, then write the steps, responsibilities and exception handling in a unified template.",
+          "Documents are approved and released after review and scenario drills, and effective versions are managed in one place.",
+          "AI only assists with drafts. Human review and real drills are still required, and having documents without putting them into practice is not enough.",
+          "This is currently an adoption plan. High-frequency processes will be piloted first, and results can only be confirmed after they are measured later."
         ]
       },
       "zh-CN": {
@@ -21510,6 +21606,14 @@
           "Contractor Management",
           "Document Submission",
           "Corrective and Preventive Action"
+        ],
+        "comic_captions": [
+          "In an emergency, work must start immediately, but the personnel documents have not all been submitted, and the existing permit has no field to record this.",
+          "The idea is to add temporary use and safety confirmation sections below the work description on the same permit.",
+          "The applicant honestly checks the reason for temporary use and the documents that are missing.",
+          "Safety must confirm within one week whether the documents have been submitted and record the result.",
+          "Temporary use does not waive the documents: if they are not submitted, a deduction applies as required, or a corrective and preventive action form is issued.",
+          "One permit now keeps both the application reason and the follow-up on missing documents, making it easier to trace during audits."
         ]
       },
       "zh-CN": {
@@ -21863,6 +21967,14 @@
           "Occupational Safety & Health",
           "Document Management",
           "AI Collaboration"
+        ],
+        "comic_captions": [
+          "The procedure's clauses must be compared with laws and guidelines one by one. There is a lot of content, it takes time, and it is easy to miss things.",
+          "The idea is to give the procedure, the regulations and the official guidelines to AI and ask it to compare them clause by clause.",
+          "After comparing clause by clause, AI lists the clauses that need adjustment and the reasons.",
+          "While keeping the company's existing structure, it produces a tracked-changes version with revisions clearly marked.",
+          "Clauses cited by AI must be checked against the original text, the occupational health nurse confirms each item, and the revision takes effect only after the document control process.",
+          "The revised version is complete, with changes easy to see, and it can go straight to review."
         ]
       },
       "zh-CN": {
@@ -22246,6 +22358,14 @@
           "Occupational Health Nursing",
           "Data Integration",
           "AI Collaboration"
+        ],
+        "comic_captions": [
+          "Scale data from three years and four plants is spread across twelve files, and no one had ever combined and compared it.",
+          "The idea is to ask AI to merge this data, which comes in different formats, into one consistent structure.",
+          "AI first checks the fields and format of each file and merges them into a consistent structure.",
+          "Results for each year are tallied, trend charts are drawn, and they are compiled into the first multi-year report.",
+          "The data is sensitive personal data, so only de-identified statistics are shown. The scales are screening tools, and interpretation is left to the occupational health nurse and physician.",
+          "The first multi-year trend report and EAP adoption suggestions are complete, with sleep being the most prominent concern."
         ]
       },
       "zh-CN": {
@@ -22634,6 +22754,14 @@
           "Occupational Health Nursing",
           "Process Organization",
           "AI Collaboration"
+        ],
+        "comic_captions": [
+          "The conditions for referral are scattered across regulations and procedures. Reviewing person by person takes time, and it is hard to apply the same standard.",
+          "The idea is to ask AI to read the program and organize the referral decision into three simple steps.",
+          "The three steps are judged in order, and each is marked as either legally mandatory or at the company's discretion.",
+          "Evaluation results are compiled into one summary table, color-coded, with the reason for each decision written case by case.",
+          "The three steps only support a preliminary judgment. Whether a person is fit to wear a respirator is decided by the physician and the occupational health nurse.",
+          "Every respirator wearer is evaluated by the same standard, and every decision has a record that can be checked."
         ]
       },
       "zh-CN": {
@@ -23025,6 +23153,14 @@
           "Occupational Health Nursing",
           "Excel Automation",
           "AI Collaboration"
+        ],
+        "comic_captions": [
+          "Each employee's scores for a dozen or more body areas have to be reviewed, and one plant alone takes several days of manual work.",
+          "The idea is to have AI first read the official guidelines to confirm the criteria, then analyze the questionnaire data.",
+          "AI first cleans up the data format, leaving the original files completely untouched.",
+          "Each record is judged and tallied, then rechecked one by one with independent calculation, producing a health management list.",
+          "The list is only a preliminary screening. The scope of analysis must be confirmed, and whether there is a hazard is still evaluated by the occupational health nurse and physician.",
+          "All four plants produced lists in a consistent format, analysis time was cut to under an hour, and follow-up evaluations can be arranged right away."
         ]
       },
       "zh-CN": {
