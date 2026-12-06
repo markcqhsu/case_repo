@@ -16,7 +16,7 @@
 - 兩個部署：
   - GitHub Pages：remote `origin` → https://markcqhsu.github.io/case_repo/
   - 內網：remote `gitlab` → 推 `main` 會觸發 `.gitlab-ci.yml`，部署到 https://aiweb01.honchuan.com.tw/case-repo/
-- 詳情頁的「情境漫畫」區塊資料在案例的 `comic`（6 張圖路徑）、`comic_sizes`（每格寬高）、`i18n.zh.comic_captions`（6 句繁體說明）。簡體由 `tools/build_zhcn.py` 自動產生。英文版刻意不顯示漫畫，**不要補英文**。
+- 詳情頁的「情境漫畫」區塊資料在案例的 `comic`（6 張圖路徑）、`comic_sizes`（每格寬高）、`i18n.zh.comic_captions`（6 句繁體說明）。簡體由 `tools/build_zhcn.py` 自動產生。英文說明在 `i18n.en.comic_captions`（6 句）；目前 75 個案例都已有英文說明，英文版會顯示漫畫區塊。新案例也要補上英文 6 句（譯文要貼近繁體原意，不加原文沒有的成效），否則英文版不會顯示該案例的漫畫。
 - 圖片裡不放文字，說明文字是網頁上的 HTML。
 
 ## 2. 每個案例的步驟
@@ -48,7 +48,7 @@ python3 tools/comics_slice.py <案例編號> <大圖路徑>             # 正式
 python3 -m http.server 8765 &          # 在專案根目錄
 python3 tools/comics_check_all.py       # 最後一行必須是 BAD 0
 ```
-- 另外自己檢查這個案例：桌機寬度 2 欄、手機寬度 1 欄、沒有橫向捲動、圖片有 `loading="lazy"`、英文版沒有漫畫區塊。
+- 另外自己檢查這個案例：桌機寬度 2 欄、手機寬度 1 欄、沒有橫向捲動、圖片有 `loading="lazy"`、英文版有顯示漫畫區塊且說明是英文。
 - 偶發的「transient-then-ok」不算錯（重新載入就成功）。但**只要有 BAD，就不要推送**：先查原因、重跑，仍不過就回報使用者。
 - 測完關掉測試伺服器。
 
@@ -91,5 +91,5 @@ git -c http.extraHeader="Authorization: Basic <base64 oauth2:TOKEN>" push gitlab
 
 ## 4. 不要做的事
 - 不要在案例圖或說明裡寫成效數字，除非案例資料（`comics/specs/case-0NN.json` 的 `notes` 或案例本身）有寫。說明文字要誠實反映案例的限制（試用中、需人工核對等）。
-- 不要新增英文說明、不要改版面程式（`index.html`）。
+- 不要改版面程式（`index.html`）。
 - 不要把 token、金鑰寫進任何檔案或貼在回覆裡。
