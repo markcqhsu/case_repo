@@ -30679,5 +30679,455 @@
         800
       ]
     ]
+  },
+  {
+    "id": "case-076",
+    "number": 76,
+    "updated": "2026.12",
+    "url": "https://aiweb01.honchuan.com.tw/tsm/",
+    "video": [],
+    "screenshots": [
+      "assets/tsm-tender-vendor-cover.jpg"
+    ],
+    "i18n": {
+      "zh": {
+        "title": "招標與廠商管理系統",
+        "summary": "招標案件、得標廠商與合約過去分散在一份大型 Excel 總表裡，要查「某家廠商做過哪些案子」、「今年省了多少」都得人工翻找、手動加總。本案透過 Claude 協助自行開發一套內部網頁系統：把歷年招標資料匯入資料庫後，提供案件檢索、廠商管理、合約到期控管與總覽儀表板，並以網域帳號登入、依帳號分別設定檢視、修改、上傳權限，讓招標資料從 Excel 檔案變成可查詢、可統計、可追蹤的共用平台。",
+        "category": [
+          "內部管理工具",
+          "資料整合與分析"
+        ],
+        "unit_request": "稽核",
+        "unit_owner": "數位發展部",
+        "author": "徐喬奎",
+        "status": "正式上線",
+        "region": "台灣、大陸、東南亞（招標案件資料）",
+        "tools": [
+          {
+            "name": "Claude Code",
+            "desc": "從需求討論、程式撰寫、測試、除錯到部署流程的全程開發協助"
+          },
+          {
+            "name": "Node.js",
+            "desc": "網站後端與 API，前端為原生 JavaScript，不依賴框架"
+          },
+          {
+            "name": "PostgreSQL",
+            "desc": "存放案件、廠商、合約與稽核紀錄，節省金額等欄位由資料庫自動計算"
+          },
+          {
+            "name": "GitLab CI",
+            "desc": "每次推送自動執行測試，通過後自動部署到內部主機"
+          },
+          {
+            "name": "Docker",
+            "desc": "以容器方式部署網站，資料庫只開放給內部網路連線"
+          },
+          {
+            "name": "Active Directory",
+            "desc": "公司網域帳號登入，並搭配帳號白名單控管誰能使用"
+          },
+          {
+            "name": "OpenCC",
+            "desc": "簡體轉繁體的轉換函式庫，用於匯入資料與廠商名稱比對"
+          }
+        ],
+        "problem_background": "招標資料原本集中在一份「招標專案總表」Excel，每年一個工作表，欄位涵蓋預算、前次單價、得標金額、廠商、幣別與匯率等。資料量累積到數百件後，查詢與統計都靠人工：想知道某家廠商承接過哪些案子，要逐頁搜尋；廠商名稱有簡繁、全半形、空白與公司後綴等寫法差異，同一家公司被當成好幾家；合約何時到期沒有統一提醒；海外案件的原幣與台幣金額也要自行換算。",
+        "core_problem": "缺乏統一的資料平台與一致的資料規則，造成廠商名稱重複、金額口徑不一、統計靠人工加總，且資料只能一個人改一份檔案，無法讓承辦、稽核等不同角色在同一份資料上各取所需，又不互相影響。",
+        "solution": "建立內部的招標與廠商管理網站，以「單一資料庫、統一規則、依角色授權」為核心：歷年案件一次匯入資料庫，後續改在系統內維護；廠商名稱以正規化比對（簡繁、全半形、空白、公司後綴）防止重複輸入；金額一律保留原幣與台幣，輸入任一邊就依匯率自動換算另一邊；節省金額由系統依固定規則計算；登入沿用公司網域帳號，並依帳號分別授予檢視、修改、上傳權限，稽核單位只開檢視。",
+        "process": [
+          "與 Claude 討論需求，釐清資料欄位、統計口徑與權限角色後訂出規格",
+          "解析既有 Excel 總表，簡體轉繁體、整理廠商名稱，匯入 PostgreSQL 資料庫",
+          "由 Claude 依規格開發前後端，並同步撰寫自動化測試",
+          "每次修改都先在本機以假資料預覽確認，再推送到 GitLab，由 CI 自動跑測試、通過後自動部署",
+          "使用者實際操作後回報問題，與 Claude 逐項討論調整（例如節省基準改為前次單價、出售案獲利計算、表格捲軸固定）"
+        ],
+        "features": [
+          {
+            "name": "案件檢索",
+            "desc": "可依年度、地區、類別、種類、狀態、廠商、日期與金額篩選，支援搜尋與排序，表格上方顯示案件數、前次單價總額、得標總額與節省金額"
+          },
+          {
+            "name": "廠商管理",
+            "desc": "查看每家廠商做過的案件與得標金額，新增時自動檢查是否與既有廠商重複（簡繁、大小寫、空白視為同一家），並提供廠商合併功能"
+          },
+          {
+            "name": "合約控管",
+            "desc": "合約獨立成一頁，依到期日顯示狀態，有上傳權限者可新增與修改"
+          },
+          {
+            "name": "總覽儀表板",
+            "desc": "依年度、地區、類別統計採購件數、得標與節省，出售案單獨列出，不混入採購統計"
+          },
+          {
+            "name": "原幣與台幣雙向換算",
+            "desc": "幣別與匯率必填，輸入原幣會算台幣，輸入台幣也會反推原幣，使用者自行輸入的值不會被覆蓋"
+          },
+          {
+            "name": "節省與獲利計算",
+            "desc": "採購案以前次單價為基準（沒有前次單價用預算），節省率＝節省總額÷基準總額；出售案以預算當底價，獲利＝得標金額－預算，兩者分開計算"
+          },
+          {
+            "name": "帳號與權限",
+            "desc": "網域帳號登入，檢視、修改、上傳三種權限可依帳號個別設定，最高管理者專屬帳號管理頁並顯示最後登入時間"
+          },
+          {
+            "name": "一案多家得標",
+            "desc": "同一案件可登錄多家廠商，各自的負責範圍、百分比與金額"
+          }
+        ],
+        "ai_usage": [
+          "需求釐清與規格討論：由 Claude 提出欄位、權限與統計口徑的選項與建議，使用者逐項確認後才動手",
+          "程式開發：前端頁面、後端 API、資料庫結構與資料匯入程式幾乎全數由 Claude 撰寫",
+          "資料清理：Claude 協助簡繁轉換、廠商名稱正規化與疑似重複比對，並在合併前先列出清單給使用者確認",
+          "自動化測試：每項功能都搭配測試，目前累計約兩百五十個測試案例，改動後先跑完才上線",
+          "變更前先比對：像節省基準這類會影響歷史數字的修改，先用唯讀查詢比較改動前後的結果，使用者認可再上線",
+          "拆任務並行開發：功能較大時，由 Claude 拆成可獨立驗證的細項，分派多個子任務同時進行並逐一檢查"
+        ],
+        "results": [
+          "匯入 2018、2019、2023 至 2026 年共 357 件案件、18 份合約，廠商整理後約 184 家",
+          "案件檢索、廠商管理、合約控管、總覽與帳號管理五個頁面已上線，使用者可自行維護資料",
+          "新增廠商時的防重複機制上線：名稱寫法只差在簡繁、大小寫、空白或公司後綴時直接擋下，相近名稱則要求使用者確認",
+          "原幣與台幣雙向自動換算上線，減少手動計算與填錯的機會",
+          "節省基準由預算改為前次單價，上線前用唯讀查詢比對新舊數字，確認使用者可接受後才切換",
+          "補上出售案獲利計算，與採購節省分開統計，避免互相混算"
+        ],
+        "value": [
+          {
+            "name": "對承辦單位",
+            "desc": "歷年案件與廠商集中在同一個網站，搜尋與篩選取代人工翻 Excel；金額換算與節省計算由系統完成，減少算錯"
+          },
+          {
+            "name": "對稽核單位",
+            "desc": "以僅檢視權限查詢全部案件與金額，資料口徑一致、修改有紀錄可追"
+          },
+          {
+            "name": "對公司",
+            "desc": "招標資料成為可持續累積的共用資產，廠商做過哪些案子、整體節省多少都能隨時查到，作為議價與決策依據"
+          }
+        ],
+        "extensions": [
+          "其他需要把 Excel 總表轉成可查詢、可統計平台的部門（例如合約、資產、請款清冊）",
+          "把名稱正規化與防重複的做法套用到任何有「同一對象多種寫法」的主檔，例如供應商、客戶、設備名稱",
+          "沿用「網域帳號登入加帳號白名單加三種權限開關」的設計，快速為其他內部系統建立權限控管",
+          "沿用「測試加 CI 自動部署」流程，讓非工程背景的使用者也能放心地持續修改系統"
+        ],
+        "limitations": [
+          "匯入完成後資料改在系統內維護，不再重跑匯入；原 Excel 不再是正式資料來源",
+          "登入有效時間為 30 天，且登入狀態存在伺服器記憶體，每次系統更新後所有人需要重新登入",
+          "目前沒有匯出功能，也不提供操作紀錄查詢畫面（資料庫內仍保留稽核紀錄）",
+          "廠商名稱只有簡繁、大小寫、空白、公司後綴不同才視為同一家，其餘寫法視為不同公司，需人工確認後再合併",
+          "前次單價與預算的填寫品質會直接影響節省金額與節省率，部分案件的金額或幣別填錯時會讓整體數字失真，需承辦人員定期核對",
+          "系統只在內部網路使用，帳號清單等含個資的資料不放進程式碼儲存庫"
+        ],
+        "success_key": "使用者與 Claude 以「先確認規格、再動手」的方式合作：每個會影響統計數字或資料規則的決定（廠商是否同一家、節省以什麼為基準、哪些案件不計入統計）都由使用者逐項確認，並用測試與上線前比對守住，因此系統可以快速調整，又不會悄悄改變歷史數字。",
+        "keywords": [
+          "招標管理",
+          "廠商管理",
+          "合約控管",
+          "節省率",
+          "出售獲利",
+          "原幣台幣換算",
+          "廠商防重複",
+          "簡繁轉換",
+          "權限控管",
+          "Claude Code",
+          "PostgreSQL",
+          "CI/CD"
+        ]
+      },
+      "en": {
+        "title": "Tender & Vendor Management System",
+        "summary": "Tender cases, winning vendors and contracts used to be scattered across one large Excel master sheet, so finding out which projects a vendor had done, or how much was saved this year, meant manual searching and adding up by hand. With help from Claude, the team built an internal web system: past tender data is imported into a database, which provides case search, vendor management, contract expiry control and an overview dashboard. Users sign in with their company domain account, and view, edit and upload permissions are set per account, turning tender data from an Excel file into a shared platform that can be searched, summarized and tracked.",
+        "category": [
+          "Internal Management Tools",
+          "Data Integration & Analysis"
+        ],
+        "unit_request": "Audit",
+        "unit_owner": "Digital Development Department",
+        "author": "Hsu Chiao-Kuei",
+        "status": "Officially Launched",
+        "region": "Taiwan, Mainland China, Southeast Asia (tender case data)",
+        "tools": [
+          {
+            "name": "Claude Code",
+            "desc": "Development support throughout: requirements discussion, coding, testing, debugging and the deployment pipeline"
+          },
+          {
+            "name": "Node.js",
+            "desc": "Website back end and API; the front end is plain JavaScript with no framework"
+          },
+          {
+            "name": "PostgreSQL",
+            "desc": "Stores cases, vendors, contracts and audit records; fields such as savings are calculated by the database"
+          },
+          {
+            "name": "GitLab CI",
+            "desc": "Runs tests automatically on every push and deploys to the internal host once they pass"
+          },
+          {
+            "name": "Docker",
+            "desc": "Deploys the website as containers; the database accepts connections only from the internal network"
+          },
+          {
+            "name": "Active Directory",
+            "desc": "Company domain account sign-in, combined with an account whitelist that controls who may use the system"
+          },
+          {
+            "name": "OpenCC",
+            "desc": "Simplified-to-Traditional Chinese conversion library, used when importing data and matching vendor names"
+          }
+        ],
+        "problem_background": "Tender data was kept in a single \"tender project master sheet\" Excel file with one worksheet per year, with columns for budget, previous unit price, awarded amount, vendor, currency and exchange rate. Once the data grew to several hundred cases, searching and summarizing were all manual: to find which projects a vendor had taken on, one had to search page by page; vendor names were written in different ways (Simplified or Traditional characters, full-width or half-width, spaces, company suffixes), so one company was counted as several; there was no unified reminder of when contracts expire; and amounts for overseas cases had to be converted between the original currency and NTD by hand.",
+        "core_problem": "Without a unified data platform and consistent data rules, vendor names were duplicated, amounts were calculated on different bases, statistics were added up by hand, and only one person could edit one file at a time, so staff in different roles such as the buyer and the auditor could not each take what they need from the same data without affecting one another.",
+        "solution": "Build an internal tender and vendor management website around \"one database, unified rules, role-based authorization\": past cases are imported into the database once and then maintained inside the system; vendor names are compared after normalization (Simplified/Traditional, full-width/half-width, spaces, company suffixes) to prevent duplicate entries; amounts are always kept in both the original currency and NTD, and entering either one automatically converts the other at the exchange rate; savings are calculated by the system under fixed rules; sign-in reuses the company domain account, and view, edit and upload permissions are granted per account, with the audit unit given view-only access.",
+        "process": [
+          "Discuss requirements with Claude, clarify data fields, statistical bases and permission roles, then settle the specification",
+          "Parse the existing Excel master sheet, convert Simplified to Traditional Chinese, tidy vendor names and import them into a PostgreSQL database",
+          "Claude develops the front end and back end according to the specification and writes automated tests at the same time",
+          "Every change is first previewed locally with dummy data, then pushed to GitLab, where CI runs the tests and deploys automatically once they pass",
+          "Users report problems after real use, and each is discussed with Claude and adjusted (for example, changing the savings base to the previous unit price, profit calculation for sale cases, and fixing the table scrollbar)"
+        ],
+        "features": [
+          {
+            "name": "Case search",
+            "desc": "Filter by year, region, category, type, status, vendor, date and amount, with search and sorting; above the table it shows the number of cases, the total previous unit price, the total awarded amount and the savings"
+          },
+          {
+            "name": "Vendor management",
+            "desc": "See the cases and awarded amounts of each vendor; when adding a vendor, the system automatically checks for duplicates (Simplified/Traditional, letter case and spaces count as the same company) and offers a vendor merge function"
+          },
+          {
+            "name": "Contract control",
+            "desc": "Contracts have their own page and show a status by expiry date; users with upload permission can add and edit them"
+          },
+          {
+            "name": "Overview dashboard",
+            "desc": "Summarizes purchase count, awarded amount and savings by year, region and category; sale cases are listed separately and not mixed into purchase statistics"
+          },
+          {
+            "name": "Two-way original-currency and NTD conversion",
+            "desc": "Currency and exchange rate are required; entering the original currency calculates NTD, and entering NTD works backward to the original currency; values the user enters are never overwritten"
+          },
+          {
+            "name": "Savings and profit calculation",
+            "desc": "Purchase cases use the previous unit price as the base (the budget if there is none), and the savings rate is total savings divided by total base; sale cases use the budget as the floor price, and profit is the awarded amount minus the budget; the two are calculated separately"
+          },
+          {
+            "name": "Accounts and permissions",
+            "desc": "Sign in with a domain account; view, edit and upload permissions can be set per account; the top administrator alone has the account management page, which shows the last sign-in time"
+          },
+          {
+            "name": "Multiple winning vendors per case",
+            "desc": "One case can record several vendors, each with its own scope of work, percentage and amount"
+          }
+        ],
+        "ai_usage": [
+          "Requirements clarification and specification discussion: Claude offers options and suggestions for fields, permissions and statistical bases, and work starts only after the user confirms each item",
+          "Programming: the front-end pages, back-end API, database structure and data import program were almost entirely written by Claude",
+          "Data cleaning: Claude helps with Simplified-to-Traditional conversion, vendor name normalization and checking for suspected duplicates, and lists them for the user to confirm before any merge",
+          "Automated testing: every feature comes with tests, about 250 test cases in total at present, and all must pass before going live",
+          "Compare before changing: for changes that affect historical figures, such as the savings base, a read-only query first compares results before and after, and the change goes live only after the user approves",
+          "Splitting tasks for parallel development: for larger features, Claude splits the work into independently verifiable items, assigns them to several sub-tasks at the same time, and checks each one"
+        ],
+        "results": [
+          "Imported 357 cases and 18 contracts from 2018, 2019 and 2023 to 2026; after cleanup there are about 184 vendors",
+          "Five pages are live (case search, vendor management, contract control, overview and account management), and users can maintain the data themselves",
+          "The duplicate-vendor safeguard is live: a name that differs only in Simplified/Traditional characters, letter case, spaces or company suffix is blocked outright, and a similar name requires the user to confirm",
+          "Two-way automatic conversion between original currency and NTD is live, reducing manual calculation and entry mistakes",
+          "The savings base was changed from the budget to the previous unit price; before going live, a read-only query compared the old and new figures, and the switch was made only after the user confirmed they were acceptable",
+          "Profit calculation for sale cases was added and is reported separately from purchase savings so the two are not mixed"
+        ],
+        "value": [
+          {
+            "name": "For the buying units",
+            "desc": "Past cases and vendors are in one website, and search and filtering replace manually paging through Excel; the system does the currency conversion and savings calculation, reducing miscalculation"
+          },
+          {
+            "name": "For the audit unit",
+            "desc": "With view-only permission they can look up all cases and amounts; the data basis is consistent and changes leave a record that can be traced"
+          },
+          {
+            "name": "For the company",
+            "desc": "Tender data becomes a shared asset that keeps accumulating; which projects a vendor has done and how much has been saved overall can be looked up at any time, as a basis for negotiation and decisions"
+          }
+        ],
+        "extensions": [
+          "Other departments that need to turn an Excel master sheet into a searchable, summarizable platform (for example contracts, assets or payment request registers)",
+          "Apply the normalization and duplicate-prevention approach to any master list where the same object is written in several ways, such as suppliers, customers or equipment names",
+          "Reuse the design of domain account sign-in plus an account whitelist plus three permission switches to quickly build access control for other internal systems",
+          "Reuse the \"tests plus automatic CI deployment\" workflow so that users without an engineering background can keep modifying the system with confidence"
+        ],
+        "limitations": [
+          "After the import was completed, data is maintained inside the system and the import is not run again; the original Excel is no longer the official data source",
+          "A sign-in is valid for 30 days and the sign-in state is kept in server memory, so everyone has to sign in again after each system update",
+          "There is currently no export function and no screen for viewing operation logs (audit records are still kept in the database)",
+          "Vendor names count as the same company only if they differ in Simplified/Traditional characters, letter case, spaces or company suffix; any other difference is treated as a different company and needs manual confirmation before merging",
+          "How carefully the previous unit price and budget are filled in directly affects the savings amount and savings rate; wrong amounts or currencies in some cases distort the overall figures, so the buyers need to check them regularly",
+          "The system is used only on the internal network, and personal-data material such as the account list is not kept in the code repository"
+        ],
+        "success_key": "The user and Claude worked by \"confirm the specification first, then build\": every decision that affects statistics or data rules (whether two vendors are the same company, what the savings are based on, which cases are excluded from statistics) was confirmed item by item by the user, and tests and pre-launch comparisons guard the result, so the system can be adjusted quickly without quietly changing historical figures.",
+        "keywords": [
+          "Tender management",
+          "Vendor management",
+          "Contract control",
+          "Savings rate",
+          "Sale profit",
+          "Original currency to NTD conversion",
+          "Vendor duplicate prevention",
+          "Simplified-to-Traditional conversion",
+          "Access control",
+          "Claude Code",
+          "PostgreSQL",
+          "CI/CD"
+        ]
+      },
+      "zh-CN": {
+        "title": "招标与厂商管理系统",
+        "summary": "招标案件、得标厂商与合约过去分散在一份大型 Excel 总表里，要查「某家厂商做过哪些案子」、「今年省了多少」都得人工翻找、手动加总。本案通过 Claude 协助自行开发一套内部网页系统：把历年招标数据导入数据库后，提供案件检索、厂商管理、合约到期控管与总览仪表板，并以网域帐号登录、依帐号分别设置查看、修改、上传权限，让招标数据从 Excel 文件变成可查询、可统计、可追踪的共用平台。",
+        "category": [
+          "内部管理工具",
+          "数据整合与分析"
+        ],
+        "unit_request": "稽核",
+        "unit_owner": "数位发展部",
+        "author": "徐喬奎",
+        "status": "正式上线",
+        "region": "台湾、大陆、东南亚（招标案件数据）",
+        "tools": [
+          {
+            "name": "Claude Code",
+            "desc": "从需求讨论、程序撰写、测试、调试到部署流程的全程开发协助"
+          },
+          {
+            "name": "Node.js",
+            "desc": "网站后端与 API，前端为原生 JavaScript，不依赖框架"
+          },
+          {
+            "name": "PostgreSQL",
+            "desc": "存放案件、厂商、合约与稽核记录，节省金额等字段由数据库自动计算"
+          },
+          {
+            "name": "GitLab CI",
+            "desc": "每次推送自动执行测试，通过后自动部署到内部主机"
+          },
+          {
+            "name": "Docker",
+            "desc": "以容器方式部署网站，数据库只开放给内部网络连接"
+          },
+          {
+            "name": "Active Directory",
+            "desc": "公司网域帐号登录，并搭配帐号白名单控管谁能使用"
+          },
+          {
+            "name": "OpenCC",
+            "desc": "简体转繁体的转换函数库，用于导入数据与厂商名称比对"
+          }
+        ],
+        "problem_background": "招标数据原本集中在一份「招标项目总表」Excel，每年一个工作表，字段涵盖预算、前次单价、得标金额、厂商、币别与汇率等。数据量累积到数百件后，查询与统计都靠人工：想知道某家厂商承接过哪些案子，要逐页搜索；厂商名称有简繁、全半角、空白与公司后缀等写法差异，同一家公司被当成好几家；合约何时到期没有统一提醒；海外案件的原币与台币金额也要自行换算。",
+        "core_problem": "缺乏统一的数据平台与一致的数据规则，造成厂商名称重复、金额口径不一、统计靠人工加总，且数据只能一个人改一份文件，无法让承办、稽核等不同角色在同一份数据上各取所需，又不互相影响。",
+        "solution": "创建内部的招标与厂商管理网站，以「单一数据库、统一规则、依角色授权」为核心：历年案件一次导入数据库，后续改在系统内维护；厂商名称以范式比对（简繁、全半角、空白、公司后缀）防止重复输入；金额一律保留原币与台币，输入任一边就依汇率自动换算另一边；节省金额由系统依固定规则计算；登录沿用公司网域帐号，并依帐号分别授予查看、修改、上传权限，稽核单位只开查看。",
+        "process": [
+          "与 Claude 讨论需求，厘清数据字段、统计口径与权限角色后订出规格",
+          "解析既有 Excel 总表，简体转繁体、整理厂商名称，导入 PostgreSQL 数据库",
+          "由 Claude 依规格开发前后端，并同步撰写自动化测试",
+          "每次修改都先在本机以假数据预览确认，再推送到 GitLab，由 CI 自动跑测试、通过后自动部署",
+          "用户实际操作后回报问题，与 Claude 逐项讨论调整（例如节省基准改为前次单价、出售案获利计算、表格滚动条固定）"
+        ],
+        "features": [
+          {
+            "name": "案件检索",
+            "desc": "可依年度、地区、类别、种类、状态、厂商、日期与金额筛选，支援搜索与排序，表格上方显示案件数、前次单价总额、得标总额与节省金额"
+          },
+          {
+            "name": "厂商管理",
+            "desc": "查看每家厂商做过的案件与得标金额，添加时自动检查是否与既有厂商重复（简繁、大小写、空白视为同一家），并提供厂商合并功能"
+          },
+          {
+            "name": "合约控管",
+            "desc": "合约独立成一页，依到期日显示状态，有上传权限者可添加与修改"
+          },
+          {
+            "name": "总览仪表板",
+            "desc": "依年度、地区、类别统计采购件数、得标与节省，出售案单独列出，不混入采购统计"
+          },
+          {
+            "name": "原币与台币双向换算",
+            "desc": "币别与汇率必填，输入原币会算台币，输入台币也会反推原币，用户自行输入的值不会被覆盖"
+          },
+          {
+            "name": "节省与获利计算",
+            "desc": "采购案以前次单价为基准（没有前次单价用预算），节省率＝节省总额÷基准总额；出售案以预算当底价，获利＝得标金额－预算，两者分开计算"
+          },
+          {
+            "name": "帐号与权限",
+            "desc": "网域帐号登录，查看、修改、上传三种权限可依帐号个别设置，最高管理者专属帐号管理页并显示最后登录时间"
+          },
+          {
+            "name": "一案多家得标",
+            "desc": "同一案件可登录多家厂商，各自的负责范围、百分比与金额"
+          }
+        ],
+        "ai_usage": [
+          "需求厘清与规格讨论：由 Claude 提出字段、权限与统计口径的选项与建议，用户逐项确认后才动手",
+          "程序开发：前端页面、后端 API、数据库结构与数据导入程序几乎全数由 Claude 撰写",
+          "数据清理：Claude 协助简繁转换、厂商名称范式与疑似重复比对，并在合并前先列出清单给用户确认",
+          "自动化测试：每项功能都搭配测试，目前累计约两百五十个测试案例，改动后先跑完才上线",
+          "变更前先比对：像节省基准这类会影响历史数字的修改，先用唯读查询比较改动前后的结果，用户认可再上线",
+          "拆任务并行开发：功能较大时，由 Claude 拆成可独立验证的细项，分派多个子任务同时进行并逐一检查"
+        ],
+        "results": [
+          "导入 2018、2019、2023 至 2026 年共 357 件案件、18 份合约，厂商整理后约 184 家",
+          "案件检索、厂商管理、合约控管、总览与帐号管理五个页面已上线，用户可自行维护数据",
+          "添加厂商时的防重复机制上线：名称写法只差在简繁、大小写、空白或公司后缀时直接挡下，相近名称则要求用户确认",
+          "原币与台币双向自动换算上线，减少手动计算与填错的机会",
+          "节省基准由预算改为前次单价，上线前用唯读查询比对新旧数字，确认用户可接受后才切换",
+          "补上出售案获利计算，与采购节省分开统计，避免互相混算"
+        ],
+        "value": [
+          {
+            "name": "对承办单位",
+            "desc": "历年案件与厂商集中在同一个网站，搜索与筛选取代人工翻 Excel；金额换算与节省计算由系统完成，减少算错"
+          },
+          {
+            "name": "对稽核单位",
+            "desc": "以仅查看权限查询全部案件与金额，数据口径一致、修改有记录可追"
+          },
+          {
+            "name": "对公司",
+            "desc": "招标数据成为可持续累积的共用资产，厂商做过哪些案子、整体节省多少都能随时查到，作为议价与决策依据"
+          }
+        ],
+        "extensions": [
+          "其他需要把 Excel 总表转成可查询、可统计平台的部门（例如合约、资产、请款清册）",
+          "把名称范式与防重复的做法套用到任何有「同一对象多种写法」的主档，例如供应商、客户、设备名称",
+          "沿用「网域帐号登录加帐号白名单加三种权限开关」的设计，快速为其他内部系统创建权限控管",
+          "沿用「测试加 CI 自动部署」流程，让非工程背景的用户也能放心地持续修改系统"
+        ],
+        "limitations": [
+          "导入完成后数据改在系统内维护，不再重跑导入；原 Excel 不再是正式数据源",
+          "登录有效时间为 30 天，且登录状态存在服务器内存，每次系统更新后所有人需要重新登录",
+          "目前没有导出功能，也不提供操作记录查询画面（数据库内仍保留稽核记录）",
+          "厂商名称只有简繁、大小写、空白、公司后缀不同才视为同一家，其余写法视为不同公司，需人工确认后再合并",
+          "前次单价与预算的填写质量会直接影响节省金额与节省率，部分案件的金额或币别填错时会让整体数字失真，需承办人员定期核对",
+          "系统只在内部网络使用，帐号清单等含个资的数据不放进代码保存库"
+        ],
+        "success_key": "用户与 Claude 以「先确认规格、再动手」的方式合作：每个会影响统计数字或数据规则的决定（厂商是否同一家、节省以什么为基准、哪些案件不计入统计）都由用户逐项确认，并用测试与上线前比对守住，因此系统可以快速调整，又不会悄悄改变历史数字。",
+        "keywords": [
+          "招标管理",
+          "厂商管理",
+          "合约控管",
+          "节省率",
+          "出售获利",
+          "原币台币换算",
+          "厂商防重复",
+          "简繁转换",
+          "权限控管",
+          "Claude Code",
+          "PostgreSQL",
+          "CI/CD"
+        ]
+      }
+    }
   }
 ]
