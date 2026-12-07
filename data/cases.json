@@ -24600,7 +24600,7 @@
             "desc": "保留同批量重复证号、空白、无法读取与日期不明等待确认项目"
           },
           {
-            "name": "金额与文字范式",
+            "name": "金额与文字规范化",
             "desc": "金额以数值比较；文字统一全半角，姓名连续空白缩为一个，保留原值"
           },
           {
@@ -30834,6 +30834,14 @@
           "Claude Code",
           "PostgreSQL",
           "CI/CD"
+        ],
+        "comic_captions": [
+          "招標資料全擠在一份大型 Excel 總表裡，要查某家廠商做過哪些案子，只能人工一頁頁翻找。",
+          "與 Claude 討論後定下做法：資料集中進一個資料庫、規則統一、依角色分別授權。",
+          "歷年案件一次匯入資料庫；廠商名稱先正規化比對，原幣與台幣也能雙向自動換算。",
+          "案件檢索、廠商管理、合約到期控管和總覽儀表板都在同一個網站，不必再翻 Excel。",
+          "稽核只開檢視權限；相近的廠商名稱要人工確認，金額與幣別也要承辦人員定期核對。",
+          "系統已正式上線，承辦與稽核看的是同一份資料，歷年招標成為可持續累積的共用資產。"
         ]
       },
       "en": {
@@ -30980,6 +30988,14 @@
           "Claude Code",
           "PostgreSQL",
           "CI/CD"
+        ],
+        "comic_captions": [
+          "The tender data is crammed into one big Excel master sheet, and finding which projects a vendor has done means paging through it by hand.",
+          "After discussing with Claude, the approach is settled: put the data in one database, unify the rules, and authorize by role.",
+          "Past cases are imported into the database in one go; vendor names are compared after normalization, and original currency and NTD convert both ways automatically.",
+          "Case search, vendor management, contract expiry control and the overview dashboard are all on one website, so there is no more flipping through Excel.",
+          "The audit unit gets view-only access; similar vendor names need a person to confirm, and the buyers must check amounts and currencies regularly.",
+          "The system is officially live, buyers and auditors see the same data, and past tenders become a shared asset that keeps growing."
         ]
       },
       "zh-CN": {
@@ -31026,7 +31042,7 @@
         ],
         "problem_background": "招标数据原本集中在一份「招标项目总表」Excel，每年一个工作表，字段涵盖预算、前次单价、得标金额、厂商、币别与汇率等。数据量累积到数百件后，查询与统计都靠人工：想知道某家厂商承接过哪些案子，要逐页搜索；厂商名称有简繁、全半角、空白与公司后缀等写法差异，同一家公司被当成好几家；合约何时到期没有统一提醒；海外案件的原币与台币金额也要自行换算。",
         "core_problem": "缺乏统一的数据平台与一致的数据规则，造成厂商名称重复、金额口径不一、统计靠人工加总，且数据只能一个人改一份文件，无法让承办、稽核等不同角色在同一份数据上各取所需，又不互相影响。",
-        "solution": "创建内部的招标与厂商管理网站，以「单一数据库、统一规则、依角色授权」为核心：历年案件一次导入数据库，后续改在系统内维护；厂商名称以范式比对（简繁、全半角、空白、公司后缀）防止重复输入；金额一律保留原币与台币，输入任一边就依汇率自动换算另一边；节省金额由系统依固定规则计算；登录沿用公司网域帐号，并依帐号分别授予查看、修改、上传权限，稽核单位只开查看。",
+        "solution": "创建内部的招标与厂商管理网站，以「单一数据库、统一规则、依角色授权」为核心：历年案件一次导入数据库，后续改在系统内维护；厂商名称以规范化比对（简繁、全半角、空白、公司后缀）防止重复输入；金额一律保留原币与台币，输入任一边就依汇率自动换算另一边；节省金额由系统依固定规则计算；登录沿用公司网域帐号，并依帐号分别授予查看、修改、上传权限，稽核单位只开查看。",
         "process": [
           "与 Claude 讨论需求，厘清数据字段、统计口径与权限角色后订出规格",
           "解析既有 Excel 总表，简体转繁体、整理厂商名称，导入 PostgreSQL 数据库",
@@ -31071,7 +31087,7 @@
         "ai_usage": [
           "需求厘清与规格讨论：由 Claude 提出字段、权限与统计口径的选项与建议，用户逐项确认后才动手",
           "程序开发：前端页面、后端 API、数据库结构与数据导入程序几乎全数由 Claude 撰写",
-          "数据清理：Claude 协助简繁转换、厂商名称范式与疑似重复比对，并在合并前先列出清单给用户确认",
+          "数据清理：Claude 协助简繁转换、厂商名称规范化与疑似重复比对，并在合并前先列出清单给用户确认",
           "自动化测试：每项功能都搭配测试，目前累计约两百五十个测试案例，改动后先跑完才上线",
           "变更前先比对：像节省基准这类会影响历史数字的修改，先用唯读查询比较改动前后的结果，用户认可再上线",
           "拆任务并行开发：功能较大时，由 Claude 拆成可独立验证的细项，分派多个子任务同时进行并逐一检查"
@@ -31100,7 +31116,7 @@
         ],
         "extensions": [
           "其他需要把 Excel 总表转成可查询、可统计平台的部门（例如合约、资产、请款清册）",
-          "把名称范式与防重复的做法套用到任何有「同一对象多种写法」的主档，例如供应商、客户、设备名称",
+          "把名称规范化与防重复的做法套用到任何有「同一对象多种写法」的主档，例如供应商、客户、设备名称",
           "沿用「网域帐号登录加帐号白名单加三种权限开关」的设计，快速为其他内部系统创建权限控管",
           "沿用「测试加 CI 自动部署」流程，让非工程背景的用户也能放心地持续修改系统"
         ],
@@ -31126,8 +31142,50 @@
           "Claude Code",
           "PostgreSQL",
           "CI/CD"
+        ],
+        "comic_captions": [
+          "招标数据全挤在一份大型 Excel 总表里，要查某家厂商做过哪些案子，只能人工一页页翻找。",
+          "与 Claude 讨论后定下做法：数据集中进一个数据库、规则统一、依角色分别授权。",
+          "历年案件一次导入数据库；厂商名称先规范化比对，原币与台币也能双向自动换算。",
+          "案件检索、厂商管理、合约到期控管和总览仪表板都在同一个网站，不必再翻 Excel。",
+          "稽核只开查看权限；相近的厂商名称要人工确认，金额与币别也要承办人员定期核对。",
+          "系统已正式上线，承办与稽核看的是同一份数据，历年招标成为可持续累积的共用资产。"
         ]
       }
-    }
+    },
+    "comic": [
+      "assets/comics/case-076-1.webp",
+      "assets/comics/case-076-2.webp",
+      "assets/comics/case-076-3.webp",
+      "assets/comics/case-076-4.webp",
+      "assets/comics/case-076-5.webp",
+      "assets/comics/case-076-6.webp"
+    ],
+    "comic_sizes": [
+      [
+        605,
+        399
+      ],
+      [
+        606,
+        399
+      ],
+      [
+        605,
+        398
+      ],
+      [
+        606,
+        398
+      ],
+      [
+        605,
+        398
+      ],
+      [
+        606,
+        398
+      ]
+    ]
   }
 ]
