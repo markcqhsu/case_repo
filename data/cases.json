@@ -30213,7 +30213,7 @@
     ],
     "i18n": {
       "zh": {
-        "title": "招標與廠商管理系統",
+        "title": "招標案例與廠商管理系統",
         "summary": "招標案件、得標廠商與合約過去分散在一份大型 Excel 總表裡，要查「某家廠商做過哪些案子」、「今年省了多少」都得人工翻找、手動加總。本案透過 Claude 協助自行開發一套內部網頁系統：把歷年招標資料匯入資料庫後，提供案件檢索、廠商管理、合約到期控管與總覽儀表板，並以網域帳號登入、依帳號分別設定檢視、修改、上傳權限，讓招標資料從 Excel 檔案變成可查詢、可統計、可追蹤的共用平台。",
         "category": [
           "管理與業務工具",
@@ -30367,7 +30367,7 @@
         ]
       },
       "en": {
-        "title": "Tender & Vendor Management System",
+        "title": "Tender Case & Vendor Management System",
         "summary": "Tender cases, winning vendors and contracts used to be scattered across one large Excel master sheet, so finding out which projects a vendor had done, or how much was saved this year, meant manual searching and adding up by hand. With help from Claude, the team built an internal web system: past tender data is imported into a database, which provides case search, vendor management, contract expiry control and an overview dashboard. Users sign in with their company domain account, and view, edit and upload permissions are set per account, turning tender data from an Excel file into a shared platform that can be searched, summarized and tracked.",
         "category": [
           "Management & Business Tools",
@@ -30521,7 +30521,7 @@
         ]
       },
       "zh-CN": {
-        "title": "招标与厂商管理系统",
+        "title": "招标案例与厂商管理系统",
         "summary": "招标案件、得标厂商与合约过去分散在一份大型 Excel 总表里，要查「某家厂商做过哪些案子」、「今年省了多少」都得人工翻找、手动加总。本案通过 Claude 协助自行开发一套内部网页系统：把历年招标数据导入数据库后，提供案件检索、厂商管理、合约到期控管与总览仪表板，并以网域帐号登录、依帐号分别设置查看、修改、上传权限，让招标数据从 Excel 文件变成可查询、可统计、可追踪的共用平台。",
         "category": [
           "管理与业务工具",
