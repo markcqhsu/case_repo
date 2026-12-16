@@ -1065,10 +1065,12 @@ async function load() {
   applyStaticText();
   renderSkeleton();
   try {
-    const [casesRes, changelogRes] = await Promise.all([
+    const [casesRes, changelogRes, aliasRes] = await Promise.all([
       fetch('data/cases.json'),
-      fetch('data/changelog.json')
+      fetch('data/changelog.json'),
+      fetch('data/unit_aliases.json').catch(() => null)
     ]);
+    try { UNIT_ALIASES = (aliasRes && aliasRes.ok) ? await aliasRes.json() : {}; } catch (e) { UNIT_ALIASES = {}; }
     if (!casesRes.ok) throw new Error('cases.json ' + casesRes.status);
     cases = await casesRes.json();
     changelogData = changelogRes.ok ? await changelogRes.json() : null;
@@ -1136,6 +1138,7 @@ function setLang(lang) {
   localStorage.setItem('caseLibLang', lang);
   activeCategory = null;
   activeUnit = null;
+  unitNameCache = {};
   viewAll = false;
   currentPage = 1;
   applyStaticText();
@@ -1373,7 +1376,7 @@ function renderCard(c) {
       <div class="chips">${(lc.category || []).map(t => `<span class="type-badge">${escapeHtml(t)}</span>`).join('')}</div>
       <h3><a class="card-link" href="#case/${encodeURIComponent(c.id)}">${escapeHtml(lc.title)}</a></h3>
       <div class="summary">${escapeHtml(lc.summary || '')}</div>
-      <div class="card-foot"><span>${escapeHtml(unitOf(c))}</span><span>${escapeHtml(c.updated || '')}</span></div>
+      <div class="card-foot"><span>${escapeHtml(unitName(unitOf(c)))}</span><span>${escapeHtml(c.updated || '')}</span></div>
     </div>`;
   return card;
 }
@@ -1658,8 +1661,10 @@ function renderLeaderboard() {
 }
 
 function goToUnit(unit) {
+  // 排行榜是依「負責單位」統計，這裡用關鍵字搜尋（搜尋範圍包含負責單位）
   resetFilters();
-  activeUnit = unit;
+  document.getElementById('search').value = unit === ui().notProvided ? '' : unit;
+  syncSearchClear();
   renderCategoryFilters();
   render();
   listScrollToTop = true;
@@ -1732,10 +1737,29 @@ function pickFeatured() {
 }
 
 // 使用單位 = 需求單位（unit_request）。欄位是自由文字，這裡只取括號前的名稱；過長的說明句歸為「其他」
+let UNIT_ALIASES = {};   // 來自 data/unit_aliases.json：寫法不同但其實相同的使用單位 → 統一名稱（以繁中原文為準）；_cases 是依案例編號直接指定
+let unitNameCache = {};
+function cleanUnit(raw) { return (raw || '').split(/[（(，,]/)[0].trim(); }
+// 篩選用的「單位代號」：一律用繁中資料算，切換語言時分組不會變
 function unitOf(c) {
-  const name = (loc(c).unit_request || '').split(/[（(，,]/)[0].trim();
-  if (!name) return ui().notProvided;
-  return name.length > 14 ? ht().otherUnit : name;
+  const byCase = (UNIT_ALIASES._cases || {})[String(c.number)];   // 需求單位沒填的案例：依案例編號指定
+  if (byCase) return byCase;
+  const raw = cleanUnit((c.i18n.zh || {}).unit_request);
+  if (!raw) return '__none__';
+  const name = UNIT_ALIASES[raw] || raw;
+  return name.length > 14 ? '__other__' : name;
+}
+// 顯示用名稱：繁中直接用代號；其他語言取該組案例最常見的翻譯
+function unitName(key) {
+  if (key === '__none__') return ui().notProvided;
+  if (key === '__other__') return ht().otherUnit;
+  if (currentLang === 'zh') return key;
+  const cacheKey = currentLang + '|' + key;
+  if (unitNameCache[cacheKey]) return unitNameCache[cacheKey];
+  const freq = new Map();
+  cases.forEach(c => { if (unitOf(c) === key) { const n = cleanUnit(loc(c).unit_request); if (n) freq.set(n, (freq.get(n) || 0) + 1); } });
+  const best = [...freq.entries()].sort((a, b) => b[1] - a[1])[0];
+  return (unitNameCache[cacheKey] = best ? best[0] : key);
 }
 
 function isHomeMode() {
@@ -1764,13 +1788,13 @@ function coverHtml(c, loading) {
 function featCard(c) {
   const lc = loc(c);
   return `<a class="feat-card" href="#case/${encodeURIComponent(c.id)}">${coverHtml(c, 'lazy')}
-    <div class="feat-body"><span class="feat-unit">${escapeHtml(unitOf(c))}</span><h3 class="feat-title">${escapeHtml(lc.title)}</h3><p class="feat-sum">${escapeHtml(lc.summary || '')}</p><span class="feat-go">${escapeHtml(ht().viewCase)}</span></div></a>`;
+    <div class="feat-body"><span class="feat-unit">${escapeHtml(unitName(unitOf(c)))}</span><h3 class="feat-title">${escapeHtml(lc.title)}</h3><p class="feat-sum">${escapeHtml(lc.summary || '')}</p><span class="feat-go">${escapeHtml(ht().viewCase)}</span></div></a>`;
 }
 
 function unitCounts() {
   const m = new Map();
   cases.forEach(c => { const u = unitOf(c); m.set(u, (m.get(u) || 0) + 1); });
-  const tail = new Set([ht().otherUnit, ui().notProvided]);  // 「其他單位」「未提供」排到最後
+  const tail = new Set(['__other__', '__none__']);  // 「其他單位」「未提供」排到最後
   return [...m.entries()].sort((a, b) => (tail.has(a[0]) - tail.has(b[0])) || b[1] - a[1] || a[0].localeCompare(b[0]));
 }
 
@@ -1793,7 +1817,7 @@ function renderHome() {
   }).join('');
   const units = unitCounts();
   const shown = unitsExpanded ? units : units.slice(0, 8);
-  const unitHtml = shown.map(([u, n]) => `<button type="button" class="unit-btn" data-unit="${escapeHtml(u)}">${escapeHtml(u)} <b>${n}</b></button>`).join('');
+  const unitHtml = shown.map(([u, n]) => `<button type="button" class="unit-btn" data-unit="${escapeHtml(u)}">${escapeHtml(unitName(u))} <b>${n}</b></button>`).join('');
   home.innerHTML = `
     <div class="hot"><span>${escapeHtml(t.hot)}</span>${HOT_TERMS.map(k => `<button type="button" data-hot="${escapeHtml(k)}">${escapeHtml(k)}</button>`).join('')}</div>
     <div class="home-section s-problems"><h2 class="home-h">${escapeHtml(t.problems)}</h2><p class="home-sub">${escapeHtml(t.problemsSub)}</p><div class="problems">${probs}</div></div>
@@ -1830,7 +1854,7 @@ function renderActiveFilters(q) {
   const t = ht();
   const chips = [];
   if (activeCategory) chips.push(['cat', `${t.catLabel}：${activeCategory}`]);
-  if (activeUnit) chips.push(['unit', `${t.unitLabel}：${activeUnit}`]);
+  if (activeUnit) chips.push(['unit', `${t.unitLabel}：${unitName(activeUnit)}`]);
   if (q) chips.push(['q', `${t.kwLabel}：${q}`]);
   el.hidden = !chips.length;
   el.innerHTML = chips.map(([k, label]) => `<button type="button" class="af-chip" data-af="${k}" aria-label="${escapeHtml(t.remove)}：${escapeHtml(label)}">${escapeHtml(label)} <span aria-hidden="true">×</span></button>`).join('')
