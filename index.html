@@ -1665,9 +1665,9 @@ function thumbImg(src, alt, loading) {
 
 /* ---------- 首頁（全裝置）：問題情境、隨機精選、最新上架、依部門找案例 ---------- */
 const HOME_TEXT = {
-  zh: { home: '首頁', featured: '精選案例', featuredSub: '每次打開隨機挑選，看看同仁怎麼用 AI 解決問題', refresh: '↻ 換一批', problems: '想解決什麼問題？', problemsSub: '點選分類，查看對應的案例', latest: '最新上架', latestSub: '最近更新的案例', units: '依部門找案例', unitsSub: '點選部門，查看該部門的案例', more: '展開全部單位', less: '收合單位', viewCase: '查看案例 →', countOf: n => `${n} 個案例 →`, all: n => `查看全部 ${n} 個案例`, back: '← 回首頁', hot: '熱門搜尋', stats: (n, u, c) => `${n} 個實戰案例 · ${u} 個參與單位 · ${c} 大應用領域`, copy: '複製連結', copied: '已複製 ✓', related: '同分類的其他案例', clearAll: '清除全部', remove: '移除篩選', unitLabel: '單位', catLabel: '分類', kwLabel: '關鍵字', st: { live: '正式上線', pilot: '測試試用', planning: '規劃研發' } },
-  'zh-CN': { home: '首页', featured: '精选案例', featuredSub: '每次打开随机挑选，看看同仁怎么用 AI 解决问题', refresh: '↻ 换一批', problems: '想解决什么问题？', problemsSub: '点选分类，查看对应的案例', latest: '最新上架', latestSub: '最近更新的案例', units: '按部门找案例', unitsSub: '点选部门，查看该部门的案例', more: '展开全部单位', less: '收起单位', viewCase: '查看案例 →', countOf: n => `${n} 个案例 →`, all: n => `查看全部 ${n} 个案例`, back: '← 回首页', hot: '热门搜索', stats: (n, u, c) => `${n} 个实战案例 · ${u} 个参与单位 · ${c} 大应用领域`, copy: '复制链接', copied: '已复制 ✓', related: '同分类的其他案例', clearAll: '清除全部', remove: '移除筛选', unitLabel: '单位', catLabel: '分类', kwLabel: '关键字', st: { live: '正式上线', pilot: '测试试用', planning: '规划研发' } },
-  en: { home: 'Home', featured: 'Featured cases', featuredSub: 'A random pick each visit — see how colleagues solve problems with AI', refresh: '↻ Shuffle', problems: 'What do you want to solve?', problemsSub: 'Pick a category to see matching cases', latest: 'Recently updated', latestSub: 'The newest case updates', units: 'Browse by department', unitsSub: 'Pick a department to see its cases', more: 'Show all departments', less: 'Show fewer', viewCase: 'View case →', countOf: n => `${n} cases →`, all: n => `View all ${n} cases`, back: '← Home', hot: 'Popular searches', stats: (n, u, c) => `${n} real cases · ${u} departments · ${c} focus areas`, copy: 'Copy link', copied: 'Copied ✓', related: 'More in this category', clearAll: 'Clear all', remove: 'Remove filter', unitLabel: 'Dept', catLabel: 'Category', kwLabel: 'Keyword', st: { live: 'Live', pilot: 'Pilot', planning: 'Planning' } }
+  zh: { home: '首頁', featured: '精選案例', featuredSub: '每次打開隨機挑選，看看同仁怎麼用 AI 解決問題', refresh: '↻ 換一批', problems: '想解決什麼問題？', problemsSub: '點選分類，查看對應的案例', latest: '最新上架', latestSub: '最近更新的案例', units: '依使用單位找案例', unitsSub: '點選使用單位，查看該單位的案例', more: '展開全部單位', less: '收合單位', viewCase: '查看案例 →', countOf: n => `${n} 個案例 →`, all: n => `查看全部 ${n} 個案例`, back: '← 回首頁', hot: '熱門搜尋', stats: (n, u, c) => `${n} 個實戰案例 · ${u} 個參與單位 · ${c} 大應用領域`, otherUnit: '其他單位', copy: '複製連結', copied: '已複製 ✓', related: '同分類的其他案例', clearAll: '清除全部', remove: '移除篩選', unitLabel: '使用單位', catLabel: '分類', kwLabel: '關鍵字', st: { live: '正式上線', pilot: '測試試用', planning: '規劃研發' } },
+  'zh-CN': { home: '首页', featured: '精选案例', featuredSub: '每次打开随机挑选，看看同仁怎么用 AI 解决问题', refresh: '↻ 换一批', problems: '想解决什么问题？', problemsSub: '点选分类，查看对应的案例', latest: '最新上架', latestSub: '最近更新的案例', units: '按使用单位找案例', unitsSub: '点选使用单位，查看该单位的案例', more: '展开全部单位', less: '收起单位', viewCase: '查看案例 →', countOf: n => `${n} 个案例 →`, all: n => `查看全部 ${n} 个案例`, back: '← 回首页', hot: '热门搜索', stats: (n, u, c) => `${n} 个实战案例 · ${u} 个参与单位 · ${c} 大应用领域`, otherUnit: '其他单位', copy: '复制链接', copied: '已复制 ✓', related: '同分类的其他案例', clearAll: '清除全部', remove: '移除筛选', unitLabel: '使用单位', catLabel: '分类', kwLabel: '关键字', st: { live: '正式上线', pilot: '测试试用', planning: '规划研发' } },
+  en: { home: 'Home', featured: 'Featured cases', featuredSub: 'A random pick each visit — see how colleagues solve problems with AI', refresh: '↻ Shuffle', problems: 'What do you want to solve?', problemsSub: 'Pick a category to see matching cases', latest: 'Recently updated', latestSub: 'The newest case updates', units: 'Browse by requesting unit', unitsSub: 'Pick a unit to see the cases it uses', more: 'Show all departments', less: 'Show fewer', viewCase: 'View case →', countOf: n => `${n} cases →`, all: n => `View all ${n} cases`, back: '← Home', hot: 'Popular searches', stats: (n, u, c) => `${n} real cases · ${u} departments · ${c} focus areas`, otherUnit: 'Other units', copy: 'Copy link', copied: 'Copied ✓', related: 'More in this category', clearAll: 'Clear all', remove: 'Remove filter', unitLabel: 'Unit', catLabel: 'Category', kwLabel: 'Keyword', st: { live: 'Live', pilot: 'Pilot', planning: 'Planning' } }
 };
 function ht() { return HOME_TEXT[currentLang] || HOME_TEXT.zh; }
 const HOT_TERMS = ['Claude', 'Excel', 'LINE', 'COA', 'Python', 'n8n'];
@@ -1691,7 +1691,12 @@ function pickFeatured() {
   featuredIds = pool.slice(0, 5);
 }
 
-function unitOf(c) { return (loc(c).unit_owner || '').trim() || ui().notProvided; }
+// 使用單位 = 需求單位（unit_request）。欄位是自由文字，這裡只取括號前的名稱；過長的說明句歸為「其他」
+function unitOf(c) {
+  const name = (loc(c).unit_request || '').split(/[（(，,]/)[0].trim();
+  if (!name) return ui().notProvided;
+  return name.length > 14 ? ht().otherUnit : name;
+}
 
 function isHomeMode() {
   return !viewAll && !activeCategory && !activeUnit && !document.getElementById('search').value.trim();
@@ -1740,7 +1745,6 @@ function renderHome() {
   const t = ht();
   const feat = featuredIds.map(id => cases.find(c => c.id === id)).filter(Boolean).map(featCard).join('')
     + `<button type="button" class="feat-more" id="shuffleBtn">${escapeHtml(t.refresh)}</button>`;
-  const latest = sortedByNewest(cases).slice(0, 3).map(featCard).join('');
   const probs = PROBLEM_CARDS.map((p, i) => {
     const [name, head, eg] = p[currentLang] || p.zh;
     const n = cases.filter(c => (loc(c).category || []).includes(name)).length;
@@ -1753,7 +1757,6 @@ function renderHome() {
     <div class="hot"><span>${escapeHtml(t.hot)}</span>${HOT_TERMS.map(k => `<button type="button" data-hot="${escapeHtml(k)}">${escapeHtml(k)}</button>`).join('')}</div>
     <div class="home-section s-problems"><h2 class="home-h">${escapeHtml(t.problems)}</h2><p class="home-sub">${escapeHtml(t.problemsSub)}</p><div class="problems">${probs}</div></div>
     <div class="home-section s-featured"><h2 class="home-h">${escapeHtml(t.featured)}</h2><p class="home-sub">${escapeHtml(t.featuredSub)}</p><div class="featured">${feat}</div></div>
-    <div class="home-section"><h2 class="home-h">${escapeHtml(t.latest)}</h2><p class="home-sub">${escapeHtml(t.latestSub)}</p><div class="featured">${latest}</div></div>
     <div class="home-section"><h2 class="home-h">${escapeHtml(t.units)}</h2><p class="home-sub">${escapeHtml(t.unitsSub)}</p><div class="units">${unitHtml}</div>${units.length > 8 ? `<button type="button" class="home-link" id="unitsMore" aria-expanded="${unitsExpanded}">${escapeHtml(unitsExpanded ? t.less : t.more)}</button>` : ''}</div>
     <div class="home-all"><button type="button" id="viewAllBtn">${escapeHtml(t.all(cases.length))}</button></div>`;
 }
