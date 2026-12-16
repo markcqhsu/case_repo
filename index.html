@@ -1718,7 +1718,14 @@ let viewAll = false;
 let unitsExpanded = false;
 let activeUnit = null;
 
+// 暫時固定的精選案例（案例編號）；清空這個陣列就會恢復每次隨機挑選並顯示「換一批」
+const FIXED_FEATURED_NUMBERS = ['42', '51', '40', '60', '44'];
+
 function pickFeatured() {
+  if (FIXED_FEATURED_NUMBERS.length) {
+    featuredIds = FIXED_FEATURED_NUMBERS.map(n => (cases.find(c => String(c.number) === n) || {}).id).filter(Boolean);
+    return;
+  }
   const pool = cases.map(c => c.id);
   for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
   featuredIds = pool.slice(0, 5);
@@ -1778,7 +1785,7 @@ function renderHome() {
   if (!featuredIds.length) pickFeatured();
   const t = ht();
   const feat = featuredIds.map(id => cases.find(c => c.id === id)).filter(Boolean).map(featCard).join('')
-    + `<button type="button" class="feat-more" id="shuffleBtn">${escapeHtml(t.refresh)}</button>`;
+    + (FIXED_FEATURED_NUMBERS.length ? '' : `<button type="button" class="feat-more" id="shuffleBtn">${escapeHtml(t.refresh)}</button>`);
   const probs = PROBLEM_CARDS.map((p, i) => {
     const [name, head, eg] = p[currentLang] || p.zh;
     const n = cases.filter(c => (loc(c).category || []).includes(name)).length;
