@@ -203,6 +203,7 @@ var IS_INTRANET = SITE_PARAM ? SITE_PARAM === 'intranet' : !/(^|\.)github\.io$/i
   }
   #searchClear:hover { background: var(--border); color: var(--text); }
   #searchClear[hidden] { display: none; }
+  .filter-row[hidden] { display: none; }
   .filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
   .filter-row .filter-label { font-size: var(--fs-sm); color: var(--text-muted); margin-right: 2px; font-weight: 600; }
   .tag-btn {
@@ -617,6 +618,69 @@ var IS_INTRANET = SITE_PARAM ? SITE_PARAM === 'intranet' : !/(^|\.)github\.io$/i
     .highlights { padding: 18px 18px 2px; }
   }
 
+
+  /* ---------- 桌機首頁（寬度 1200px 以上才顯示；手機維持搜尋＋分類＋單欄列表） ---------- */
+  #home, .back-home { display: none; }
+  @media (min-width: 1200px) {
+    header { padding: 56px 24px 8px; }
+    header h1 { font-size: 38px; }
+    .controls { max-width: 760px; }
+    #home:not([hidden]) { display: block; max-width: 1240px; margin: 0 auto; padding: 24px 32px 80px; }
+    .home-section { margin-top: 48px; }
+    .home-section:first-child { margin-top: 8px; }
+    .home-h { margin: 0 0 6px; font-size: var(--fs-lg); font-weight: 800; }
+    .home-sub { margin: 0 0 20px; color: var(--text-muted); font-size: var(--fs-base); }
+    .featured { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+    .feat-card {
+      position: relative; display: flex; flex-direction: column; gap: 10px; padding: 20px 18px 18px;
+      background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 14px;
+      color: inherit; text-decoration: none; transition: border-color .15s, transform .15s;
+    }
+    .feat-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(26,29,35,.08); }
+    @media (prefers-reduced-motion: reduce) { .feat-card { transition: none; } .feat-card:hover { transform: none; } }
+    .feat-top { display: flex; flex-wrap: wrap; gap: 6px; }
+    .feat-unit { font-size: var(--fs-sm); font-weight: 700; color: var(--chip-text); background: var(--chip-bg); padding: 3px 10px; border-radius: 999px; }
+    .feat-status { font-size: var(--fs-sm); font-weight: 700; color: #1c6b2c; background: #e3f6e6; padding: 3px 10px; border-radius: 999px; }
+    .feat-title { margin: 0; font-size: var(--fs-md); line-height: 1.4; font-weight: 800; }
+    .feat-sum { margin: 0; color: var(--text-muted); font-size: var(--fs-sm); line-height: 1.65; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+    .feat-go { margin-top: auto; padding-top: 6px; color: var(--accent); font-weight: 700; font-size: var(--fs-sm); }
+    .problems { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+    .prob-card {
+      display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 20px 18px; text-align: left;
+      background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 14px; cursor: pointer; font-size: var(--fs-base); color: var(--text);
+      transition: border-color .15s, background .15s;
+    }
+    .prob-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+    .prob-icon { width: 52px; height: 52px; display: grid; place-items: center; color: var(--accent); border-radius: 14px; background: var(--chip-bg); margin-bottom: 4px; }
+    .prob-name { font-size: var(--fs-md); font-weight: 800; }
+    .prob-eg { color: var(--text-muted); font-size: var(--fs-sm); line-height: 1.6; }
+    .prob-count { margin-top: auto; padding-top: 6px; color: var(--accent); font-weight: 700; font-size: var(--fs-sm); }
+    .units { display: flex; flex-wrap: wrap; gap: 10px; }
+    .unit-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 1.5px solid var(--border); border-radius: 999px; background: var(--card-bg); font-size: var(--fs-base); color: var(--text); cursor: pointer; }
+    .unit-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .unit-btn b { font-size: var(--fs-sm); color: var(--text-muted); font-weight: 700; }
+    .units-more { margin-top: 14px; min-height: 44px; padding: 8px 18px; border: 0; background: none; color: var(--accent); font-size: var(--fs-base); font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+    .home-all { margin-top: 56px; text-align: center; }
+    .home-all button { min-height: 56px; padding: 14px 40px; border: 0; border-radius: 999px; background: var(--accent); color: #fff; font-size: var(--fs-md); font-weight: 800; cursor: pointer; }
+    .home-all button:hover { background: #1d4fc7; }
+    .back-home { display: inline-flex; align-items: center; min-height: 44px; margin: 0 0 16px; padding: 8px 18px; border: 1.5px solid var(--border); border-radius: 999px; background: var(--card-bg); color: var(--text); font-size: var(--fs-base); font-weight: 700; cursor: pointer; }
+    .back-home:hover { border-color: var(--accent); color: var(--accent); }
+    main .back-home { display: inline-flex; }
+  }
+
+
+  /* 手機：字級與可點目標加大（許多使用者年紀較長） */
+  @media (max-width: 600px) {
+    :root { --fs-xs: 14px; --fs-sm: 16px; --fs-base: 18px; --fs-md: 20px; --fs-lg: 24px; }
+    #search { min-height: 56px; font-size: 18px; }
+    .tag-btn { min-height: 48px; padding: 10px 18px; font-size: var(--fs-base); }
+    .filter-row { gap: 10px; }
+    .pagination button { min-width: 48px; height: 48px; font-size: var(--fs-base); }
+    .card .body { padding: 20px 18px; gap: 11px; }
+    .card .summary { font-size: var(--fs-base); line-height: 1.7; -webkit-line-clamp: 4; }
+    #totalCount { font-size: var(--fs-base); }
+  }
+
   /* 觸控裝置：可點目標至少 44px */
   @media (pointer: coarse) {
     .lang-btn, .leaderboard-btn, .tag-btn, .version-toggle summary,
@@ -663,7 +727,10 @@ var IS_INTRANET = SITE_PARAM ? SITE_PARAM === 'intranet' : !/(^|\.)github\.io$/i
     <div class="filter-row" id="categoryFilters" role="group"></div>
   </div>
 
+  <section id="home" hidden aria-label="首頁"></section>
+
   <main>
+    <button id="backHome" class="back-home" type="button"></button>
     <h2 id="listHeading" class="visually-hidden">案例列表</h2>
     <div id="grid" aria-busy="true"></div>
     <div id="empty">找不到符合的案例</div>
@@ -952,8 +1019,10 @@ function setLang(lang) {
   currentLang = lang;
   localStorage.setItem('caseLibLang', lang);
   activeCategory = null;
+  viewAll = false;
   currentPage = 1;
   applyStaticText();
+  renderHome();
   renderVersion();
   renderCategoryFilters();
   render();
@@ -1094,6 +1163,12 @@ const PAGE_SIZE = 12;
 let currentPage = 1;
 
 function render() {
+  const home = isHomeMode();
+  if (desktopMq.matches && !document.getElementById('home').innerHTML) renderHome();
+  document.getElementById('home').hidden = !home;
+  document.querySelector('main').hidden = home;
+  document.getElementById('categoryFilters').hidden = home;
+  document.getElementById('backHome').textContent = (HOME_TEXT[currentLang] || HOME_TEXT.zh).back;
   const q = document.getElementById('search').value.trim();
   const grid = document.getElementById('grid');
   const empty = document.getElementById('empty');
@@ -1471,6 +1546,7 @@ function renderLeaderboard() {
 
 function goToUnit(unit) {
   activeCategory = null;
+  viewAll = false;
   currentPage = 1;
   document.getElementById('search').value = unit === ui().notProvided ? '' : unit;
   syncSearchClear();
@@ -1509,6 +1585,98 @@ function thumbImg(src, alt, loading) {
   return `<img src="${escapeHtml(small)}" alt="${escapeHtml(alt)}" loading="${loading}" decoding="async"${fallback} />`;
 }
 
+
+/* ---------- 桌機首頁：隨機精選 5 案例、應用分類、依部門找案例 ---------- */
+const HOME_TEXT = {
+  zh: { featured: '精選案例', featuredSub: '每次打開隨機挑選五個，看看同仁怎麼用 AI 解決問題', problems: '想解決什麼問題？', problemsSub: '點選分類，查看對應的案例', units: '依部門找案例', unitsSub: '點選部門，查看該部門的案例', more: '展開全部單位', less: '收合單位', viewCase: '查看案例 →', countOf: n => `${n} 個案例 →`, all: n => `查看全部 ${n} 個案例`, back: '← 回首頁' },
+  'zh-CN': { featured: '精选案例', featuredSub: '每次打开随机挑选五个，看看同仁怎么用 AI 解决问题', problems: '想解决什么问题？', problemsSub: '点选分类，查看对应的案例', units: '按部门找案例', unitsSub: '点选部门，查看该部门的案例', more: '展开全部单位', less: '收起单位', viewCase: '查看案例 →', countOf: n => `${n} 个案例 →`, all: n => `查看全部 ${n} 个案例`, back: '← 回首页' },
+  en: { featured: 'Featured cases', featuredSub: 'Five random picks each visit — see how colleagues solve problems with AI', problems: 'What do you want to solve?', problemsSub: 'Pick a category to see matching cases', units: 'Browse by department', unitsSub: 'Pick a department to see its cases', more: 'Show all departments', less: 'Show fewer', viewCase: 'View case →', countOf: n => `${n} cases →`, all: n => `View all ${n} cases`, back: '← Home' }
+};
+// 五個固定分類：名稱需與 data/cases.json 的 category 一致
+const PROBLEM_CARDS = [
+  { icon: 'M21 12a9 9 0 0 1-15.5 6.2M3 12A9 9 0 0 1 18.5 5.8M18 2v4h-4M6 22v-4h4', zh: ['流程自動化', '少做重複的事', '像是填單、寄信、自動產生文件'], 'zh-CN': ['流程自动化', '少做重复的事', '像是填单、寄信、自动生成文件'], en: ['Process Automation', 'Cut repetitive work', 'Form filling, emails, auto-generated documents'] },
+  { icon: 'M4 20V10M10 20V4M16 20v-7M22 20H2', zh: ['資料整合與分析', '整理資料、做報表', '像是彙整各廠 Excel、看業績與趨勢'], 'zh-CN': ['数据整合与分析', '整理数据、做报表', '像是汇总各厂 Excel、看业绩与趋势'], en: ['Data Integration & Analysis', 'Organize data, build reports', 'Merge plant spreadsheets, track sales and trends'] },
+  { icon: 'M9 4h6v3H9zM7 5H5v16h14V5h-2M9 14l2 2 4-4', zh: ['管理與業務工具', '管案件、查資料', '像是招標、驗收、產品與規格查詢'], 'zh-CN': ['管理与业务工具', '管案件、查资料', '像是招标、验收、产品与规格查询'], en: ['Management & Business Tools', 'Track cases, look things up', 'Tenders, acceptance, product and spec lookups'] },
+  { icon: 'M3 21V10l6 4v-4l6 4V6h6v15z', zh: ['生產與品保', '排生產、做檢驗', '像是排程、機台看板、檢驗與不良率'], 'zh-CN': ['生产与品保', '排生产、做检验', '像是排程、机台看板、检验与不良率'], en: ['Production & QA', 'Scheduling and inspection', 'Scheduling, machine dashboards, inspection, defect rates'] },
+  { icon: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4', zh: ['職安環保與訓練', '顧職安、做教材', '像是危害評估、法規申報、教學影片'], 'zh-CN': ['职安环保与培训', '顾职安、做教材', '像是危害评估、法规申报、教学视频'], en: ['EHS & Training', 'Safety and training', 'Hazard assessment, regulatory filings, training videos'] }
+];
+let featuredIds = [];
+let viewAll = false;
+let unitsExpanded = false;
+const desktopMq = window.matchMedia('(min-width: 1200px)');
+
+function pickFeatured() {
+  const pool = cases.map(c => c.id);
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  featuredIds = pool.slice(0, 5);
+}
+
+function isHomeMode() {
+  return desktopMq.matches && !viewAll && !activeCategory && !document.getElementById('search').value.trim();
+}
+
+function unitCounts() {
+  const m = new Map();
+  cases.forEach(c => { const u = (loc(c).unit_owner || '').trim(); if (u) m.set(u, (m.get(u) || 0) + 1); });
+  return [...m.entries()].sort((a, b) => b[1] - a[1]);
+}
+
+function showUnit(unit) {
+  activeCategory = null; viewAll = false; currentPage = 1;
+  document.getElementById('search').value = unit;
+  syncSearchClear(); renderCategoryFilters(); render();
+  window.scrollTo(0, 0);
+}
+
+function renderHome() {
+  const home = document.getElementById('home');
+  if (!desktopMq.matches || !cases.length) { home.innerHTML = ''; return; }
+  if (!featuredIds.length) pickFeatured();
+  const t = HOME_TEXT[currentLang] || HOME_TEXT.zh;
+  const feat = featuredIds.map(id => cases.find(c => c.id === id)).filter(Boolean).map(c => {
+    const lc = loc(c);
+    const status = (lc.status || '').split(/[（(；;，,]/)[0].trim();
+    return `<a class="feat-card" href="#case/${encodeURIComponent(c.id)}">
+      <div class="feat-top">${lc.unit_owner ? `<span class="feat-unit">${escapeHtml(lc.unit_owner)}</span>` : ''}${status ? `<span class="feat-status">${escapeHtml(status)}</span>` : ''}</div>
+      <h3 class="feat-title">${escapeHtml(lc.title)}</h3>
+      <p class="feat-sum">${escapeHtml(lc.summary || '')}</p>
+      <span class="feat-go">${escapeHtml(t.viewCase)}</span></a>`;
+  }).join('');
+  const probs = PROBLEM_CARDS.map((p, i) => {
+    const [name, head, eg] = p[currentLang] || p.zh;
+    const n = cases.filter(c => (loc(c).category || []).includes(name)).length;
+    return `<button type="button" class="prob-card" data-cat="${i}"><span class="prob-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${p.icon}"/></svg></span><span class="prob-name">${escapeHtml(head)}</span><span class="prob-eg">${escapeHtml(eg)}</span><span class="prob-count">${escapeHtml(name)}・${escapeHtml(t.countOf(n))}</span></button>`;
+  }).join('');
+  const units = unitCounts();
+  const shown = unitsExpanded ? units : units.slice(0, 8);
+  const unitHtml = shown.map(([u, n]) => `<button type="button" class="unit-btn" data-unit="${escapeHtml(u)}">${escapeHtml(u)} <b>${n}</b></button>`).join('');
+  home.innerHTML = `
+    <div class="home-section"><h2 class="home-h">${escapeHtml(t.featured)}</h2><p class="home-sub">${escapeHtml(t.featuredSub)}</p><div class="featured">${feat}</div></div>
+    <div class="home-section"><h2 class="home-h">${escapeHtml(t.problems)}</h2><p class="home-sub">${escapeHtml(t.problemsSub)}</p><div class="problems">${probs}</div></div>
+    <div class="home-section"><h2 class="home-h">${escapeHtml(t.units)}</h2><p class="home-sub">${escapeHtml(t.unitsSub)}</p><div class="units">${unitHtml}</div>${units.length > 8 ? `<button type="button" class="units-more" id="unitsMore" aria-expanded="${unitsExpanded}">${escapeHtml(unitsExpanded ? t.less : t.more)}</button>` : ''}</div>
+    <div class="home-all"><button type="button" id="viewAllBtn">${escapeHtml(t.all(cases.length))}</button></div>`;
+}
+
+document.getElementById('home').addEventListener('click', (e) => {
+  const prob = e.target.closest('.prob-card');
+  const unit = e.target.closest('.unit-btn');
+  if (prob) {
+    activeCategory = (PROBLEM_CARDS[+prob.dataset.cat][currentLang] || PROBLEM_CARDS[+prob.dataset.cat].zh)[0];
+    viewAll = false; currentPage = 1; renderCategoryFilters(); render(); window.scrollTo(0, 0);
+  } else if (unit) {
+    showUnit(unit.dataset.unit);
+  } else if (e.target.closest('#unitsMore')) {
+    unitsExpanded = !unitsExpanded; renderHome(); document.getElementById('unitsMore')?.focus();
+  } else if (e.target.closest('#viewAllBtn')) {
+    viewAll = true; currentPage = 1; render(); window.scrollTo(0, 0);
+  }
+});
+document.getElementById('backHome').addEventListener('click', () => {
+  activeCategory = null; viewAll = false; currentPage = 1;
+  document.getElementById('search').value = ''; syncSearchClear(); renderCategoryFilters(); render(); window.scrollTo(0, 0);
+});
+desktopMq.addEventListener('change', () => { renderHome(); render(); });
+
 function syncSearchClear() {
   document.getElementById('searchClear').hidden = !document.getElementById('search').value;
 }
@@ -1525,6 +1693,7 @@ document.getElementById('searchClear').addEventListener('click', () => {
 document.getElementById('pageTitle').addEventListener('click', (e) => {
   e.preventDefault();
   activeCategory = null;
+  viewAll = false;
   currentPage = 1;
   document.getElementById('search').value = '';
   syncSearchClear();
