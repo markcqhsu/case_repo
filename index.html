@@ -78,12 +78,14 @@ var IS_INTRANET = SITE_PARAM ? SITE_PARAM === 'intranet' : !/(^|\.)github\.io$/i
     -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--border);
   }
-  .topbar-home {
-    display: inline-flex; align-items: center; min-height: 40px; padding: 6px 16px;
+  .topnav { display: flex; gap: 6px; }
+  .nav-btn {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 6px 16px;
     border: 1.5px solid var(--border); border-radius: 999px; background: var(--card-bg);
-    color: var(--text); font-size: var(--fs-sm); font-weight: 800; text-decoration: none;
+    color: var(--text); font-family: inherit; font-size: var(--fs-sm); font-weight: 800; text-decoration: none; cursor: pointer; white-space: nowrap;
   }
-  .topbar-home:hover { border-color: var(--accent); color: var(--accent); }
+  .nav-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .nav-btn.on { background: var(--accent); border-color: var(--accent); color: #fff; }
   .header-topright { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
   .lang-toggle {
     display: flex;
@@ -745,7 +747,32 @@ var IS_INTRANET = SITE_PARAM ? SITE_PARAM === 'intranet' : !/(^|\.)github\.io$/i
   /* 手機：字級與可點目標加大（許多使用者年紀較長） */
   @media (max-width: 600px) {
     #categoryFilters { display: none !important; }
-    .topbar { position: static; }
+    .topbar { position: static; padding: 10px 14px; gap: 10px; }
+    .header-topright { order: 1; width: 100%; justify-content: space-between; }
+    .topnav { order: 2; width: 100%; }
+    .nav-btn { flex: 1; min-height: 48px; padding: 8px 6px; font-size: var(--fs-base); }
+    #totalCount { border: 0; background: none; padding: 0; font-size: var(--fs-sm); color: var(--text-muted); font-weight: 600; }
+    .hot { flex-wrap: nowrap; overflow-x: auto; margin-inline: -4px; padding: 2px 4px 6px; scrollbar-width: none; }
+    .hot::-webkit-scrollbar { display: none; }
+    .hot button { flex: 0 0 auto; min-height: 44px; }
+    .hot span { flex: 0 0 auto; white-space: nowrap; }
+    .home-section { margin-top: 32px; }
+    /* 精選與列表：左圖右文的橫向卡片，一屏看到更多案例 */
+    .featured, #grid { gap: 12px; }
+    .feat-card, #grid .card { display: grid; grid-template-columns: 112px 1fr; align-items: stretch; }
+    .feat-card .cover, #grid .card .thumb, #grid .card .cover { aspect-ratio: auto; height: 100%; min-height: 112px; }
+    .feat-card .cover img, #grid .card .cover img { object-fit: cover; }
+    .feat-card .cover-badges, #grid .card .cover-badges { display: none; }
+    .feat-body, #grid .card .body { padding: 12px 14px; gap: 6px; }
+    .feat-title, #grid .card h3 { font-size: var(--fs-md); }
+    .feat-sum, #grid .card .summary { -webkit-line-clamp: 2; font-size: var(--fs-sm); }
+    .feat-go { display: none; }
+    #grid .card .chips { display: none; }
+    #grid .card .card-foot { padding-top: 6px; border-top: 0; }
+    .feat-more { min-height: 56px; flex-direction: row; }
+    .home-all { padding-bottom: env(safe-area-inset-bottom); }
+    .detail-topbar { gap: 8px; }
+    #backBtn, .copy-btn { flex: 1; min-height: 48px; font-size: var(--fs-base); }
     header p { font-size: var(--fs-base); line-height: 1.6; }
     :root { --fs-xs: 14px; --fs-sm: 16px; --fs-base: 18px; --fs-md: 20px; --fs-lg: 24px; }
     #search { min-height: 56px; font-size: 18px; }
@@ -759,7 +786,7 @@ var IS_INTRANET = SITE_PARAM ? SITE_PARAM === 'intranet' : !/(^|\.)github\.io$/i
 
   /* 觸控裝置：可點目標至少 44px */
   @media (pointer: coarse) {
-    .lang-btn, .leaderboard-btn, .tag-btn, .version-toggle summary,
+    .lang-btn, .leaderboard-btn, .nav-btn, .tag-btn, .version-toggle summary,
     #backBtn, #leaderboardBackBtn { min-height: 44px; }
     .pagination button { min-width: 44px; height: 44px; }
     #searchClear { width: 44px; height: 44px; right: 4px; }
@@ -769,9 +796,12 @@ var IS_INTRANET = SITE_PARAM ? SITE_PARAM === 'intranet' : !/(^|\.)github\.io$/i
 <body>
 
 <div class="topbar">
-    <a class="topbar-home" id="topHome" href="#">首頁</a>
+    <nav class="topnav" id="topNav">
+      <a class="nav-btn" id="topHome" href="#">首頁</a>
+      <button class="nav-btn" id="topAll" type="button">全部案例</button>
+      <button class="nav-btn" id="leaderboardBtn" type="button"></button>
+    </nav>
     <div class="header-topright">
-      <button id="leaderboardBtn" class="leaderboard-btn" type="button"></button>
       <div class="lang-toggle" role="group" aria-label="語言 Language">
         <button class="lang-btn" type="button" data-lang="zh" lang="zh-Hant">中文</button>
         <button class="lang-btn" type="button" data-lang="zh-CN" lang="zh-Hans">简体</button>
@@ -1077,6 +1107,7 @@ function applyStaticText() {
   document.getElementById('leaderboardBackBtn').textContent = s.backBtn;
   document.getElementById('leaderboardBtn').textContent = s.leaderboardBtn;
   document.getElementById('topHome').textContent = ht().home;
+  document.getElementById('topAll').textContent = ht().allCases;
   document.getElementById('copyLinkBtn').textContent = ht().copy;
   document.getElementById('lightbox').setAttribute('aria-label', s.lightboxLabel);
   document.getElementById('lightboxClose').setAttribute('aria-label', s.close);
@@ -1274,6 +1305,7 @@ function render() {
   pageItems.forEach(c => grid.appendChild(renderCard(c)));
 
   renderActiveFilters(q);
+  updateNav();
   updateCount(filtered.length);
   renderPagination(totalPages);
 }
@@ -1582,6 +1614,7 @@ function showLeaderboard() {
 }
 
 function routeFromHash() {
+  setTimeout(updateNav, 0);
   if (!document.getElementById('lightbox').hidden) closeLightbox();
   const m = location.hash.match(/^#case\/(.+)$/);
   if (m) { showDetail(decodeURIComponent(m[1])); return; }
@@ -1665,9 +1698,9 @@ function thumbImg(src, alt, loading) {
 
 /* ---------- 首頁（全裝置）：問題情境、隨機精選、最新上架、依部門找案例 ---------- */
 const HOME_TEXT = {
-  zh: { home: '首頁', featured: '精選案例', featuredSub: '每次打開隨機挑選，看看同仁怎麼用 AI 解決問題', refresh: '↻ 換一批', problems: '想解決什麼問題？', problemsSub: '點選分類，查看對應的案例', latest: '最新上架', latestSub: '最近更新的案例', units: '依使用單位找案例', unitsSub: '點選使用單位，查看該單位的案例', more: '展開全部單位', less: '收合單位', viewCase: '查看案例 →', countOf: n => `${n} 個案例 →`, all: n => `查看全部 ${n} 個案例`, back: '← 回首頁', hot: '熱門搜尋', stats: (n, u, c) => `${n} 個實戰案例 · ${u} 個參與單位 · ${c} 大應用領域`, otherUnit: '其他單位', copy: '複製連結', copied: '已複製 ✓', related: '同分類的其他案例', clearAll: '清除全部', remove: '移除篩選', unitLabel: '使用單位', catLabel: '分類', kwLabel: '關鍵字', st: { live: '正式上線', pilot: '測試試用', planning: '規劃研發' } },
-  'zh-CN': { home: '首页', featured: '精选案例', featuredSub: '每次打开随机挑选，看看同仁怎么用 AI 解决问题', refresh: '↻ 换一批', problems: '想解决什么问题？', problemsSub: '点选分类，查看对应的案例', latest: '最新上架', latestSub: '最近更新的案例', units: '按使用单位找案例', unitsSub: '点选使用单位，查看该单位的案例', more: '展开全部单位', less: '收起单位', viewCase: '查看案例 →', countOf: n => `${n} 个案例 →`, all: n => `查看全部 ${n} 个案例`, back: '← 回首页', hot: '热门搜索', stats: (n, u, c) => `${n} 个实战案例 · ${u} 个参与单位 · ${c} 大应用领域`, otherUnit: '其他单位', copy: '复制链接', copied: '已复制 ✓', related: '同分类的其他案例', clearAll: '清除全部', remove: '移除筛选', unitLabel: '使用单位', catLabel: '分类', kwLabel: '关键字', st: { live: '正式上线', pilot: '测试试用', planning: '规划研发' } },
-  en: { home: 'Home', featured: 'Featured cases', featuredSub: 'A random pick each visit — see how colleagues solve problems with AI', refresh: '↻ Shuffle', problems: 'What do you want to solve?', problemsSub: 'Pick a category to see matching cases', latest: 'Recently updated', latestSub: 'The newest case updates', units: 'Browse by requesting unit', unitsSub: 'Pick a unit to see the cases it uses', more: 'Show all departments', less: 'Show fewer', viewCase: 'View case →', countOf: n => `${n} cases →`, all: n => `View all ${n} cases`, back: '← Home', hot: 'Popular searches', stats: (n, u, c) => `${n} real cases · ${u} departments · ${c} focus areas`, otherUnit: 'Other units', copy: 'Copy link', copied: 'Copied ✓', related: 'More in this category', clearAll: 'Clear all', remove: 'Remove filter', unitLabel: 'Unit', catLabel: 'Category', kwLabel: 'Keyword', st: { live: 'Live', pilot: 'Pilot', planning: 'Planning' } }
+  zh: { home: '首頁', allCases: '全部案例', featured: '精選案例', featuredSub: '每次打開隨機挑選，看看同仁怎麼用 AI 解決問題', refresh: '↻ 換一批', problems: '想解決什麼問題？', problemsSub: '點選分類，查看對應的案例', latest: '最新上架', latestSub: '最近更新的案例', units: '依使用單位找案例', unitsSub: '點選使用單位，查看該單位的案例', more: '展開全部單位', less: '收合單位', viewCase: '查看案例 →', countOf: n => `${n} 個案例 →`, all: n => `查看全部 ${n} 個案例`, back: '← 回首頁', hot: '熱門搜尋', stats: (n, u, c) => `${n} 個實戰案例 · ${u} 個參與單位 · ${c} 大應用領域`, otherUnit: '其他單位', copy: '複製連結', copied: '已複製 ✓', related: '同分類的其他案例', clearAll: '清除全部', remove: '移除篩選', unitLabel: '使用單位', catLabel: '分類', kwLabel: '關鍵字', st: { live: '正式上線', pilot: '測試試用', planning: '規劃研發' } },
+  'zh-CN': { home: '首页', allCases: '全部案例', featured: '精选案例', featuredSub: '每次打开随机挑选，看看同仁怎么用 AI 解决问题', refresh: '↻ 换一批', problems: '想解决什么问题？', problemsSub: '点选分类，查看对应的案例', latest: '最新上架', latestSub: '最近更新的案例', units: '按使用单位找案例', unitsSub: '点选使用单位，查看该单位的案例', more: '展开全部单位', less: '收起单位', viewCase: '查看案例 →', countOf: n => `${n} 个案例 →`, all: n => `查看全部 ${n} 个案例`, back: '← 回首页', hot: '热门搜索', stats: (n, u, c) => `${n} 个实战案例 · ${u} 个参与单位 · ${c} 大应用领域`, otherUnit: '其他单位', copy: '复制链接', copied: '已复制 ✓', related: '同分类的其他案例', clearAll: '清除全部', remove: '移除筛选', unitLabel: '使用单位', catLabel: '分类', kwLabel: '关键字', st: { live: '正式上线', pilot: '测试试用', planning: '规划研发' } },
+  en: { home: 'Home', allCases: 'All cases', featured: 'Featured cases', featuredSub: 'A random pick each visit — see how colleagues solve problems with AI', refresh: '↻ Shuffle', problems: 'What do you want to solve?', problemsSub: 'Pick a category to see matching cases', latest: 'Recently updated', latestSub: 'The newest case updates', units: 'Browse by requesting unit', unitsSub: 'Pick a unit to see the cases it uses', more: 'Show all departments', less: 'Show fewer', viewCase: 'View case →', countOf: n => `${n} cases →`, all: n => `View all ${n} cases`, back: '← Home', hot: 'Popular searches', stats: (n, u, c) => `${n} real cases · ${u} departments · ${c} focus areas`, otherUnit: 'Other units', copy: 'Copy link', copied: 'Copied ✓', related: 'More in this category', clearAll: 'Clear all', remove: 'Remove filter', unitLabel: 'Unit', catLabel: 'Category', kwLabel: 'Keyword', st: { live: 'Live', pilot: 'Pilot', planning: 'Planning' } }
 };
 function ht() { return HOME_TEXT[currentLang] || HOME_TEXT.zh; }
 const HOT_TERMS = ['Claude', 'Excel', 'LINE', 'COA', 'Python', 'n8n'];
@@ -1678,7 +1711,7 @@ const PROBLEM_CARDS = [
   { color: '#0f766e', icon: 'M4 20V10M10 20V4M16 20v-7M22 20H2', zh: ['資料整合與分析', '整理資料、做報表', '像是彙整各廠 Excel、看業績與趨勢'], 'zh-CN': ['数据整合与分析', '整理数据、做报表', '像是汇总各厂 Excel、看业绩与趋势'], en: ['Data Integration & Analysis', 'Organize data, build reports', 'Merge plant spreadsheets, track sales and trends'] },
   { color: '#4338ca', icon: 'M9 4h6v3H9zM7 5H5v16h14V5h-2M9 14l2 2 4-4', zh: ['管理與業務工具', '管案件、查資料', '像是招標、驗收、產品與規格查詢'], 'zh-CN': ['管理与业务工具', '管案件、查资料', '像是招标、验收、产品与规格查询'], en: ['Management & Business Tools', 'Track cases, look things up', 'Tenders, acceptance, product and spec lookups'] },
   { color: '#b45309', icon: 'M3 21V10l6 4v-4l6 4V6h6v15z', zh: ['生產與品保', '排生產、做檢驗', '像是排程、機台看板、檢驗與不良率'], 'zh-CN': ['生产与品保', '排生产、做检验', '像是排程、机台看板、检验与不良率'], en: ['Production & QA', 'Scheduling and inspection', 'Scheduling, machine dashboards, inspection, defect rates'] },
-  { color: '#15803d', icon: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4', zh: ['職安環保與訓練', '顧職安、做教材', '像是危害評估、法規申報、教學影片'], 'zh-CN': ['职安环保与培训', '顾职安、做教材', '像是危害评估、法规申报、教学视频'], en: ['EHS & Training', 'Safety and training', 'Hazard assessment, regulatory filings, training videos'] }
+  { color: '#15803d', icon: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4', zh: ['職安環保與訓練', '文宣、教材製作', '像是宣導文宣、教學影片、操作教材'], 'zh-CN': ['职安环保与培训', '文宣、教材制作', '像是宣导文宣、教学视频、操作教材'], en: ['EHS & Training', 'Publicity and training materials', 'Awareness posters, training videos, how-to materials'] }
 ];
 let featuredIds = [];
 let viewAll = false;
@@ -1730,7 +1763,8 @@ function featCard(c) {
 function unitCounts() {
   const m = new Map();
   cases.forEach(c => { const u = unitOf(c); m.set(u, (m.get(u) || 0) + 1); });
-  return [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const tail = new Set([ht().otherUnit, ui().notProvided]);  // 「其他單位」「未提供」排到最後
+  return [...m.entries()].sort((a, b) => (tail.has(a[0]) - tail.has(b[0])) || b[1] - a[1] || a[0].localeCompare(b[0]));
 }
 
 function resetFilters() { activeCategory = null; activeUnit = null; viewAll = false; currentPage = 1; document.getElementById('search').value = ''; syncSearchClear(); }
@@ -1837,6 +1871,19 @@ document.getElementById('pageTitle').addEventListener('click', (e) => {
   }
 });
 document.getElementById('backBtn').addEventListener('click', () => { location.hash = ''; });
+document.getElementById('topAll').addEventListener('click', () => {
+  resetFilters(); viewAll = true; renderCategoryFilters(); render();
+  if (location.hash) { listScrollToTop = true; location.hash = ''; } else window.scrollTo(0, 0);
+});
+function updateNav() {
+  const v = currentView();
+  const on = v === 'leaderboard' ? 'leaderboardBtn' : v === 'detail' ? '' : (isHomeMode() ? 'topHome' : 'topAll');
+  ['topHome', 'topAll', 'leaderboardBtn'].forEach(id => {
+    const el = document.getElementById(id);
+    el.classList.toggle('on', id === on);
+    if (id === on) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current');
+  });
+}
 document.getElementById('topHome').addEventListener('click', (e) => { e.preventDefault(); document.getElementById('pageTitle').click(); });
 document.getElementById('copyLinkBtn').addEventListener('click', async () => {
   const btn = document.getElementById('copyLinkBtn');
