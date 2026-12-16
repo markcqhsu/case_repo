@@ -10,8 +10,7 @@
         "title": "QR Code 瓶蓋互動展示系統",
         "summary": "建立一套可實際展示「一瓶一碼」功能的 QR Code 測試系統，讓業務人員在向客戶推廣 QR Code 瓶蓋時，不再只依賴簡報或口頭說明，而是可以直接使用實體樣品進行掃碼展示。",
         "category": [
-          "業務支援",
-          "小工具"
+          "管理與業務工具"
         ],
         "unit_request": "業務單位",
         "unit_owner": "數位發展部",
@@ -146,8 +145,7 @@
         "title": "QR Code Bottle Cap Interactive Demo System",
         "summary": "Built a QR code bottle cap demo system that lets sales staff show the real \"one bottle, one code\" experience to customers in person, using an actual sample cap instead of relying only on slides or verbal explanation.",
         "category": [
-          "Business Support",
-          "Utility Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Sales Department",
         "unit_owner": "Digital Development Department",
@@ -282,8 +280,7 @@
         "title": "QR Code 瓶盖交互展示系统",
         "summary": "创建一套可实际展示「一瓶一码」功能的 QR Code 测试系统，让业务人员在向客户推广 QR Code 瓶盖时，不再只依赖演示文稿或口头说明，而是可以直接使用实体样品进行扫码展示。",
         "category": [
-          "业务支援",
-          "小工具"
+          "管理与业务工具"
         ],
         "unit_request": "业务单位",
         "unit_owner": "数位发展部",
@@ -461,7 +458,7 @@
         "title": "飲料代工產線智慧查詢網站",
         "summary": "利用 AI 協助整理集團現有的飲料代工產線資料，並製作成互動式查詢網站。業務人員或客戶可以根據飲料類型、產品規格、設備及認證需求，快速查詢較合適的生產線，作為後續業務洽談與產線評估的參考。",
         "category": [
-          "業務支援",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "業務單位",
@@ -548,7 +545,7 @@
         "title": "Beverage Contract Manufacturing Line Finder",
         "summary": "Used AI to help organize the group's existing beverage contract manufacturing line data into an interactive lookup website. Sales staff and customers can search by beverage type, product spec, equipment, and certification needs to quickly find a suitable production line for follow-up business discussions and line evaluation.",
         "category": [
-          "Business Support",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "Sales Department",
@@ -635,7 +632,7 @@
         "title": "饮料代工产线智能查询网站",
         "summary": "利用 AI 协助整理集团现有的饮料代工产线数据，并制作成交互式查询网站。业务人员或客户可以根据饮料类型、产品规格、设备及认证需求，快速查询较合适的生产线，作为后续业务洽谈与产线评估的参考。",
         "category": [
-          "业务支援",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "业务单位",
@@ -1105,7 +1102,7 @@
         "title": "宏全職安衛法規整理網站",
         "summary": "建立職安衛法規整理網站，讓職安衛人員只要貼上政府法規網址，即可將法規條文自動轉換成公司使用的法規鑑定登錄表格式，並匯出為 Excel 或 PDF。使用者可直接在整理後的表格中填寫執行現況、符合性評估及相關說明，減少人工逐條複製法規內容的時間。",
         "category": [
-          "職安環保",
+          "職安環保與訓練",
           "流程自動化"
         ],
         "unit_request": "職安衛單位",
@@ -1214,7 +1211,7 @@
         "title": "Hon Chuan EHS Regulation Organizer",
         "summary": "Built a regulation organizer site so EHS staff only need to paste a government regulation URL to automatically convert the legal text into the company's regulation assessment register format, exportable as Excel or PDF. Users can then fill in the implementation status, compliance assessment, and related notes directly in the organized table, cutting down the time spent manually copying regulation text.",
         "category": [
-          "EHS & Environment",
+          "EHS & Training",
           "Process Automation"
         ],
         "unit_request": "EHS Department",
@@ -1323,7 +1320,7 @@
         "title": "宏全职安卫法规整理网站",
         "summary": "创建职安卫法规整理网站，让职安卫人员只要粘贴政府法规网址，即可将法规条文自动转换成公司使用的法规鉴定登录表格式，并导出为 Excel 或 PDF。用户可直接在整理后的表格中填写执行现况、符合性评估及相关说明，减少人工逐条拷贝法规内容的时间。",
         "category": [
-          "职安环保",
+          "职安环保与培训",
           "流程自动化"
         ],
         "unit_request": "职安卫单位",
@@ -1479,8 +1476,7 @@
         "title": "產品型錄 APP（iOS 版本）",
         "summary": "將集團產品規格整理成 iOS 產品型錄 APP，讓業務人員可透過手機或平板快速查詢瓶蓋、瓶胚及相關產品資訊。使用者可依產品條件進行搜尋與篩選，減少查找型錄、規格表或詢問不同單位的時間，方便業務拜訪客戶及日常產品查詢。",
         "category": [
-          "業務支援",
-          "小工具"
+          "管理與業務工具"
         ],
         "unit_request": "業務",
         "unit_owner": "數位發展部",
@@ -1571,8 +1567,7 @@
         "title": "Product Catalog App (iOS)",
         "summary": "Organized the group's product specifications into an iOS product catalog app, letting sales staff quickly look up bottle caps, preforms, and related product information from a phone or tablet. Users can search and filter by product criteria, cutting down the time spent digging through catalogs, spec sheets, or asking other departments — handy for customer visits and everyday product lookups.",
         "category": [
-          "Business Support",
-          "Utility Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Sales",
         "unit_owner": "Digital Development Department",
@@ -1663,8 +1658,7 @@
         "title": "产品型录 APP（iOS 版本）",
         "summary": "将集团产品规格整理成 iOS 产品型录 APP，让业务人员可通过手机或平板快速查询瓶盖、瓶胚及相关产品资讯。用户可依产品条件进行搜索与筛选，减少查找型录、规格表或询问不同单位的时间，方便业务拜访客户及日常产品查询。",
         "category": [
-          "业务支援",
-          "小工具"
+          "管理与业务工具"
         ],
         "unit_request": "业务",
         "unit_owner": "数位发展部",
@@ -1798,7 +1792,7 @@
         "title": "COA 製作與寄送自動化流程",
         "summary": "透過 Python 與 n8n 建立 COA 自動化流程，將原本需要人工整理出貨資料、製作 COA 及逐封寄送郵件的作業，整合成標準化流程。品保人員完成出貨資料確認後，系統可自動產生 COA，並依照客戶資料夾及收件人清單，自動判斷寄送對象、加入副本收件人及寄出對應的 COA，減少重複操作時間。",
         "category": [
-          "品保工作流程",
+          "生產與品保",
           "流程自動化"
         ],
         "unit_request": "品保處",
@@ -1921,7 +1915,7 @@
         "title": "COA Generation & Dispatch Automation",
         "summary": "Using Python and n8n, an automated COA workflow was built to replace what used to be manual work: compiling shipment data, generating Certificates of Analysis (COA), and sending emails one by one. Once QA staff confirm the shipment data, the system automatically generates the COA, determines the correct recipients from the customer folder and contact list, adds the right CC recipients, and sends each COA to the right customer — cutting down repetitive manual work.",
         "category": [
-          "QA Workflow",
+          "Production & QA",
           "Process Automation"
         ],
         "unit_request": "Quality Assurance Division",
@@ -2044,7 +2038,7 @@
         "title": "COA 制作与寄送自动化流程",
         "summary": "通过 Python 与 n8n 创建 COA 自动化流程，将原本需要人工整理出货数据、制作 COA 及逐封寄送邮件的作业，整合成标准化流程。品保人员完成出货数据确认后，系统可自动产生 COA，并依照客户文件夹及收件人清单，自动判断寄送对象、加入副本收件人及寄出对应的 COA，减少重复操作时间。",
         "category": [
-          "品保工作流程",
+          "生产与品保",
           "流程自动化"
         ],
         "unit_request": "品保处",
@@ -2210,8 +2204,7 @@
         "title": "宏全半年報提醒系統",
         "summary": "宏全半年報提醒系統：會議報告倒數計時器。內建議程表，點選自動帶入時間，翻頁鐘倒數，提前3分鐘與時間到各提醒一次（音效＋通知），超時正計時。支援全螢幕、自選提示音、議程可自行編輯。",
         "category": [
-          "小工具",
-          "內部管理工具"
+          "管理與業務工具"
         ],
         "unit_request": "",
         "unit_owner": "數位發展部",
@@ -2289,8 +2282,7 @@
         "title": "THC Semi-Annual Report Reminder System",
         "summary": "THC Semi-Annual Report Reminder System: a countdown timer for meeting presentations. Includes a built-in agenda list — clicking an item auto-fills its time slot — with a flip-clock style countdown. Sends a reminder (sound + notification) 3 minutes before time is up and again when time is up, then switches to a count-up timer if the speaker runs over. Supports full-screen display, a choice of alert sounds, and an editable agenda.",
         "category": [
-          "Utility Tools",
-          "Internal Management Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "",
         "unit_owner": "Digital Development Dept.",
@@ -2368,8 +2360,7 @@
         "title": "宏全半年报提醒系统",
         "summary": "宏全半年报提醒系统：会议报告倒数计时器。内置议程表，点击自动带入时间，翻页钟倒数，提前3分钟与时间到各提醒一次（音效＋通知），超时正计时。支援全屏幕、自选提示音、议程可自行编辑。",
         "category": [
-          "小工具",
-          "内部管理工具"
+          "管理与业务工具"
         ],
         "unit_request": "",
         "unit_owner": "数位发展部",
@@ -2491,8 +2482,8 @@
         "summary": "建立兩種 LINE Bot 應用架構：方案一為 LINE Bot 搭配 n8n，依排程或文字關鍵字觸發，主動推播工作待辦提醒、會議提醒、每日工作回報，並可查詢班表與電話分機表；方案二為 LINE Bot 搭配雲端資料庫，透過互動式選單並整合 LLM 語言模型，讓使用者即時查詢產品異常排除等資料，系統自動回覆可能原因、對策建議與參考圖片。",
         "category": [
           "流程自動化",
-          "業務支援",
-          "品保工作流程"
+          "管理與業務工具",
+          "生產與品保"
         ],
         "unit_request": "品保處",
         "unit_owner": "品保處",
@@ -2613,8 +2604,8 @@
         "summary": "Two complementary LINE Bot architectures were built. Scheme 1 pairs LINE Bot with n8n: triggered by a schedule or a text keyword, it proactively pushes to-do reminders, meeting reminders, and daily work reports, and can also look up shift schedules and phone extension lists. Scheme 2 pairs LINE Bot with a cloud database: through an interactive menu integrated with an LLM, users can look up information such as product defect troubleshooting in real time, and the system automatically replies with likely causes, recommended countermeasures, and reference photos.",
         "category": [
           "Process Automation",
-          "Business Support",
-          "QA Workflow"
+          "Management & Business Tools",
+          "Production & QA"
         ],
         "unit_request": "Quality Assurance Division",
         "unit_owner": "Quality Assurance Division",
@@ -2735,8 +2726,8 @@
         "summary": "创建两种 LINE Bot 应用架构：方案一为 LINE Bot 搭配 n8n，依排程或文字关键字触发，主动推播工作待办提醒、会议提醒、每日工作回报，并可查询班表与电话分机表；方案二为 LINE Bot 搭配云端数据库，通过交互式菜单并集成 LLM 语言模型，让用户即时查询产品异常排除等数据，系统自动回复可能原因、对策建议与参考图片。",
         "category": [
           "流程自动化",
-          "业务支援",
-          "品保工作流程"
+          "管理与业务工具",
+          "生产与品保"
         ],
         "unit_request": "品保处",
         "unit_owner": "品保处",
@@ -2902,7 +2893,7 @@
         "title": "AI 影片製作：多國語言旁白與字幕自動化",
         "summary": "將教育訓練／宣導影片的製作流程從人工錄製改為 AI 製作，以 AI 生成旁白與字幕，並可快速產出多國語言版本，原本需要真人錄製至少兩天以上的流程，大幅縮短影片產出時間。",
         "category": [
-          "教育訓練與文宣",
+          "職安環保與訓練",
           "流程自動化"
         ],
         "unit_request": "職安衛中心",
@@ -3000,7 +2991,7 @@
         "title": "AI Video Production: Automated Multilingual Narration & Subtitles",
         "summary": "Shifted training and awareness video production from manual recording to AI-driven production: AI generates narration and subtitles and can quickly produce multilingual versions, cutting production time from at least two days of manual recording down to a fraction of that.",
         "category": [
-          "Training & Communications",
+          "EHS & Training",
           "Process Automation"
         ],
         "unit_request": "EHS Center",
@@ -3098,7 +3089,7 @@
         "title": "AI 视频制作：多国语言旁白与字幕自动化",
         "summary": "将教育训练／宣导视频的制作流程从人工录制改为 AI 制作，以 AI 生成旁白与字幕，并可快速产出多国语言版本，原本需要真人录制至少两天以上的流程，大幅缩短视频产出时间。",
         "category": [
-          "教育培训与宣传",
+          "职安环保与培训",
           "流程自动化"
         ],
         "unit_request": "职安卫中心",
@@ -3239,7 +3230,7 @@
         "title": "異常工作負荷風險分析",
         "summary": "以 AI 整合四廠 855 名員工的十年心血管風險評估、加班工時與過勞量表三份資料，依官方指引自動分級，產出可直接用於安排面談與追蹤的健康管理名單。每廠分析時間由 3–4 天縮短為 1 小時內。",
         "category": [
-          "職安環保",
+          "職安環保與訓練",
           "資料整合與分析",
           "流程自動化"
         ],
@@ -3362,7 +3353,7 @@
         "title": "Abnormal Workload Risk Analysis",
         "summary": "AI combined three datasets for 855 employees across four plants—10-year cardiovascular risk assessments, overtime hours and burnout questionnaire scores—classified risk automatically according to official guidelines, and produced health management lists that can be used directly to schedule interviews and follow-up. Analysis time per plant dropped from 3–4 days to under 1 hour.",
         "category": [
-          "EHS & Environment",
+          "EHS & Training",
           "Data Integration & Analysis",
           "Process Automation"
         ],
@@ -3485,7 +3476,7 @@
         "title": "异常工作负荷风险分析",
         "summary": "以 AI 集成四厂 855 名员工的十年心血管风险评估、加班工时与过劳量表三份数据，依官方指引自动分级，产出可直接用于安排面谈与追踪的健康管理名单。每厂分析时间由 3–4 天缩短为 1 小时内。",
         "category": [
-          "职安环保",
+          "职安环保与培训",
           "数据整合与分析",
           "流程自动化"
         ],
@@ -3668,8 +3659,7 @@
         "title": "AI 職安衛教育訓練教材製作",
         "summary": "原本較為枯燥、文字量大的職安衛教育訓練內容，透過 GPT 協助重新整理重點、轉換表達方式，並產生圖文並茂的教材。將複雜的法規與安全知識轉化為更直觀、容易理解的圖像與說明，不僅提升教材的可讀性，也有助於增加同仁的學習意願與記憶效果，讓職安衛教育訓練更生動、更有效率。",
         "category": [
-          "教育訓練與文宣",
-          "職安環保"
+          "職安環保與訓練"
         ],
         "unit_owner": "職安衛中心",
         "author": "林玟臻（無菌二廠）",
@@ -3745,8 +3735,7 @@
         "title": "AI-Assisted EHS Training Material Production",
         "summary": "EHS training content used to be dense, text-heavy, and dry. With GPT's help, the key points were reorganized, the way ideas were expressed was reworked, and the content was turned into visual, easy-to-follow materials. Turning complex regulations and safety knowledge into more intuitive images and explanations not only makes the materials more readable, it also boosts employees' willingness to learn and helps them remember the content, making EHS training more engaging and efficient.",
         "category": [
-          "Training & Communications",
-          "EHS & Environment"
+          "EHS & Training"
         ],
         "unit_owner": "EHS Center",
         "author": "Wen-Chen Lin (Aseptic Plant 2)",
@@ -3822,8 +3811,7 @@
         "title": "AI 职安卫教育训练教材制作",
         "summary": "原本较为枯燥、文字量大的职安卫教育训练内容，通过 GPT 协助刷新重点、转换表达方式，并产生图文并茂的教材。将复杂的法规与安全知识转化为更直观、容易理解的图像与说明，不仅提升教材的可读性，也有助于增加同仁的学习意愿与记忆效果，让职安卫教育训练更生动、更有效率。",
         "category": [
-          "教育培训与宣传",
-          "职安环保"
+          "职安环保与培训"
         ],
         "unit_owner": "职安卫中心",
         "author": "林玟臻（無菌二廠）",
@@ -3942,7 +3930,7 @@
         "title": "集團 AI 推廣管理 Dashboard（THC AI Enablement Platform）",
         "summary": "建立集團層級的 AI 推廣管理平台，統一追蹤各單位 AI 導入的成熟度（L0～L5）、AI 專案與案例進度、AI 人才盤點、API 使用成本，讓推動 AI 的單位與管理層能在同一個地方掌握全集團的 AI 推動狀況，而不必分散在各單位的報表與口頭回報中，長期目標是發展成集團的 AI Operating System（AIOS）。",
         "category": [
-          "內部管理工具",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "數位發展部",
@@ -4074,7 +4062,7 @@
         "title": "Group AI Adoption Management Dashboard (THC AI Enablement Platform)",
         "summary": "A group-wide AI adoption management platform that tracks each unit's AI maturity level (L0 through L5), AI project and case progress, AI talent inventory, and API usage cost in one place — so units driving AI adoption and management no longer need to rely on scattered reports and verbal updates. The long-term goal is to evolve it into the group's AI Operating System (AIOS).",
         "category": [
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "Digital Development Department",
@@ -4206,7 +4194,7 @@
         "title": "集团 AI 推广管理 Dashboard（THC AI Enablement Platform）",
         "summary": "创建集团层级的 AI 推广管理平台，统一追踪各单位 AI 导入的成熟度（L0～L5）、AI 项目与案例进度、AI 人才盘点、API 使用成本，让推动 AI 的单位与管理层能在同一个地方掌握全集团的 AI 推动状况，而不必分散在各单位的报表与口头回报中，长期目标是发展成集团的 AI Operating System（AIOS）。",
         "category": [
-          "内部管理工具",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "数位发展部",
@@ -4383,7 +4371,7 @@
         "summary": "針對混合多家公司訂單的 PDF，自動辨識每頁公司名稱並分組，經人工確認後一鍵拆分下載，取代逐頁人工比對整理的作業方式。",
         "category": [
           "流程自動化",
-          "內部管理工具"
+          "管理與業務工具"
         ],
         "unit_request": "業務單位",
         "unit_owner": "數位發展部",
@@ -4476,7 +4464,7 @@
         "summary": "Automatically identifies the company name on each page of a mixed-company order PDF, groups matching pages, and lets users confirm before a one-click split and download—replacing manual page-by-page sorting.",
         "category": [
           "Process Automation",
-          "Internal Management Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Sales Department",
         "unit_owner": "Digital Development Department",
@@ -4569,7 +4557,7 @@
         "summary": "针对混合多家公司订单的 PDF，自动辨识每页公司名称并分组，经人工确认后一键拆分下载，取代逐页人工比对整理的作业方式。",
         "category": [
           "流程自动化",
-          "内部管理工具"
+          "管理与业务工具"
         ],
         "unit_request": "业务单位",
         "unit_owner": "数位发展部",
@@ -4706,8 +4694,8 @@
         "title": "室內裝修驗收與缺失改善管理系統",
         "summary": "以手機拍照新增缺失，集中追蹤改善、複驗、簽核與結案。",
         "category": [
-          "工程管理",
-          "內部管理工具"
+          "生產與品保",
+          "管理與業務工具"
         ],
         "unit_request": "數位發展部",
         "unit_owner": "數位發展部",
@@ -4823,8 +4811,8 @@
         "title": "Indoor Renovation Acceptance & Defect Improvement Management System",
         "summary": "Add defects with phone photos and centrally track improvement, re-inspection, sign-off, and case closure.",
         "category": [
-          "Engineering Management",
-          "Internal Management Tools"
+          "Production & QA",
+          "Management & Business Tools"
         ],
         "unit_request": "Digital Development Department",
         "unit_owner": "Digital Development Department",
@@ -4940,8 +4928,8 @@
         "title": "室内装修验收与缺失改善管理系统",
         "summary": "以手机拍照添加缺失，集中追踪改善、复验、签核与结案。",
         "category": [
-          "工程管理",
-          "内部管理工具"
+          "生产与品保",
+          "管理与业务工具"
         ],
         "unit_request": "数位发展部",
         "unit_owner": "数位发展部",
@@ -5101,7 +5089,7 @@
         "title": "訂單與財務智慧分析平台（THC Report）",
         "summary": "整合集團訂單資料（OCR 辨識的紙本／PDF 訂單、SAP 直接匯出的訂單 Excel）與財務資料（月度損益、季度合併財務報表），建立一個管理層可以直接查看銷售、毛利、客戶與產品結構的儀表板平台，取代原本分散在各業務單位 Excel、紙本與口頭回報的彙整方式。",
         "category": [
-          "內部管理工具",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "總管理處",
@@ -5243,7 +5231,7 @@
         "title": "Order & Financial Intelligence Platform (THC Report)",
         "summary": "Integrates group-wide order data (paper/PDF orders recognized via OCR, order Excel files exported directly from SAP) with financial data (monthly P&L, quarterly consolidated financial reports) into a single dashboard where management can directly view sales, margin, customer and product structure — replacing the previous approach of gathering scattered Excel files, paper reports and verbal updates from each business unit.",
         "category": [
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "General Administration Office",
@@ -5385,7 +5373,7 @@
         "title": "订单与财务智能分析平台（THC Report）",
         "summary": "集成集团订单数据（OCR 辨识的纸本／PDF 订单、SAP 直接导出的订单 Excel）与财务数据（月度损益、季度合并财务报表），创建一个管理层可以直接查看销售、毛利、客户与产品结构的仪表板平台，取代原本分散在各业务单位 Excel、纸本与口头回报的汇总方式。",
         "category": [
-          "内部管理工具",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "总管理处",
@@ -5571,8 +5559,7 @@
         "title": "包材減碳效益計算機",
         "summary": "讓業務自行輸入包材改善數據，即可算出減碳效益（tCO₂e），取代過去手動查係數、換算的作業方式。",
         "category": [
-          "業務支援",
-          "小工具"
+          "管理與業務工具"
         ],
         "unit_request": "永續發展部",
         "unit_owner": "數位發展部",
@@ -5661,8 +5648,7 @@
         "title": "Packaging Carbon Reduction Calculator",
         "summary": "Lets sales reps enter packaging improvement data themselves to calculate carbon reduction (tCO2e), replacing manual coefficient lookups and conversions.",
         "category": [
-          "Business Support",
-          "Utility Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Sustainability Department",
         "unit_owner": "Digital Development Department",
@@ -5751,8 +5737,7 @@
         "title": "包材减碳效益计算机",
         "summary": "让业务自行输入包材改善数据，即可算出减碳效益（tCO₂e），取代过去手动查系数、换算的作业方式。",
         "category": [
-          "业务支援",
-          "小工具"
+          "管理与业务工具"
         ],
         "unit_request": "永续发展部",
         "unit_owner": "数位发展部",
@@ -5885,8 +5870,7 @@
         "title": "最美發言人小工具（每日市場報告自動彙整）",
         "summary": "讓發言人不用手動開好幾個網站查詢，一鍵產生大盤指數、宏全股價、匯率、原油期貨、美股道瓊等固定格式的每日報告文字，複製貼給總裁。",
         "category": [
-          "小工具",
-          "內部管理工具"
+          "管理與業務工具"
         ],
         "unit_request": "總管理處",
         "unit_owner": "數位發展部",
@@ -5988,8 +5972,7 @@
         "title": "Spokesperson Daily Market Report Tool",
         "summary": "Lets the company spokesperson generate a fixed-format daily report text (TAIEX, Hon Chuan stock price, forex, crude oil futures, Dow Jones) with one click, instead of manually checking multiple websites, to paste directly to the President.",
         "category": [
-          "Utility Tools",
-          "Internal Management Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "General Administration Office",
         "unit_owner": "Digital Development Department",
@@ -6091,8 +6074,7 @@
         "title": "最美发言人小工具（每日市场报告自动汇总）",
         "summary": "让发言人不用手动开好几个网站查询，一键产生大盘指数、宏全股价、汇率、原油期货、美股道琼等固定格式的每日报告文字，拷贝贴给总裁。",
         "category": [
-          "小工具",
-          "内部管理工具"
+          "管理与业务工具"
         ],
         "unit_request": "总管理处",
         "unit_owner": "数位发展部",
@@ -6242,7 +6224,7 @@
         "summary": "自動讀取 SDS 與年度採購資料，一鍵產生成分換算、申報判斷及既有化學物質比對表，降低人工整理時間與計算錯誤。",
         "category": [
           "流程自動化",
-          "職安環保"
+          "職安環保與訓練"
         ],
         "unit_request": "職安衛中心",
         "unit_owner": "職安衛中心",
@@ -6352,7 +6334,7 @@
         "summary": "Automatically reads SDS and annual procurement data to generate composition conversion, declaration determination, and existing-chemical-substance comparison tables in one click, reducing manual data organizing time and calculation errors.",
         "category": [
           "Process Automation",
-          "EHS & Environment"
+          "EHS & Training"
         ],
         "unit_request": "EHS Center",
         "unit_owner": "EHS Center",
@@ -6462,7 +6444,7 @@
         "summary": "自动读取 SDS 与年度采购数据，一键产生成分换算、申报判断及既有化学物质比对表，降低人工整理时间与计算错误。",
         "category": [
           "流程自动化",
-          "职安环保"
+          "职安环保与培训"
         ],
         "unit_request": "职安卫中心",
         "unit_owner": "职安卫中心",
@@ -6619,8 +6601,7 @@
         "title": "宏全集團 AI 授權需求評估計算機",
         "summary": "透過簡單問答評估單位 AI 需求，自動建議適合的使用人數與授權組數，協助主管與管理單位合理配置資源。",
         "category": [
-          "內部管理工具",
-          "小工具"
+          "管理與業務工具"
         ],
         "unit_request": "集團各事業單位",
         "unit_owner": "數位發展部",
@@ -6724,8 +6705,7 @@
         "title": "THC Group AI License Requirement Calculator",
         "summary": "A quick Q&A tool that assesses a unit's AI needs and automatically recommends the appropriate number of users and license seats, helping managers allocate resources fairly.",
         "category": [
-          "Internal Management Tools",
-          "Utility Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Group business units",
         "unit_owner": "Digital Development Department",
@@ -6829,8 +6809,7 @@
         "title": "宏全集团 AI 授权需求评估计算机",
         "summary": "通过简单问答评估单位 AI 需求，自动建议适合的使用人数与授权组数，协助主管与管理单位合理配置资源。",
         "category": [
-          "内部管理工具",
-          "小工具"
+          "管理与业务工具"
         ],
         "unit_request": "集团各事业单位",
         "unit_owner": "数位发展部",
@@ -6978,7 +6957,7 @@
         "title": "現代化飲料產品型錄與權限管理系統",
         "summary": "建立一個具備高速全文檢索、多國語系支援、Google OAuth 權限管理與即時資料庫更新的現代化飲料產品型錄展示與管理平台。",
         "category": [
-          "內部管理工具",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "總部企劃室",
@@ -7075,7 +7054,7 @@
         "title": "Modern Beverage Product Catalog & Access Management System",
         "summary": "A modern beverage product catalog platform with high-speed full-text search, multi-language support, Google OAuth-based access control, and real-time database updates.",
         "category": [
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "Headquarters Planning Office",
@@ -7172,7 +7151,7 @@
         "title": "现代化饮料产品型录与权限管理系统",
         "summary": "创建一个具备高速全文检索、多国语系支援、Google OAuth 权限管理与即时数据库更新的现代化饮料产品型录展示与管理平台。",
         "category": [
-          "内部管理工具",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "总部企划室",
@@ -7313,9 +7292,9 @@
         "title": "宏全國際集團建廠專案資料庫",
         "summary": "整合 KIIC 廠追加減、設計優化與宏信廠驗收資料，讓團隊能以廠區、工程分類、金額、照片及影片快速查閱與追蹤。",
         "category": [
-          "工程管理",
+          "生產與品保",
           "資料整合與分析",
-          "內部管理工具"
+          "管理與業務工具"
         ],
         "unit_request": "宏全國際集團建廠／廠務團隊",
         "unit_owner": "東南亞技術處",
@@ -7426,9 +7405,9 @@
         "title": "THC Group Plant Construction Project Database",
         "summary": "Integrates KIIC plant change orders, design optimization, and Hong Xin plant acceptance data, letting the team quickly search and track by plant, engineering category, amount, photos, and video.",
         "category": [
-          "Engineering Management",
+          "Production & QA",
           "Data Integration & Analysis",
-          "Internal Management Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "THC Group Plant Construction / Facilities Team",
         "unit_owner": "Southeast Asia Technical Division",
@@ -7539,9 +7518,9 @@
         "title": "宏全国际集团建厂项目数据库",
         "summary": "集成 KIIC 厂追加减、设计优化与宏信厂验收数据，让团队能以厂区、工程分类、金额、照片及视频快速查阅与追踪。",
         "category": [
-          "工程管理",
+          "生产与品保",
           "数据整合与分析",
-          "内部管理工具"
+          "管理与业务工具"
         ],
         "unit_request": "宏全国际集团建厂／厂务团队",
         "unit_owner": "东南亚技术处",
@@ -7702,8 +7681,7 @@
         "title": "AI 影片製作：鷹架組裝教學與使用安全",
         "summary": "運用 AI 工具將傳統圖文式的鷹架規範轉化為視覺化教學影片，先後完成「鷹架使用安全說明」與「鷹架組裝教學」兩支影片，以動態畫面呈現正確組裝步驟與安全重點，並上傳 YouTube 供同仁隨時觀看，提升人員安全認知與學習效果。",
         "category": [
-          "教育訓練與文宣",
-          "職安環保"
+          "職安環保與訓練"
         ],
         "unit_request": "無菌三廠",
         "unit_owner": "無菌三廠 - 生產課",
@@ -7804,8 +7782,7 @@
         "title": "AI Video Production: Scaffolding Assembly Tutorial & Safety",
         "summary": "Used AI tools to turn traditional text-and-image scaffolding guidelines into visual training videos, producing two videos—\"Scaffolding Safety Guidelines\" and \"Scaffolding Assembly Tutorial\". Dynamic visuals show correct assembly steps and key safety points, and the videos are on YouTube so employees can watch anytime, improving safety awareness and learning outcomes.",
         "category": [
-          "Training & Communications",
-          "EHS & Environment"
+          "EHS & Training"
         ],
         "unit_request": "Aseptic Factory 3",
         "unit_owner": "Aseptic Factory 3 - Production Section",
@@ -7906,8 +7883,7 @@
         "title": "AI 视频制作：鹰架组装教学与使用安全",
         "summary": "运用 AI 工具将传统图文式的鹰架规范转化为可视化教学视频，先后完成「鹰架使用安全说明」与「鹰架组装教学」两支视频，以动态画面呈现正确组装步骤与安全重点，并上传 YouTube 供同仁随时观看，提升人员安全认知与学习效果。",
         "category": [
-          "教育培训与宣传",
-          "职安环保"
+          "职安环保与培训"
         ],
         "unit_request": "无菌三厂",
         "unit_owner": "无菌三厂 - 生产课",
@@ -8052,7 +8028,7 @@
         "title": "Exploration 生命週期與歷程管理",
         "summary": "為探索案件建立暫停、恢復、完成與停止機制，保留原因、操作者與不可竄改的歷程，讓團隊能清楚追溯每次狀態變化。",
         "category": [
-          "內部管理工具",
+          "管理與業務工具",
           "流程自動化"
         ],
         "unit_request": "創新平台使用團隊",
@@ -8168,7 +8144,7 @@
         "title": "Exploration Lifecycle & History Management",
         "summary": "Introduced pause, resume, complete, and stop mechanisms for exploration cases, preserving the reason, actor, and an immutable history so teams can clearly trace every state change.",
         "category": [
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Process Automation"
         ],
         "unit_request": "Innovation Platform User Team",
@@ -8284,7 +8260,7 @@
         "title": "Exploration 生命周期与历程管理",
         "summary": "为探索案件创建暂停、恢复、完成与停止机制，保留原因、操作者与不可窜改的历程，让团队能清楚追溯每次状态变化。",
         "category": [
-          "内部管理工具",
+          "管理与业务工具",
           "流程自动化"
         ],
         "unit_request": "创新平台使用团队",
@@ -9228,7 +9204,7 @@
         "title": "報價底價檢查系統",
         "summary": "透過瀏覽器上傳訂單成本登記表 PDF，自動辨識品名、規格、銷售單價與備註價格，依主管核准底價找出低價報價及待確認品項。",
         "category": [
-          "業務支援",
+          "管理與業務工具",
           "流程自動化"
         ],
         "unit_request": "東南亞總部",
@@ -9351,7 +9327,7 @@
         "title": "Quotation Floor Price Checker",
         "summary": "Upload order cost sheets (PDF) in the browser to automatically identify product names, specs, sale prices, and remark-based pricing, then flag any quote below the manager-approved floor price or any item that still needs review.",
         "category": [
-          "Business Support",
+          "Management & Business Tools",
           "Process Automation"
         ],
         "unit_request": "Southeast Asia Headquarters",
@@ -9474,7 +9450,7 @@
         "title": "报价底价检查系统",
         "summary": "通过浏览器上传订单成本登记表 PDF，自动辨识品名、规格、销售单价与备注价格，依主管核准底价找出低价报价及待确认品项。",
         "category": [
-          "业务支援",
+          "管理与业务工具",
           "流程自动化"
         ],
         "unit_request": "东南亚总部",
@@ -9646,8 +9622,7 @@
         "title": "宏全國際集團 THC 尾牙抽獎系統前台美化與流程優化",
         "summary": "本次協助資訊單位針對宏全國際集團尾牙抽獎網站進行前台畫面美化與部分現場流程調整。原系統已具備人員匯入、獎項設定、資格限制、抽獎與結果匯出等功能，本次不重寫既有抽獎邏輯，而是聚焦於抽獎主畫面、獎項選擇流程、抽獎動畫、得獎結果彈窗與舞台主題切換，讓系統更適合正式活動現場投影與觀眾觀看。",
         "category": [
-          "內部管理工具",
-          "小工具"
+          "管理與業務工具"
         ],
         "unit_request": "資訊",
         "unit_owner": "數位發展部",
@@ -9819,8 +9794,7 @@
         "title": "Taiwan Hon Chuan (THC) Year-End Lottery System: Front-of-House Redesign and Flow Optimization",
         "summary": "Helped the IT unit redesign the front-of-house screens and adjust part of the on-site flow for Taiwan Hon Chuan Group's year-end party lottery site. The existing system already handled participant import, prize setup, eligibility rules, drawing, and result export; this effort did not rewrite the drawing logic, but focused on the main draw screen, prize-selection flow, draw animation, winner result popup, and stage theme switching, making the system better suited for on-site projection and audience viewing at a formal event.",
         "category": [
-          "Internal Management Tools",
-          "Utility Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "IT",
         "unit_owner": "Digital Development Department",
@@ -9992,8 +9966,7 @@
         "title": "宏全国际集团 THC 尾牙抽奖系统前台美化与流程优化",
         "summary": "本次协助资讯单位针对宏全国际集团尾牙抽奖网站进行前台画面美化与部分现场流程调整。原系统已具备人员导入、奖项设置、资格限制、抽奖与结果导出等功能，本次不重写既有抽奖逻辑，而是聚焦于抽奖主画面、奖项选择流程、抽奖动画、得奖结果弹窗与舞台主题切换，让系统更适合正式活动现场投影与观众观看。",
         "category": [
-          "内部管理工具",
-          "小工具"
+          "管理与业务工具"
         ],
         "unit_request": "资讯",
         "unit_owner": "数位发展部",
@@ -10211,9 +10184,8 @@
         "title": "品質與廢料追蹤儀表板（Quality & Waste Dashboard — Printing BK04-06 & Assembly BL06-08）",
         "summary": "運用 AI（Claude）將印刷（BK04-06）與組裝（BL06-08）機台的每週品質與廢料原始 Excel 資料，自動彙整成雙語（泰文/英文）互動式儀表板，同時涵蓋「品質面」（依人員/機台/缺陷類型比較）與「廢料面」（依機台/班別/膜材/操作員比較），協助現場與管理層快速定位問題來源、聚焦改善重點。",
         "category": [
-          "生產管理",
-          "資料整合與分析",
-          "品保工作流程"
+          "生產與品保",
+          "資料整合與分析"
         ],
         "unit_request": "泰國宏福廠",
         "unit_owner": "泰國宏福廠",
@@ -10323,9 +10295,8 @@
         "title": "Quality & Waste Tracking Dashboard (Printing BK04-06 & Assembly BL06-08)",
         "summary": "Used AI (Claude) to automatically turn the weekly raw Excel quality and waste data from the printing (BK04-06) and assembly (BL06-08) machines into a bilingual (Thai/English) interactive dashboard, covering both the \"quality\" side (compared by operator/machine/defect type) and the \"waste\" side (compared by machine/shift/film material/operator), helping the floor and management quickly locate the source of problems and focus improvement efforts.",
         "category": [
-          "Production Management",
-          "Data Integration & Analysis",
-          "QA Workflow"
+          "Production & QA",
+          "Data Integration & Analysis"
         ],
         "unit_request": "Hon Chuan FD Packaging (Thailand)",
         "unit_owner": "Hon Chuan FD Packaging (Thailand)",
@@ -10435,9 +10406,8 @@
         "title": "质量与废料追踪仪表板（Quality & Waste Dashboard — Printing BK04-06 & Assembly BL06-08）",
         "summary": "运用 AI（Claude）将印刷（BK04-06）与组装（BL06-08）机台的每周质量与废料原始 Excel 数据，自动汇总成双语（泰文/英文）交互式仪表板，同时涵盖「质量面」（依人员/机台/缺陷类型比较）与「废料面」（依机台/班别/膜材/操作员比较），协助现场与管理层快速定位问题来源、聚焦改善重点。",
         "category": [
-          "生产管理",
-          "数据整合与分析",
-          "品保工作流程"
+          "生产与品保",
+          "数据整合与分析"
         ],
         "unit_request": "泰国宏福厂",
         "unit_owner": "泰国宏福厂",
@@ -10593,10 +10563,10 @@
         "title": "生產計畫密度檢核工具（HCFD Planning — เช็คความแน่นแพลน）",
         "summary": "以訂單交期回推每日應開始生產日期，並自動計算每日產能佔用率（正常/加班兩種模式），以顏色（綠/橘/紅）呈現產線「鬆／緊／爆單」狀況的排程檢核工具，協助生產計畫在新單進來時快速判斷能否如期交貨，並提前找出撞期風險日。",
         "category": [
-          "生產管理",
+          "生產與品保",
           "流程自動化",
           "資料整合與分析",
-          "業務支援"
+          "管理與業務工具"
         ],
         "unit_request": "泰國宏福廠",
         "unit_owner": "泰國宏福廠",
@@ -10711,10 +10681,10 @@
         "title": "Planning Tightness Check Tool (HCFD Planning — เช็คความแน่นแพลน)",
         "summary": "A scheduling check tool that works backward from order due dates to determine each day's required production start date, automatically calculates daily capacity utilization under two modes (normal / overtime), and shows the production line's \"loose / tight / overloaded\" status with color coding (green/orange/red) — helping production planning quickly judge whether a new order can be delivered on time and flagging at-risk dates in advance.",
         "category": [
-          "Production Management",
+          "Production & QA",
           "Process Automation",
           "Data Integration & Analysis",
-          "Business Support"
+          "Management & Business Tools"
         ],
         "unit_request": "Hon Chuan FD Packaging (Thailand)",
         "unit_owner": "Hon Chuan FD Packaging (Thailand)",
@@ -10829,10 +10799,10 @@
         "title": "生产计划密度检核工具（HCFD Planning — เช็คความแน่นแพลน）",
         "summary": "以订单交期回推每日应开始生产日期，并自动计算每日产能占用率（正常/加班两种模式），以颜色（绿/橘/红）呈现产线「松／紧／爆单」状况的排程检核工具，协助生产计划在新单进来时快速判断能否如期交货，并提前找出撞期风险日。",
         "category": [
-          "生产管理",
+          "生产与品保",
           "流程自动化",
           "数据整合与分析",
-          "业务支援"
+          "管理与业务工具"
         ],
         "unit_request": "泰国宏福厂",
         "unit_owner": "泰国宏福厂",
@@ -10995,10 +10965,10 @@
         "title": "自動化標籤列印系統（Standalone Label Printing — 取代手寫紙芯標籤）",
         "summary": "以瀏覽器為基礎的自動化標籤列印系統，取代現場人工手寫紙芯（roll-core）標籤的作業方式，透過 Windows 平板連接 Zebra 印表機直接列印標籤，減少人工抄寫錯誤與時間，同時為未來串接 MES 系統預先建立資料基礎。",
         "category": [
-          "生產管理",
+          "生產與品保",
           "流程自動化",
-          "內部管理工具",
-          "教育訓練與文宣"
+          "管理與業務工具",
+          "職安環保與訓練"
         ],
         "unit_request": "泰國宏福廠",
         "unit_owner": "泰國宏福廠",
@@ -11101,10 +11071,10 @@
         "title": "Automated Label Printing System (Standalone Label Printing — Replacing Handwritten Roll-Core Labels)",
         "summary": "A browser-based automated label printing system that replaces the manual, handwritten roll-core labeling process on the shop floor. Operators use a Windows tablet connected to a Zebra printer to print labels directly, cutting down transcription errors and time, while also laying the data groundwork for a future MES integration.",
         "category": [
-          "Production Management",
+          "Production & QA",
           "Process Automation",
-          "Internal Management Tools",
-          "Training & Communications"
+          "Management & Business Tools",
+          "EHS & Training"
         ],
         "unit_request": "Hon Chuan FD Packaging (Thailand)",
         "unit_owner": "Hon Chuan FD Packaging (Thailand)",
@@ -11207,10 +11177,10 @@
         "title": "自动化标签打印系统（Standalone Label Printing — 取代手写纸芯标签）",
         "summary": "以浏览器为基础的自动化标签打印系统，取代现场人工手写纸芯（roll-core）标签的作业方式，通过 Windows 平板连接 Zebra 打印机直接打印标签，减少人工抄写错误与时间，同时为未来串接 MES 系统预先创建数据基础。",
         "category": [
-          "生产管理",
+          "生产与品保",
           "流程自动化",
-          "内部管理工具",
-          "教育培训与宣传"
+          "管理与业务工具",
+          "职安环保与培训"
         ],
         "unit_request": "泰国宏福厂",
         "unit_owner": "泰国宏福厂",
@@ -11360,7 +11330,7 @@
         "title": "生產監控儀表板與週會 KPI（Production Dashboard + Weekly Printing/Assembly KPI Meeting, incl. OEE）",
         "summary": "運用 AI（Claude）將印刷（Printing）與組裝（Assembly）部門每日/每週生產原始 Excel 資料，自動彙整成標準化的 OEE 指標（Availability、Performance、Quality）與生產監控儀表板，做為每週 Printing/Assembly KPI 週會的核心報表依據。",
         "category": [
-          "生產管理",
+          "生產與品保",
           "資料整合與分析",
           "流程自動化"
         ],
@@ -11467,7 +11437,7 @@
         "title": "Production Monitoring Dashboard & Weekly KPI Meeting (Production Dashboard + Weekly Printing/Assembly KPI Meeting, incl. OEE)",
         "summary": "Used AI (Claude) to automatically turn the printing and assembly departments' daily/weekly raw production Excel data into standardized OEE metrics (Availability, Performance, Quality) and a production monitoring dashboard, serving as the core report for the weekly Printing/Assembly KPI meeting.",
         "category": [
-          "Production Management",
+          "Production & QA",
           "Data Integration & Analysis",
           "Process Automation"
         ],
@@ -11574,7 +11544,7 @@
         "title": "生产监控仪表板与周会 KPI（Production Dashboard + Weekly Printing/Assembly KPI Meeting, incl. OEE）",
         "summary": "运用 AI（Claude）将印刷（Printing）与组装（Assembly）部门每日/每周生产原始 Excel 数据，自动汇总成标准化的 OEE 指针（Availability、Performance、Quality）与生产监控仪表板，做为每周 Printing/Assembly KPI 周会的核心报表依据。",
         "category": [
-          "生产管理",
+          "生产与品保",
           "数据整合与分析",
           "流程自动化"
         ],
@@ -11727,9 +11697,9 @@
         "title": "製造執行系統整體規劃草案（HCFD MES — Full System Draft）",
         "summary": "針對 Shrink Sleeve／Label／Convert 產線規劃的完整 MES（Manufacturing Execution System）系統草案，涵蓋從資料輸入、生產排程、機台佇列、工單路徑、現場操作、品質與缺陷、稼動與停機監控到報表的完整模組，目前已完成介面草案設計，其中「生產總覽（Production Overview）」模組已可呈現 Plan/Actual/Waste/OEE 即時看板與依站別的在製品（WIP）看板。",
         "category": [
-          "生產管理",
+          "生產與品保",
           "資料整合與分析",
-          "內部管理工具"
+          "管理與業務工具"
         ],
         "unit_request": "泰國宏福廠",
         "unit_owner": "泰國宏福廠",
@@ -11827,9 +11797,9 @@
         "title": "Manufacturing Execution System Master Plan Draft (HCFD MES — Full System Draft)",
         "summary": "A full-scope Manufacturing Execution System (MES) draft planned for the Shrink Sleeve/Label/Convert production lines, covering the complete set of modules from data entry, production scheduling, machine queueing, job routing, floor operations, and quality/defects through to uptime/downtime monitoring and reporting. The interface draft has been completed, and the \"Production Overview\" module already shows a real-time Plan/Actual/Waste/OEE dashboard and a station-level work-in-progress (WIP) board.",
         "category": [
-          "Production Management",
+          "Production & QA",
           "Data Integration & Analysis",
-          "Internal Management Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Hon Chuan FD Packaging (Thailand)",
         "unit_owner": "Hon Chuan FD Packaging (Thailand)",
@@ -11927,9 +11897,9 @@
         "title": "制造执行系统整体规划草案（HCFD MES — Full System Draft）",
         "summary": "针对 Shrink Sleeve／Label／Convert 产线规划的完整 MES（Manufacturing Execution System）系统草案，涵盖从数据输入、生产排程、机台队列、工单路径、现场操作、质量与缺陷、稼动与停机监控到报表的完整模块，目前已完成界面草案设计，其中「生产总览（Production Overview）」模块已可呈现 Plan/Actual/Waste/OEE 即时看板与依站别的在制品（WIP）看板。",
         "category": [
-          "生产管理",
+          "生产与品保",
           "数据整合与分析",
-          "内部管理工具"
+          "管理与业务工具"
         ],
         "unit_request": "泰国宏福厂",
         "unit_owner": "泰国宏福厂",
@@ -12073,8 +12043,8 @@
         "title": "生產計畫團隊任務管理系統（Planning Team Task Management）",
         "summary": "為生產計畫團隊建立的 Kanban 任務管理系統，讓團隊成員能共同管理專案與任務進度（Idea／Planning／In Progress／Review），加快跨人員協作速度、提升時間與成本效率，並將內部工作分配透明化。",
         "category": [
-          "內部管理工具",
-          "生產管理"
+          "管理與業務工具",
+          "生產與品保"
         ],
         "unit_request": "泰國宏福廠",
         "unit_owner": "泰國宏福廠",
@@ -12172,8 +12142,8 @@
         "title": "Planning Team Task Management System",
         "summary": "A Kanban-style task management system built for the production planning team, letting team members jointly track project and task progress (Idea / Planning / In Progress / Review). It speeds up cross-team collaboration, improves time and cost efficiency, and makes internal work allocation transparent.",
         "category": [
-          "Internal Management Tools",
-          "Production Management"
+          "Management & Business Tools",
+          "Production & QA"
         ],
         "unit_request": "Hon Chuan FD Packaging (Thailand)",
         "unit_owner": "Hon Chuan FD Packaging (Thailand)",
@@ -12271,8 +12241,8 @@
         "title": "生产计划团队任务管理系统（Planning Team Task Management）",
         "summary": "为生产计划团队创建的 Kanban 任务管理系统，让团队成员能共同管理项目与任务进度（Idea／Planning／In Progress／Review），加快跨人员协作速度、提升时间与成本效率，并将内部工作分配透明化。",
         "category": [
-          "内部管理工具",
-          "生产管理"
+          "管理与业务工具",
+          "生产与品保"
         ],
         "unit_request": "泰国宏福厂",
         "unit_owner": "泰国宏福厂",
@@ -12415,9 +12385,9 @@
         "title": "無菌飲料一廠(PET1線) 生產排程編輯器",
         "summary": "一套線上生產排程編輯工具，可新增/修改批次與充填時段，於明細中選取棧板紙料號並鍵入需求箱數，並以甘特圖呈現整體排程，完成後可一鍵產出 PDF，方便現場與相關單位查閱、留存排程結果。",
         "category": [
-          "生產管理",
+          "生產與品保",
           "流程自動化",
-          "內部管理工具"
+          "管理與業務工具"
         ],
         "unit_request": "飲料代工部",
         "unit_owner": "飲料代工部",
@@ -12513,9 +12483,9 @@
         "title": "Aseptic Beverage Plant 1 (PET1 Line) Production Schedule Editor",
         "summary": "An online production schedule editor for adding and editing batches and filling time slots, selecting the correct pallet paper spec and entering required case counts in the detail view, and visualizing the whole schedule as a Gantt chart. The finished schedule can be exported to PDF with one click for the plant floor and related teams to review and keep on record.",
         "category": [
-          "Production Management",
+          "Production & QA",
           "Process Automation",
-          "Internal Management Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Beverage OEM Department",
         "unit_owner": "Beverage OEM Department",
@@ -12611,9 +12581,9 @@
         "title": "无菌饮料一厂(PET1线) 生产排程编辑器",
         "summary": "一套线上生产排程编辑工具，可添加/修改批量与充填时段，于明细中选取托盘纸料号并键入需求箱数，并以甘特图呈现整体排程，完成后可一键产出 PDF，方便现场与相关单位查阅、留存排程结果。",
         "category": [
-          "生产管理",
+          "生产与品保",
           "流程自动化",
-          "内部管理工具"
+          "管理与业务工具"
         ],
         "unit_request": "饮料代工部",
         "unit_owner": "饮料代工部",
@@ -12753,7 +12723,7 @@
         "title": "跨國員工績效自評與多階主管評核 Web App",
         "summary": "運用 Google Sheets、Google Apps Script 與網頁前端技術，建立一套適用於東南亞多國據點的員工績效考核系統。系統支援員工個人化 KPI、自評、Leadership／Individual 差異化評分、多階 Reviewer 依序評核、主管平均給分及多語言介面；員工不需具備公司 Google 帳號，即可透過工號與 PIN 登入完成考核。",
         "category": [
-          "內部管理工具",
+          "管理與業務工具",
           "流程自動化"
         ],
         "unit_request": "東南亞總部人力資源單位",
@@ -12939,7 +12909,7 @@
         "title": "Cross-Border Employee Performance Self-Evaluation & Multi-Level Manager Review Web App",
         "summary": "Built with Google Sheets, Google Apps Script, and web front-end technology, this is an employee performance evaluation system for multiple sites across Southeast Asia. It supports per-employee personalized KPIs, self-evaluation, differentiated scoring for Leadership vs. Individual roles, sequential multi-level reviewer evaluation, averaged manager scoring, and a multi-language interface. Employees can complete the evaluation by logging in with their employee ID and PIN, without needing a company Google account.",
         "category": [
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Process Automation"
         ],
         "unit_request": "Southeast Asia Headquarters HR Unit",
@@ -13125,7 +13095,7 @@
         "title": "跨国员工绩效自评与多阶主管评核 Web App",
         "summary": "运用 Google Sheets、Google Apps Script 与网页前端技术，创建一套适用于东南亚多国据点的员工绩效考核系统。系统支援员工个人化 KPI、自评、Leadership／Individual 差异化评分、多阶 Reviewer 依序评核、主管平均给分及多语言界面；员工不需具备公司 Google 帐号，即可通过工号与 PIN 登录完成考核。",
         "category": [
-          "内部管理工具",
+          "管理与业务工具",
           "流程自动化"
         ],
         "unit_request": "东南亚总部人力资源单位",
@@ -13357,7 +13327,7 @@
         "category": [
           "流程自動化",
           "資料整合與分析",
-          "內部管理工具"
+          "管理與業務工具"
         ],
         "unit_request": "清新廠 - 倉儲部",
         "unit_owner": "數位發展部",
@@ -13504,7 +13474,7 @@
         "category": [
           "Process Automation",
           "Data Integration & Analysis",
-          "Internal Management Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Qingxin Plant – Warehouse Department",
         "unit_owner": "Digital Development Department",
@@ -13651,7 +13621,7 @@
         "category": [
           "流程自动化",
           "数据整合与分析",
-          "内部管理工具"
+          "管理与业务工具"
         ],
         "unit_request": "清新厂 - 仓储部",
         "unit_owner": "数位发展部",
@@ -13841,7 +13811,7 @@
         "summary": "把東南亞各子公司從 ERP 匯出的 SO（銷售訂單）、DN（送貨單）、WO（工單報工）Excel 報表，集中上傳到同一個網站平台，經過驗證後自動彙整成接單、出貨、生產的分析儀表板，讓東南亞總部與管理層可依國家、公司、據點逐層查看營運狀況；平台上每一個數字都能追溯回原始 Excel 的那一列，不使用任何假資料或估計值。",
         "category": [
           "資料整合與分析",
-          "內部管理工具"
+          "管理與業務工具"
         ],
         "unit_request": "東南亞總部",
         "unit_owner": "數位發展部",
@@ -14008,7 +13978,7 @@
         "summary": "Sales order (SO), delivery note (DN) and work order production report (WO) Excel exports from the ERP of each Southeast Asia subsidiary are uploaded to a single web platform, validated, and automatically consolidated into order, shipment and production dashboards. Southeast Asia Headquarters and management can drill down by country, company and site, and every number on the platform can be traced back to the exact row of the original Excel file — no mock data or estimates are ever used.",
         "category": [
           "Data Integration & Analysis",
-          "Internal Management Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Southeast Asia Headquarters",
         "unit_owner": "Digital Development Department",
@@ -14175,7 +14145,7 @@
         "summary": "把东南亚各子公司从 ERP 导出的 SO（销售订单）、DN（送货单）、WO（工单报工）Excel 报表，集中上传到同一个网站平台，经过验证后自动汇总成接单、出货、生产的分析仪表板，让东南亚总部与管理层可依国家、公司、据点逐层查看营运状况；平台上每一个数字都能追溯回原始 Excel 的那一列，不使用任何假数据或估计值。",
         "category": [
           "数据整合与分析",
-          "内部管理工具"
+          "管理与业务工具"
         ],
         "unit_request": "东南亚总部",
         "unit_owner": "数位发展部",
@@ -14386,9 +14356,9 @@
         "summary": "廠內與業務單位每天在 LINE 群組回報設備異常、生產批次、品管檢查、開機率、客戶專案進度等資訊，但這些訊息散落在聊天紀錄中，事後很難查找、統計與追蹤。LINE Insight 讓官方帳號加入既有的 LINE 群組，自動收下每一則訊息，由 AI 依群組類型萃取成結構化資料（異常事件、生產批次、專案進度、待辦議題等），再以 Dashboard 呈現 KPI、趨勢、排行與時間軸。現場人員不用改變任何回報習慣，管理者就能從「翻聊天紀錄」變成「看儀表板」。",
         "category": [
           "資料整合與分析",
-          "生產管理",
+          "生產與品保",
           "流程自動化",
-          "內部管理工具"
+          "管理與業務工具"
         ],
         "unit_request": "數位發展部",
         "unit_owner": "數位發展部",
@@ -14561,9 +14531,9 @@
         "summary": "Plant and sales teams report equipment faults, production batches, QC checks, machine uptime and customer project progress in LINE groups every day, but these messages are buried in chat history and hard to search, count or follow up on afterwards. LINE Insight adds an official account to existing LINE groups, automatically receives every message, and uses AI to extract structured data according to the group type (fault events, production batches, project progress, open work issues, etc.), then presents KPIs, trends, rankings and timelines on a dashboard. Frontline staff keep reporting exactly as before, while managers move from scrolling through chats to reading a dashboard.",
         "category": [
           "Data Integration & Analysis",
-          "Production Management",
+          "Production & QA",
           "Process Automation",
-          "Internal Management Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Digital Development Department",
         "unit_owner": "Digital Development Department",
@@ -14736,9 +14706,9 @@
         "summary": "厂内与业务单位每天在 LINE 群组回报设备异常、生产批量、品管检查、开机率、客户项目进度等资讯，但这些消息散落在聊天记录中，事后很难查找、统计与追踪。LINE Insight 让官方帐号加入既有的 LINE 群组，自动收下每一则消息，由 AI 依群组类型萃取成结构化数据（异常事件、生产批量、项目进度、待办议题等），再以 Dashboard 呈现 KPI、趋势、排行与时间轴。现场人员不用改变任何回报习惯，管理者就能从「翻聊天记录」变成「看仪表板」。",
         "category": [
           "数据整合与分析",
-          "生产管理",
+          "生产与品保",
           "流程自动化",
-          "内部管理工具"
+          "管理与业务工具"
         ],
         "unit_request": "数位发展部",
         "unit_owner": "数位发展部",
@@ -14958,8 +14928,8 @@
         "summary": "管理者可將交辦事項、樣品測試安排及會議通知（含時間與地點）登錄至系統，由 LINE BOT 於當天早上 08:00 自動推播至各課的 LINE 群組，提醒成員當日需要執行的工作事項。",
         "category": [
           "流程自動化",
-          "品保工作流程",
-          "內部管理工具"
+          "生產與品保",
+          "管理與業務工具"
         ],
         "unit_request": "瓶品課（提出需求），後續展開至蓋品課及自貿課",
         "unit_owner": "品保處",
@@ -15090,8 +15060,8 @@
         "summary": "Managers enter assigned tasks, sample test schedules and meeting notices (including time and location) into the system, and a LINE BOT automatically pushes them to each section's LINE group at 08:00 every morning, reminding members of the work they need to carry out that day.",
         "category": [
           "Process Automation",
-          "QA Workflow",
-          "Internal Management Tools"
+          "Production & QA",
+          "Management & Business Tools"
         ],
         "unit_request": "Bottle Quality Section (requester), later expanded to the Closure Quality Section and Free Trade Section",
         "unit_owner": "Quality Assurance Division",
@@ -15222,8 +15192,8 @@
         "summary": "管理者可将交办事项、样品测试安排及会议通知（含时间与地点）登录至系统，由 LINE BOT 于当天早上 08:00 自动推播至各课的 LINE 群组，提醒成员当日需要执行的工作事项。",
         "category": [
           "流程自动化",
-          "品保工作流程",
-          "内部管理工具"
+          "生产与品保",
+          "管理与业务工具"
         ],
         "unit_request": "瓶品课（提出需求），后续展开至盖品课及自贸课",
         "unit_owner": "品保处",
@@ -15397,8 +15367,7 @@
         "title": "集團產品搜尋平台（Group Product Finder）",
         "summary": "建立供集團內部使用的包裝產品搜尋與維護平台，讓業務人員可依產品分類、名稱、規格及產地快速查詢產品，查看產品詳細資訊與工廠供應關聯；授權維護者則可在同一平台更新產品與主檔資料。",
         "category": [
-          "業務支援",
-          "內部管理工具",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "",
@@ -15525,8 +15494,7 @@
         "title": "Group Product Finder",
         "summary": "An internal group platform for searching and maintaining packaging products. Sales staff can quickly look up products by category, name, specification and origin, and view product details and plant supply relationships; authorized maintainers can update product and master data on the same platform.",
         "category": [
-          "Business Support",
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "",
@@ -15653,8 +15621,7 @@
         "title": "集团产品搜索平台（Group Product Finder）",
         "summary": "创建供集团内部使用的包装产品搜索与维护平台，让业务人员可依产品分类、名称、规格及产地快速查询产品，查看产品详细资讯与工厂供应关联；授权维护者则可在同一平台更新产品与主档数据。",
         "category": [
-          "业务支援",
-          "内部管理工具",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "",
@@ -15828,7 +15795,7 @@
         "summary": "各產品早晚班同仁每天都需要將稽核資訊（例如機台編號、產品名稱及生產中遇到的突發狀況）彙整到 Excel 工作日誌中。過去要從紙本謄寫，導入無紙化後改從平板逐台謄寫，仍相當耗費人力。優化後只需輸入日期與稽核人員姓名，程式就會從 i-Reporter（IRP）系統抓取當天資料，自動匯出並填入工作日誌，大幅減少人工作業。",
         "category": [
           "流程自動化",
-          "品保工作流程"
+          "生產與品保"
         ],
         "unit_request": "品保處",
         "unit_owner": "品保處",
@@ -15936,7 +15903,7 @@
         "summary": "Every day, morning- and night-shift staff for each product must compile audit information (such as machine IDs, product names and incidents during production) into an Excel work log. This used to be transcribed from paper, and after going paperless it was transcribed machine by machine from tablets, which still took a lot of manpower. Now staff only enter the date and the auditor's name, and the program pulls that day's data from the i-Reporter (IRP) system, exports it and fills in the work log automatically, greatly reducing manual work.",
         "category": [
           "Process Automation",
-          "QA Workflow"
+          "Production & QA"
         ],
         "unit_request": "Quality Assurance Division",
         "unit_owner": "Quality Assurance Division",
@@ -16044,7 +16011,7 @@
         "summary": "各产品早晚班同仁每天都需要将稽核资讯（例如机台编号、产品名称及生产中遇到的突发状况）汇总到 Excel 工作日志中。过去要从纸本誊写，导入无纸化后改从平板逐台誊写，仍相当耗费人力。优化后只需输入日期与稽核人员姓名，程序就会从 i-Reporter（IRP）系统抓取当天数据，自动导出并填入工作日志，大幅减少人工作业。",
         "category": [
           "流程自动化",
-          "品保工作流程"
+          "生产与品保"
         ],
         "unit_request": "品保处",
         "unit_owner": "品保处",
@@ -16198,7 +16165,7 @@
         "summary": "國內出貨時需附上檢驗報告書（COA）。過去需將倉儲出貨資訊手寫於出貨表，再人工登打至 EIP 系統產生 COA；現在改為將出貨資訊輸入出貨表後，由自動化程式直接生成 COA，省去重複登打，提升出貨文件作業的效率與正確性。",
         "category": [
           "流程自動化",
-          "品保工作流程"
+          "生產與品保"
         ],
         "unit_request": "品保處",
         "unit_owner": "品保處",
@@ -16311,7 +16278,7 @@
         "summary": "Domestic shipments must include a Certificate of Analysis (COA). Previously, warehouse shipping information was handwritten on a shipping sheet and then manually keyed into the EIP system to produce the COA. Now staff enter the shipping information into the shipping sheet and an automation program generates the COA directly, eliminating duplicate data entry and improving the efficiency and accuracy of shipping documents.",
         "category": [
           "Process Automation",
-          "QA Workflow"
+          "Production & QA"
         ],
         "unit_request": "Quality Assurance Division",
         "unit_owner": "Quality Assurance Division",
@@ -16424,7 +16391,7 @@
         "summary": "国内出货时需附上检验报告书（COA）。过去需将仓储出货资讯手写于出货表，再人工登打至 EIP 系统产生 COA；现在改为将出货资讯输入出货表后，由自动化程序直接生成 COA，省去重复登打，提升出货文档作业的效率与正确性。",
         "category": [
           "流程自动化",
-          "品保工作流程"
+          "生产与品保"
         ],
         "unit_request": "品保处",
         "unit_owner": "品保处",
@@ -16583,7 +16550,7 @@
         "summary": "外銷出貨需依不同客戶與國家的要求（例如香港太古、BPKS 等），提供特定格式與檢驗項目的英文版檢驗報告書（COA），並配合客戶需求呈現訂單相關資料。本案例透過自動化程式擷取測試數據與訂單資訊，依各客戶範本自動產出 Word 或 Excel 格式的 COA，確認後再轉為 PDF，取代人工逐份製作。",
         "category": [
           "流程自動化",
-          "品保工作流程"
+          "生產與品保"
         ],
         "unit_request": "品保處",
         "unit_owner": "品保處",
@@ -16691,7 +16658,7 @@
         "summary": "Export shipments require English Certificates of Analysis (COAs) in specific formats and with specific test items depending on the customer and country (e.g. Swire Hong Kong, BPKS), presenting order-related data as each customer requires. This case uses an automation program to extract test data and order information and automatically produce COAs in Word or Excel format from each customer's template, which are converted to PDF after review—replacing manual, document-by-document preparation.",
         "category": [
           "Process Automation",
-          "QA Workflow"
+          "Production & QA"
         ],
         "unit_request": "Quality Assurance Division",
         "unit_owner": "Quality Assurance Division",
@@ -16799,7 +16766,7 @@
         "summary": "外销出货需依不同客户与国家的要求（例如香港太古、BPKS 等），提供特定格式与检验项目的英文版检验报告书（COA），并配合客户需求呈现订单相关数据。本案例通过自动化程序提取测试数据与订单资讯，依各客户范本自动产出 Word 或 Excel 格式的 COA，确认后再转为 PDF，取代人工逐份制作。",
         "category": [
           "流程自动化",
-          "品保工作流程"
+          "生产与品保"
         ],
         "unit_request": "品保处",
         "unit_owner": "品保处",
@@ -16953,9 +16920,8 @@
         "title": "AI 輔助建廠專案資料庫與工程總帳系統開發",
         "summary": "以建廠專案的實際管理流程為核心，整合廠區資料、啟動查核表、會議紀錄、設計準則與工程總帳。專案團隊透過自然語言需求和畫面回饋持續調整介面與功能，讓規格、照片、文件、發包資料及設計變更可在同一套系統中查閱與維護。",
         "category": [
-          "工程管理",
-          "知識管理",
-          "AI 輔助開發"
+          "生產與品保",
+          "管理與業務工具"
         ],
         "unit_request": "東南亞技術處",
         "unit_owner": "東南亞技術處",
@@ -17075,9 +17041,8 @@
         "title": "AI-Assisted Plant Construction Project Database & Engineering Ledger System",
         "summary": "Built around the real management workflow of plant construction projects, this system brings together site data, kickoff checklists, meeting minutes, design guidelines and the engineering ledger. The project team keeps refining the interface and features through natural-language requests and screenshot feedback, so specifications, photos, documents, contract award data and design changes can all be viewed and maintained in one system.",
         "category": [
-          "Engineering Management",
-          "Knowledge Management",
-          "AI-Assisted Development"
+          "Production & QA",
+          "Management & Business Tools"
         ],
         "unit_request": "Southeast Asia Technical Division",
         "unit_owner": "Southeast Asia Technical Division",
@@ -17197,9 +17162,8 @@
         "title": "AI 辅助建厂项目数据库与工程总帐系统开发",
         "summary": "以建厂项目的实际管理流程为核心，集成厂区数据、启动查核表、会议记录、设计准则与工程总帐。项目团队通过自然语言需求和画面回馈持续调整界面与功能，让规格、照片、文档、发包数据及设计变更可在同一套系统中查阅与维护。",
         "category": [
-          "工程管理",
-          "知识管理",
-          "AI 辅助开发"
+          "生产与品保",
+          "管理与业务工具"
         ],
         "unit_request": "东南亚技术处",
         "unit_owner": "东南亚技术处",
@@ -17368,8 +17332,8 @@
         "title": "健康管理系統",
         "summary": "整合員工健檢、職護作業與醫師簽核，建立從資料建檔、健康分級到追蹤結案的數位流程，協助企業掌握待辦與逾期案件，並保留完整健康歷程。",
         "category": [
-          "職安環保",
-          "內部管理工具",
+          "職安環保與訓練",
+          "管理與業務工具",
           "流程自動化"
         ],
         "unit_request": "職業健康護理／人力資源單位（實際單位待確認）",
@@ -17501,8 +17465,8 @@
         "title": "Health Management System",
         "summary": "Brings together employee health checkups, occupational health nurse workflows and physician sign-off into one digital process—from record creation and health classification to follow-up and case closure—so the company can see pending and overdue cases and keep a complete health history.",
         "category": [
-          "EHS & Environment",
-          "Internal Management Tools",
+          "EHS & Training",
+          "Management & Business Tools",
           "Process Automation"
         ],
         "unit_request": "Occupational Health Nursing / Human Resources (exact unit to be confirmed)",
@@ -17634,8 +17598,8 @@
         "title": "健康管理系统",
         "summary": "集成员工健检、职护作业与医师签核，创建从数据建档、健康分级到追踪结案的数字流程，协助企业掌握待办与逾期案件，并保留完整健康历程。",
         "category": [
-          "职安环保",
-          "内部管理工具",
+          "职安环保与培训",
+          "管理与业务工具",
           "流程自动化"
         ],
         "unit_request": "职业健康护理／人力资源单位（实际单位待确认）",
@@ -17826,8 +17790,7 @@
         "title": "生成式 AI 輔助飲料廠噪音作業危害預防教育訓練",
         "summary": "針對飲料製造工廠噪音作業環境，運用生成式 AI 協助課程架構規劃、教材內容整理、Q版情境圖、動畫腳本、分鏡、影音製作及教材整合。\n\n將噪音形成、現場噪音來源、工程改善、個人防護及健康管理等專業內容，轉化為貼近飲料工廠實際工作環境的情境式教育訓練教材。",
         "category": [
-          "職安環保",
-          "教育訓練與文宣"
+          "職安環保與訓練"
         ],
         "unit_request": "全體員工",
         "unit_owner": "職安衛中心",
@@ -17962,8 +17925,7 @@
         "title": "Generative AI-Assisted Noise Hazard Prevention Training for Beverage Plants",
         "summary": "For the noisy working environment of beverage manufacturing plants, generative AI was used to help plan the course structure, organize training content, create chibi-style scene illustrations, write animation scripts and storyboards, produce videos and assemble the final materials.\n\nProfessional content on how noise forms, on-site noise sources, engineering controls, personal protection and health management was turned into scenario-based training materials that closely reflect the real working environment of a beverage plant.",
         "category": [
-          "EHS & Environment",
-          "Training & Communications"
+          "EHS & Training"
         ],
         "unit_request": "All employees",
         "unit_owner": "Occupational Safety & Health Center",
@@ -18098,8 +18060,7 @@
         "title": "生成式 AI 辅助饮料厂噪音作业危害预防教育训练",
         "summary": "针对饮料制造工厂噪音作业环境，运用生成式 AI 协助课程架构规划、教材内容整理、Q版情境图、动画脚本、分镜、影音制作及教材集成。\n\n将噪音形成、现场噪音来源、工程改善、个人防护及健康管理等专业内容，转化为贴近饮料工厂实际工作环境的情境式教育训练教材。",
         "category": [
-          "职安环保",
-          "教育培训与宣传"
+          "职安环保与培训"
         ],
         "unit_request": "全体员工",
         "unit_owner": "职安卫中心",
@@ -18283,7 +18244,7 @@
         "title": "AI 堆高機追蹤安全研發",
         "summary": "利用既有監視器影像結合AI影像辨識技術，研究人員行走辨識、人員追蹤及安全帽判定的可行性，希望使傳統監視器由「事後錄影回看」逐步發展為可協助辨識作業風險的智慧職安工具。",
         "category": [
-          "職安環保",
+          "職安環保與訓練",
           "資料整合與分析"
         ],
         "unit_request": "職業安全衛生及廠區作業管理相關單位",
@@ -18410,7 +18371,7 @@
         "title": "AI Forklift Tracking Safety R&D",
         "summary": "Using existing CCTV footage with AI image recognition, this project studies the feasibility of detecting walking personnel, tracking people and judging hard-hat use—aiming to evolve traditional cameras from \"recording for later review\" into smart safety tools that help identify operational risks.",
         "category": [
-          "EHS & Environment",
+          "EHS & Training",
           "Data Integration & Analysis"
         ],
         "unit_request": "Occupational safety & health and site operations management units",
@@ -18537,7 +18498,7 @@
         "title": "AI 堆高机追踪安全研发",
         "summary": "利用既有监视器影像结合AI影像辨识技术，研究人员行走辨识、人员追踪及安全帽判定的可行性，希望使传统监视器由「事后录像回看」逐步发展为可协助辨识作业风险的智能职安工具。",
         "category": [
-          "职安环保",
+          "职安环保与培训",
           "数据整合与分析"
         ],
         "unit_request": "职业安全卫生及厂区作业管理相关单位",
@@ -18717,8 +18678,7 @@
         "title": "生成式 AI 輔助危險能量控制、上鎖掛牌與感電危害預防教育訓練",
         "summary": "針對設備維修、異常排除及電氣作業可能發生的危險能量與感電事故，將公司危險能量管制程序、能源隔離觀念及相關安全要求，結合生成式AI製作成情境式教育訓練教材。\n\n核心觀念為：設備停止運轉，不代表危險能量已經隔離。\n\n教材內容包含危險能量辨識、能源隔離、上鎖掛牌、殘留能量釋放、零能量驗證及感電危害預防。",
         "category": [
-          "職安環保",
-          "教育訓練與文宣"
+          "職安環保與訓練"
         ],
         "unit_request": "生產、品保、倉儲、維修及相關作業單位",
         "unit_owner": "職安衛中心",
@@ -18866,8 +18826,7 @@
         "title": "Generative AI-Assisted Training on Hazardous Energy Control, Lockout/Tagout and Electrical Hazard Prevention",
         "summary": "To address hazardous energy and electric shock incidents that can occur during equipment maintenance, troubleshooting and electrical work, the company's hazardous energy control procedure, energy isolation concepts and related safety requirements were combined with generative AI to create scenario-based training materials.\n\nThe core message: stopping a machine does not mean its hazardous energy has been isolated.\n\nThe materials cover hazardous energy identification, energy isolation, lockout/tagout, releasing stored energy, zero-energy verification and electrical hazard prevention.",
         "category": [
-          "EHS & Environment",
-          "Training & Communications"
+          "EHS & Training"
         ],
         "unit_request": "Production, QA, warehousing, maintenance and related operating units",
         "unit_owner": "Occupational Safety & Health Center",
@@ -19015,8 +18974,7 @@
         "title": "生成式 AI 辅助危险能量控制、上锁挂牌与感电危害预防教育训练",
         "summary": "针对设备维修、异常排除及电气作业可能发生的危险能量与感电事故，将公司危险能量管制程序、能源隔离观念及相关安全要求，结合生成式AI制作成情境式教育训练教材。\n\n核心观念为：设备停止运转，不代表危险能量已经隔离。\n\n教材内容包含危险能量辨识、能源隔离、上锁挂牌、残留能量释放、零能量验证及感电危害预防。",
         "category": [
-          "职安环保",
-          "教育培训与宣传"
+          "职安环保与培训"
         ],
         "unit_request": "生产、品保、仓储、维修及相关作业单位",
         "unit_owner": "职安卫中心",
@@ -19211,8 +19169,8 @@
         "title": "環保許可管理系統",
         "summary": "集中管理環保許可證照與文件，整合期限、展延及變更案件，透過主管 Dashboard 掌握辦理進度，並規劃串接環境檢測管理與廢棄物合約書管理資料。",
         "category": [
-          "職安環保",
-          "內部管理工具",
+          "職安環保與訓練",
+          "管理與業務工具",
           "流程自動化"
         ],
         "unit_request": "環保管理單位與各廠區承辦人（實際單位待確認）",
@@ -19341,8 +19299,8 @@
         "title": "Environmental Permit Management System",
         "summary": "Centrally manages environmental permits and documents, brings together expiry dates, renewals and change cases, gives managers a Dashboard to track progress, and is planned to link with environmental monitoring and waste contract management data.",
         "category": [
-          "EHS & Environment",
-          "Internal Management Tools",
+          "EHS & Training",
+          "Management & Business Tools",
           "Process Automation"
         ],
         "unit_request": "Environmental management unit and plant-level permit handlers (exact unit to be confirmed)",
@@ -19471,8 +19429,8 @@
         "title": "环保许可管理系统",
         "summary": "集中管理环保许可证照与文档，集成期限、展延及变更案件，通过主管 Dashboard 掌握办理进度，并规划串接环境检测管理与废弃物合约书管理数据。",
         "category": [
-          "职安环保",
-          "内部管理工具",
+          "职安环保与培训",
+          "管理与业务工具",
           "流程自动化"
         ],
         "unit_request": "环保管理单位与各厂区承办人（实际单位待确认）",
@@ -19654,8 +19612,7 @@
         "title": "生成式 AI 輔助 CPR／AED 緊急救護教育訓練",
         "summary": "運用生成式AI、動畫生成及AI語音技術，將CPR與AED緊急救護流程轉換為公司工廠情境式3D Q版動畫。\n\n從發現患者、確認反應、求援、胸外按壓、AED使用到119救護人員接手，以連續情境呈現完整救援流程。",
         "category": [
-          "職安環保",
-          "教育訓練與文宣"
+          "職安環保與訓練"
         ],
         "unit_request": "員工教育訓練及緊急應變相關單位",
         "unit_owner": "職安衛中心",
@@ -19798,8 +19755,7 @@
         "title": "Generative AI-Assisted CPR/AED Emergency Response Training",
         "summary": "Using generative AI, animation generation and AI voice technology, the CPR and AED emergency response procedure was turned into chibi-style 3D animations set in the company's own plants.\n\nThe full rescue sequence is shown as one continuous scenario: finding the casualty, checking responsiveness, calling for help, chest compressions, using the AED and handing over to 119 paramedics.",
         "category": [
-          "EHS & Environment",
-          "Training & Communications"
+          "EHS & Training"
         ],
         "unit_request": "Employee training and emergency response units",
         "unit_owner": "Occupational Safety & Health Center",
@@ -19942,8 +19898,7 @@
         "title": "生成式 AI 辅助 CPR／AED 紧急救护教育训练",
         "summary": "运用生成式AI、动画生成及AI语音技术，将CPR与AED紧急救护流程转换为公司工厂情境式3D Q版动画。\n\n从发现患者、确认反应、求援、胸外按压、AED使用到119救护人员接手，以连续情境呈现完整救援流程。",
         "category": [
-          "职安环保",
-          "教育培训与宣传"
+          "职安环保与培训"
         ],
         "unit_request": "员工教育训练及紧急应变相关单位",
         "unit_owner": "职安卫中心",
@@ -20133,8 +20088,7 @@
         "title": "運用 AI 製作環安衛與心理諮詢宣導資料",
         "summary": "以飲料製造廠的生產、倉儲與輪班工作情境為基礎，運用 AI 協助撰寫職安、環保、職護／健康促進及心理諮詢／員工協助方案（EAP）宣導文案，製作圖卡、海報與多語素材。透過專業審核、版本管理與分眾發布，讓員工快速掌握工作注意事項與求助管道。本案例為應用規劃，實際導入與成效待驗證。",
         "category": [
-          "職安環保",
-          "教育訓練與文宣"
+          "職安環保與訓練"
         ],
         "unit_request": "建議由環安衛、職護與人資單位共同提出需求。",
         "unit_owner": "職安衛中心",
@@ -20253,8 +20207,7 @@
         "title": "Using AI to Create EHS and Counseling Awareness Materials",
         "summary": "Based on the production, warehousing and shift-work realities of beverage plants, AI helps write awareness copy on occupational safety, environmental protection, occupational health/health promotion and counseling/Employee Assistance Program (EAP), and produce info cards, posters and multilingual materials. With professional review, version control and audience-specific distribution, employees can quickly grasp work reminders and where to get help. This case is an application plan; actual rollout and results are to be verified.",
         "category": [
-          "EHS & Environment",
-          "Training & Communications"
+          "EHS & Training"
         ],
         "unit_request": "Suggested as a joint request from the EHS, occupational health nursing and HR units.",
         "unit_owner": "Occupational Safety & Health Center",
@@ -20373,8 +20326,7 @@
         "title": "运用 AI 制作环安卫与心理咨询宣导资料",
         "summary": "以饮料制造厂的生产、仓储与轮班工作情境为基础，运用 AI 协助撰写职安、环保、职护／健康促进及心理咨询／员工协助方案（EAP）宣导文案，制作图卡、海报与多语素材。通过专业审核、版本管理与分众发布，让员工快速掌握工作注意事项与求助管道。本案例为应用规划，实际导入与成效待验证。",
         "category": [
-          "职安环保",
-          "教育培训与宣传"
+          "职安环保与培训"
         ],
         "unit_request": "建议由环安卫、职护与人资单位共同提出需求。",
         "unit_owner": "职安卫中心",
@@ -20540,8 +20492,7 @@
         "title": "鄰氯苯酚樣品送驗鋁箔防逸散包裝指引",
         "summary": "針對鄰氯苯酚（o-Chlorophenol）樣品送交廠商檢測時可能產生的氣味逸散、滲漏及運送碰撞風險，建立標準化送驗包裝方式。以具 PTFE 墊片的螺旋蓋玻璃樣品瓶為第一層密封，搭配密封袋、鋁箔完整包覆、外層密封袋及硬質防撞外盒，降低氣味逸散與樣品外洩風險。本版本不使用吸附材料，並搭配圖卡方式協助現場人員快速理解與正確執行。",
         "category": [
-          "職安環保",
-          "教育訓練與文宣"
+          "職安環保與訓練"
         ],
         "unit_request": "職安衛中心",
         "unit_owner": "職安衛中心",
@@ -20665,8 +20616,7 @@
         "title": "Aluminum Foil Anti-Emission Packaging Guide for o-Chlorophenol Sample Submission",
         "summary": "To address odor emission, leakage and impact risks when o-chlorophenol samples are sent to external labs for testing, a standardized submission packaging method was established. A screw-cap glass sample bottle with a PTFE-lined cap forms the first seal, followed by a sealed bag, full aluminum foil wrapping, an outer sealed bag and a rigid impact-resistant box to reduce odor emission and leakage. This version uses no absorbent materials and comes with info cards that help on-site staff understand and carry out the steps correctly.",
         "category": [
-          "EHS & Environment",
-          "Training & Communications"
+          "EHS & Training"
         ],
         "unit_request": "Occupational Safety & Health Center",
         "unit_owner": "Occupational Safety & Health Center",
@@ -20789,8 +20739,7 @@
         "title": "邻氯苯酚样品送验铝箔防逸散包装指引",
         "summary": "针对邻氯苯酚（o-Chlorophenol）样品送交厂商检测时可能产生的气味逸散、渗漏及运送碰撞风险，创建标准化送验包装方式。以具 PTFE 垫片的螺旋盖玻璃样品瓶为第一层密封，搭配密封袋、铝箔完整包覆、外层密封袋及硬质防撞外盒，降低气味逸散与样品外泄风险。本版本不使用吸附材料，并搭配图卡方式协助现场人员快速理解与正确执行。",
         "category": [
-          "职安环保",
-          "教育培训与宣传"
+          "职安环保与培训"
         ],
         "unit_request": "职安卫中心",
         "unit_owner": "职安卫中心",
@@ -20960,8 +20909,8 @@
         "title": "SOP制度標準化：建立一致、可追溯的作業管理機制",
         "summary": "透過流程盤點、文件格式統一、權責明確化及版本管理，建立可執行、可查核、可持續改善的標準作業程序（SOP）制度。結合教育訓練與成效追蹤，降低作業差異及經驗傳承落差，提升跨部門協作效率與服務品質。",
         "category": [
-          "內部管理工具",
-          "教育訓練與文宣"
+          "管理與業務工具",
+          "職安環保與訓練"
         ],
         "unit_request": "各業務及作業單位（實際單位待確認）",
         "unit_owner": "職安衛中心",
@@ -21095,8 +21044,8 @@
         "title": "SOP Standardization: Building a Consistent, Traceable Work Management System",
         "summary": "Through process inventory, unified document formats, clear responsibilities and version control, this case builds a standard operating procedure (SOP) system that is executable, auditable and continuously improved. Combined with training and results tracking, it reduces variation between workers and gaps in knowledge transfer, improving cross-department collaboration and service quality.",
         "category": [
-          "Internal Management Tools",
-          "Training & Communications"
+          "Management & Business Tools",
+          "EHS & Training"
         ],
         "unit_request": "Business and operating units (exact units to be confirmed)",
         "unit_owner": "Occupational Safety & Health Center",
@@ -21230,8 +21179,8 @@
         "title": "SOP制度标准化：创建一致、可追溯的作业管理机制",
         "summary": "通过流程盘点、文档格式统一、权责明确化及版本管理，创建可执行、可查核、可持续改善的标准作业程序（SOP）制度。结合教育训练与成效追踪，降低作业差异及经验传承落差，提升跨部门协作效率与服务质量。",
         "category": [
-          "内部管理工具",
-          "教育培训与宣传"
+          "管理与业务工具",
+          "职安环保与培训"
         ],
         "unit_request": "各业务及作业单位（实际单位待确认）",
         "unit_owner": "职安卫中心",
@@ -21412,8 +21361,8 @@
         "title": "一般性作業安全許可證－臨時使用與職安確認增修",
         "summary": "針對一般性作業安全許可證，於「施工內容」下方增設臨時使用申請、缺繳資料項目與職安補繳確認欄位，使突發作業、人員資料未齊及後續追蹤處理均能在同一張表單中完整留存。",
         "category": [
-          "職安環保",
-          "內部管理工具"
+          "職安環保與訓練",
+          "管理與業務工具"
         ],
         "unit_request": "職安衛中心",
         "unit_owner": "職安衛中心",
@@ -21516,8 +21465,8 @@
         "title": "General Work Safety Permit – Adding Temporary Use and Safety Confirmation Sections",
         "summary": "Below the \"Work Content\" field of the general work safety permit, new sections were added for temporary-use requests, missing documents and safety follow-up confirmation, so urgent jobs, incomplete worker records and later follow-up can all be fully recorded on the same form.",
         "category": [
-          "EHS & Environment",
-          "Internal Management Tools"
+          "EHS & Training",
+          "Management & Business Tools"
         ],
         "unit_request": "Occupational Safety & Health Center",
         "unit_owner": "Occupational Safety & Health Center",
@@ -21620,8 +21569,8 @@
         "title": "一般性作业安全许可证－临时使用与职安确认增修",
         "summary": "针对一般性作业安全许可证，于「施工内容」下方增设临时使用申请、缺缴数据项目与职安补缴确认字段，使突发作业、人员数据未齐及后续追踪处理均能在同一张表单中完整留存。",
         "category": [
-          "职安环保",
-          "内部管理工具"
+          "职安环保与培训",
+          "管理与业务工具"
         ],
         "unit_request": "职安卫中心",
         "unit_owner": "职安卫中心",
@@ -21771,8 +21720,8 @@
         "title": "異常工作負荷管理辦法修訂",
         "summary": "以 AI 逐條對照現行法規與官方指引，檢視公司的《異常工作負荷危害預防管理辦法》（A-SEA-020），在保留公司既有架構與流程的前提下完成修訂版，所有修改處都清楚標示。",
         "category": [
-          "職安環保",
-          "內部管理工具"
+          "職安環保與訓練",
+          "管理與業務工具"
         ],
         "unit_request": "職安衛中心",
         "unit_owner": "職安衛中心",
@@ -21876,8 +21825,8 @@
         "title": "Revising the Abnormal Workload Management Procedure",
         "summary": "AI was used to compare the company's Abnormal Workload Hazard Prevention Procedure (A-SEA-020) clause by clause against current regulations and official guidelines, producing a revised version that keeps the company's existing structure and workflow, with every change clearly marked.",
         "category": [
-          "EHS & Environment",
-          "Internal Management Tools"
+          "EHS & Training",
+          "Management & Business Tools"
         ],
         "unit_request": "Occupational Safety & Health Center",
         "unit_owner": "Occupational Safety & Health Center",
@@ -21981,8 +21930,8 @@
         "title": "异常工作负荷管理办法修订",
         "summary": "以 AI 逐条对照现行法规与官方指引，查看公司的《异常工作负荷危害预防管理办法》（A-SEA-020），在保留公司既有架构与流程的前提下完成修订版，所有修改处都清楚标示。",
         "category": [
-          "职安环保",
-          "内部管理工具"
+          "职安环保与培训",
+          "管理与业务工具"
         ],
         "unit_request": "职安卫中心",
         "unit_owner": "职安卫中心",
@@ -22132,7 +22081,7 @@
         "title": "近三年員工心理健康趨勢分析",
         "summary": "以 AI 整合 2024–2026 年三年、四廠共 12 份量表資料，首次完成跨年度的員工心理健康趨勢報告，以圖表呈現各項目的變化；並依 2026 年度量表結果（有效樣本 682 人）完成分析報告，提出 EAP（員工協助方案）導入建議。",
         "category": [
-          "職安環保",
+          "職安環保與訓練",
           "資料整合與分析"
         ],
         "unit_request": "職安衛中心",
@@ -22252,7 +22201,7 @@
         "title": "Three-Year Employee Mental Health Trend Analysis",
         "summary": "AI was used to combine 12 questionnaire datasets from four plants over three years (2024–2026), producing the company's first cross-year employee mental health trend report with charts showing how each item changed. An analysis report based on the 2026 questionnaire results (682 valid responses) was also completed, with recommendations for introducing an EAP (Employee Assistance Program).",
         "category": [
-          "EHS & Environment",
+          "EHS & Training",
           "Data Integration & Analysis"
         ],
         "unit_request": "Occupational Safety & Health Center",
@@ -22372,7 +22321,7 @@
         "title": "近三年员工心理健康趋势分析",
         "summary": "以 AI 集成 2024–2026 年三年、四厂共 12 份量表数据，首次完成跨年度的员工心理健康趋势报告，以图表呈现各项目的变化；并依 2026 年度量表结果（有效样本 682 人）完成分析报告，提出 EAP（员工协助方案）导入建议。",
         "category": [
-          "职安环保",
+          "职安环保与培训",
           "数据整合与分析"
         ],
         "unit_request": "职安卫中心",
@@ -22540,7 +22489,7 @@
         "title": "呼吸防護計畫生理評估",
         "summary": "以 AI 協助檢視呼吸防護計畫，把是否需要轉介醫師的判斷整理成三個步驟，並將 28 位呼吸防護具配戴人員的生理評估結果彙整成一張表，另整理一份逐案判定原因說明，作為職護留存紀錄及與職安、臨場服務醫師溝通的依據。",
         "category": [
-          "職安環保",
+          "職安環保與訓練",
           "資料整合與分析"
         ],
         "unit_request": "職安衛中心",
@@ -22654,7 +22603,7 @@
         "title": "Physiological Evaluation for the Respiratory Protection Program",
         "summary": "AI helped review the respiratory protection program and turn the decision on whether to refer someone to a physician into three steps. The physiological evaluation results for 28 respirator wearers were compiled into one table, with a separate case-by-case explanation of each decision, serving as the nurse's record and the basis for discussions with safety staff and the on-site physician.",
         "category": [
-          "EHS & Environment",
+          "EHS & Training",
           "Data Integration & Analysis"
         ],
         "unit_request": "Occupational Safety & Health Center",
@@ -22768,7 +22717,7 @@
         "title": "呼吸防护计划生理评估",
         "summary": "以 AI 协助查看呼吸防护计划，把是否需要转介医师的判断整理成三个步骤，并将 28 位呼吸防护具配戴人员的生理评估结果汇总成一张表，另整理一份逐案判定原因说明，作为职护留存记录及与职安、临场服务医师沟通的依据。",
         "category": [
-          "职安环保",
+          "职安环保与培训",
           "数据整合与分析"
         ],
         "unit_request": "职安卫中心",
@@ -22931,7 +22880,7 @@
         "title": "肌肉骨骼症狀調查分析",
         "summary": "以 AI 分析四廠 561 份肌肉骨骼症狀調查問卷，依官方指引自動判定疑似有危害的人員並統計人數，產出健康管理名單。每廠分析時間由 2 天縮短為 1 小時內。",
         "category": [
-          "職安環保",
+          "職安環保與訓練",
           "資料整合與分析",
           "流程自動化"
         ],
@@ -23049,7 +22998,7 @@
         "title": "Musculoskeletal Symptom Survey Analysis",
         "summary": "AI analyzed 561 musculoskeletal symptom questionnaires from four plants, automatically identifying people with suspected hazards according to official guidelines, counting them and producing health management lists. Analysis time per plant dropped from 2 days to under 1 hour.",
         "category": [
-          "EHS & Environment",
+          "EHS & Training",
           "Data Integration & Analysis",
           "Process Automation"
         ],
@@ -23167,7 +23116,7 @@
         "title": "肌肉骨骼症状调查分析",
         "summary": "以 AI 分析四厂 561 份肌肉骨骼症状调查问卷，依官方指引自动判定疑似有危害的人员并统计人数，产出健康管理名单。每厂分析时间由 2 天缩短为 1 小时内。",
         "category": [
-          "职安环保",
+          "职安环保与培训",
           "数据整合与分析",
           "流程自动化"
         ],
@@ -23333,8 +23282,8 @@
         "summary": "將稽核缺失的資料以熱力圖呈現在廠區的風險地圖上，讓主管一眼就能看出廠區中缺失集中的區域，作為安排重點管理與改善的依據。",
         "category": [
           "資料整合與分析",
-          "品保工作流程",
-          "內部管理工具"
+          "生產與品保",
+          "管理與業務工具"
         ],
         "unit_request": "品保處",
         "unit_owner": "品保處",
@@ -23446,8 +23395,8 @@
         "summary": "Audit findings are displayed as a heatmap on the plant's risk map, so managers can see at a glance which areas have concentrated findings and use this to plan focused management and improvements.",
         "category": [
           "Data Integration & Analysis",
-          "QA Workflow",
-          "Internal Management Tools"
+          "Production & QA",
+          "Management & Business Tools"
         ],
         "unit_request": "Quality Assurance Division",
         "unit_owner": "Quality Assurance Division",
@@ -23559,8 +23508,8 @@
         "summary": "将稽核缺失的数据以热力图呈现在厂区的风险地图上，让主管一眼就能看出厂区中缺失集中的区域，作为安排重点管理与改善的依据。",
         "category": [
           "数据整合与分析",
-          "品保工作流程",
-          "内部管理工具"
+          "生产与品保",
+          "管理与业务工具"
         ],
         "unit_request": "品保处",
         "unit_owner": "品保处",
@@ -23718,7 +23667,7 @@
         "summary": "以 Google Sheets 作為資料後台、Google Apps Script Web App 作為員工與主管的操作介面，取代原本「Excel 訂 KPI → Google Form 自評 → HR 人工整理 → 主管 Excel 評核」的流程。沒有公司信箱的員工也能用工號與 PIN 自行登入自評，主管依序評核，並支援雙語介面、評語翻譯、進度通知與各廠成績同步。",
         "category": [
           "流程自動化",
-          "內部管理工具",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "東南亞人資",
@@ -23887,7 +23836,7 @@
         "summary": "Using Google Sheets as the data backend and a Google Apps Script Web App as the interface for employees and managers, this system replaces the old flow of \"KPIs set in Excel → self-evaluation via Google Form → manual HR processing → manager review in Excel\". Employees without a company email can log in with their employee ID and PIN to complete self-evaluations, managers review in sequence, and the system supports bilingual interfaces, comment translation, progress notifications and score syncing to each plant.",
         "category": [
           "Process Automation",
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "Southeast Asia HR",
@@ -24056,7 +24005,7 @@
         "summary": "以 Google Sheets 作为数据后台、Google Apps Script Web App 作为员工与主管的操作界面，取代原本「Excel 订 KPI → Google Form 自评 → HR 人工整理 → 主管 Excel 评核」的流程。没有公司信箱的员工也能用工号与 PIN 自行登录自评，主管依序评核，并支援双语界面、评语翻译、进度通知与各厂成绩同步。",
         "category": [
           "流程自动化",
-          "内部管理工具",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "东南亚人资",
@@ -24273,7 +24222,7 @@
         "category": [
           "流程自動化",
           "資料整合與分析",
-          "小工具"
+          "管理與業務工具"
         ],
         "unit_request": "財務單位",
         "unit_owner": "數位發展部",
@@ -24419,7 +24368,7 @@
         "category": [
           "Process Automation",
           "Data Integration & Analysis",
-          "Small Tools"
+          "Management & Business Tools"
         ],
         "unit_request": "Finance",
         "unit_owner": "Digital Development Department",
@@ -24565,7 +24514,7 @@
         "category": [
           "流程自动化",
           "数据整合与分析",
-          "小工具"
+          "管理与业务工具"
         ],
         "unit_request": "财务单位",
         "unit_owner": "数位发展部",
@@ -25109,7 +25058,7 @@
         "title": "紙本單據線上取號系統",
         "summary": "過去紙本請款單的編號，是由同仁到總務部門的白板上登記，以避免號碼重複；但出差、不在辦公室或新進同仁常因此搞混，甚至自行編號，白板也沒有留下任何歷史紀錄，出錯時無從追查。本案由財務主管發起，透過 Claude 協助自行開發線上取號網站，同仁只要選擇單據類型、點一下即可取得不重複的號碼，並自動記錄取號人員與日期，讓紙本單據編號統一、簡單且可追溯。",
         "category": [
-          "內部管理工具",
+          "管理與業務工具",
           "流程自動化"
         ],
         "unit_request": "馬宏 - 財務部（全公司使用紙本單據的各部門）",
@@ -25237,7 +25186,7 @@
         "title": "Online Numbering System for Paper Forms",
         "summary": "Paper payment request numbers used to be reserved by writing them on a whiteboard at the General Affairs department to avoid duplicates. Colleagues who were traveling, out of the office or newly hired often got confused or even assigned numbers themselves, and the whiteboard kept no history, so errors could not be traced. Initiated by the finance manager, this project used Claude to build an in-house online numbering website: colleagues simply choose a form type and click once to get a unique number, with the requester and date recorded automatically, making paper form numbering unified, simple and traceable.",
         "category": [
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Process Automation"
         ],
         "unit_request": "HCM - Finance (all departments using paper forms)",
@@ -25365,7 +25314,7 @@
         "title": "纸本单据线上取号系统",
         "summary": "过去纸本请款单的编号，是由同仁到总务部门的白板上登记，以避免号码重复；但出差、不在办公室或新进同仁常因此搞混，甚至自行编号，白板也没有留下任何历史记录，出错时无从追查。本案由财务主管发起，通过 Claude 协助自行开发线上取号网站，同仁只要选择单据类型、点一下即可取得不重复的号码，并自动记录取号人员与日期，让纸本单据编号统一、简单且可追溯。",
         "category": [
-          "内部管理工具",
+          "管理与业务工具",
           "流程自动化"
         ],
         "unit_request": "马宏 - 财务部（全公司使用纸本单据的各部门）",
@@ -25539,7 +25488,7 @@
         "title": "廢料管理追蹤平台",
         "summary": "廢料從秤重、入庫、出庫到出售，橫跨廠務、倉儲、總務、稽核與財務五個單位，過去各自以紙本與 Excel 記錄，版本不一、資訊不對稱。本案由財務主管發起，透過 Claude 協助自行開發一套網頁平台：廠務秤重後即可在網站上取得統一編號並直接列印標籤，各部門於同一平台即時查看庫存、辦理出庫，並可查詢歷史紀錄與產出報表，讓廢料全流程在單一平台上被完整追蹤。",
         "category": [
-          "內部管理工具",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "馬宏 - 財務部（跨部門共同需求：廠務、倉儲、總務、稽核）",
@@ -25661,7 +25610,7 @@
         "title": "Scrap Management Tracking Platform",
         "summary": "Scrap moves from weighing, warehousing and outbound to sale across five units: plant operations, warehouse, general affairs, audit and finance. Each used to keep its own paper and Excel records, leading to inconsistent versions and information gaps. Initiated by the finance manager, this project used Claude to build an in-house web platform: after weighing, plant operations get a unified number on the website and print the label directly; all departments view real-time inventory and handle outbound on the same platform, and can look up history and generate reports, so the full scrap process is tracked on a single platform.",
         "category": [
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "HCM - Finance (shared cross-department need: plant operations, warehouse, general affairs, audit)",
@@ -25783,7 +25732,7 @@
         "title": "废料管理追踪平台",
         "summary": "废料从秤重、入库、出库到出售，横跨厂务、仓储、总务、稽核与财务五个单位，过去各自以纸本与 Excel 记录，版本不一、资讯不对称。本案由财务主管发起，通过 Claude 协助自行开发一套网页平台：厂务秤重后即可在网站上取得统一编号并直接打印标签，各部门于同一平台即时查看库存、办理出库，并可查询历史记录与产出报表，让废料全流程在单一平台上被完整追踪。",
         "category": [
-          "内部管理工具",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "马宏 - 财务部（跨部门共同需求：厂务、仓储、总务、稽核）",
@@ -26387,8 +26336,8 @@
         "title": "宏全技術處專案管理平台",
         "summary": "為宏全技術處設計集中管理跨年度、跨單位／工廠專案的平台。首頁以專案數、久未更新、即將到期、需主管協助及文件通知等資訊呈現管理重點；專案總帳可篩選與查找，點入後可查看摘要、完成率、進度時間軸、履歷及附件。管理者可逐筆或批次建立專案，更新進度並設定 Email 提醒，文件辨識則協助帶入欄位或提出更新建議。",
         "category": [
-          "內部管理工具",
-          "工程管理",
+          "管理與業務工具",
+          "生產與品保",
           "資料整合與分析"
         ],
         "unit_request": "海外技術處",
@@ -26517,8 +26466,8 @@
         "title": "THC Technical Division Project Management Platform",
         "summary": "A platform designed for the THC Technical Division to centrally manage projects across years, units and plants. The home page highlights management priorities such as project counts, projects not updated for a long time, upcoming deadlines, projects needing manager support, and document notifications. The project ledger can be filtered and searched; opening a project shows its summary, completion rate, progress timeline, history and attachments. Managers can create projects one by one or in batches, update progress and set email reminders, while document recognition helps fill in fields or suggest updates.",
         "category": [
-          "Internal Management Tools",
-          "Engineering Management",
+          "Management & Business Tools",
+          "Production & QA",
           "Data Integration & Analysis"
         ],
         "unit_request": "Overseas Technical Division",
@@ -26647,8 +26596,8 @@
         "title": "宏全技术处项目管理平台",
         "summary": "为宏全技术处设计集中管理跨年度、跨单位／工厂项目的平台。首页以项目数、久未更新、即将到期、需主管协助及文档通知等资讯呈现管理重点；项目总帐可筛选与查找，点入后可查看摘要、完成率、进度时间轴、履历及附件。管理者可逐笔或批量创建项目，更新进度并设置 Email 提醒，文档辨识则协助带入字段或提出更新建议。",
         "category": [
-          "内部管理工具",
-          "工程管理",
+          "管理与业务工具",
+          "生产与品保",
           "数据整合与分析"
         ],
         "unit_request": "海外技术处",
@@ -26823,8 +26772,7 @@
         "title": "各站別不良率紀錄表",
         "summary": "本案例透過各站別生產數據與不良率紀錄，協助掌握各站別品質狀況，藉由比較各站別不良率，找出異常站別，作為後續品質改善、改善成效追蹤及主管掌握生產品質狀況之依據。",
         "category": [
-          "生產管理",
-          "品保工作流程",
+          "生產與品保",
           "資料整合與分析"
         ],
         "unit_request": "塑蓋廠",
@@ -26922,8 +26870,7 @@
         "title": "Station Defect Rate Log",
         "summary": "This case uses production data and defect records from each station to help track quality at every station. By comparing defect rates across stations, abnormal stations can be identified, providing a basis for follow-up quality improvement, tracking improvement results, and giving managers a clear view of production quality.",
         "category": [
-          "Production Management",
-          "QA Workflow",
+          "Production & QA",
           "Data Integration & Analysis"
         ],
         "unit_request": "Plastic Closure Plant",
@@ -27021,8 +26968,7 @@
         "title": "各站别不良率记录表",
         "summary": "本案例通过各站别生产数据与不良率记录，协助掌握各站别质量状况，借由比较各站别不良率，找出异常站别，作为后续质量改善、改善成效追踪及主管掌握生产质量状况之依据。",
         "category": [
-          "生产管理",
-          "品保工作流程",
+          "生产与品保",
           "数据整合与分析"
         ],
         "unit_request": "塑盖厂",
@@ -27168,8 +27114,8 @@
         "title": "OEM 客戶生產排程與棧板分配系統",
         "summary": "業務以前要拿著生管的排程表，跟代工客戶用信件、電話反覆確認每一批產品要用哪種棧板紙、各分多少，最後再自己整理成正式的排程 PDF。這套系統把整段流程搬到線上：業務依客戶、月份、產線建立排程（可以直接上傳生管的 Excel），客戶登入後自己分配每一批的棧板紙料號，業務確認後一鍵產生正式 PDF，客戶在線上確認。每個角色只看得到自己該看的資料，每次修改都有版本和紀錄。",
         "category": [
-          "業務支援",
-          "生產管理",
+          "管理與業務工具",
+          "生產與品保",
           "流程自動化"
         ],
         "unit_request": "飲料代工部",
@@ -27311,8 +27257,8 @@
         "title": "OEM Customer Production Schedule & Pallet Allocation System",
         "summary": "Sales staff used to take the production planners' schedule and go back and forth with OEM customers by email and phone to confirm which pallet sheet each batch should use and how many cases go to each, then compile the official schedule PDF by hand. This system moves the whole process online: sales create a schedule by customer, month and production line (the planners' Excel can be uploaded directly), customers log in and allocate pallet sheet part numbers for each batch themselves, sales confirm and generate the official PDF with one click, and the customer confirms online. Each role sees only the data it should see, and every change is versioned and logged.",
         "category": [
-          "Business Support",
-          "Production Management",
+          "Management & Business Tools",
+          "Production & QA",
           "Process Automation"
         ],
         "unit_request": "Beverage OEM Department",
@@ -27454,8 +27400,8 @@
         "title": "OEM 客户生产排程与托盘分配系统",
         "summary": "业务以前要拿着生管的排程表，跟代工客户用信件、电话反复确认每一批产品要用哪种托盘纸、各分多少，最后再自己整理成正式的排程 PDF。这套系统把整段流程搬到线上：业务依客户、月份、产线创建排程（可以直接上传生管的 Excel），客户登录后自己分配每一批的托盘纸料号，业务确认后一键产生正式 PDF，客户在线上确认。每个角色只看得到自己该看的数据，每次修改都有版本和记录。",
         "category": [
-          "业务支援",
-          "生产管理",
+          "管理与业务工具",
+          "生产与品保",
           "流程自动化"
         ],
         "unit_request": "饮料代工部",
@@ -27644,8 +27590,7 @@
         "summary": "將分散於 Excel 的業務月報、飲料代工週報及業績統計表，整合成依單位與課別授權查閱的內部平台。主管可從總覽圖表掌握銷售與預算達成、查詢客戶及歷月開發進度，並直接核對原始文字與來源位置。AI 協助整理進度、問題與下一步，正式金額由程式計算，讓報告查閱與管理更集中且可追溯。",
         "category": [
           "資料整合與分析",
-          "內部管理工具",
-          "業務支援"
+          "管理與業務工具"
         ],
         "unit_request": "總管理處",
         "unit_owner": "數位發展部",
@@ -27815,8 +27760,7 @@
         "summary": "Consolidates Excel-based sales monthly reports, beverage OEM weekly reports and performance statistics into an internal platform with access controlled by department and section. Managers can follow sales and budget attainment from overview charts, look up customers and their month-by-month development progress, and check the original text and its source location directly. AI helps summarize progress, issues and next steps, while official amounts are calculated by code, making report review and management more centralized and traceable.",
         "category": [
           "Data Integration & Analysis",
-          "Internal Management Tools",
-          "Business Support"
+          "Management & Business Tools"
         ],
         "unit_request": "General Administration Office",
         "unit_owner": "Digital Development Department",
@@ -27986,8 +27930,7 @@
         "summary": "将分散于 Excel 的业务月报、饮料代工周报及业绩统计表，整合成依单位与课别授权查阅的内部平台。主管可从总览图表掌握销售与预算达成、查询客户及历月开发进度，并直接核对原始文字与来源位置。AI 协助整理进度、问题与下一步，正式金额由程序计算，让报告查阅与管理更集中且可追溯。",
         "category": [
           "数据整合与分析",
-          "内部管理工具",
-          "业务支援"
+          "管理与业务工具"
         ],
         "unit_request": "总管理处",
         "unit_owner": "数位发展部",
@@ -28202,8 +28145,8 @@
         "title": "標籤廢料單位換算系統",
         "summary": "標籤分切（slitting）後產生的廢料，過去要由作業員手算公斤（kg）、片數（pcs）與公尺（m）的換算，才能填報廢料報表，既慢又容易出錯。生產計畫部門做了一個換算用的 QR Code，貼在每台機台上，數值取自全廠共用的同一份 BOM 資料庫。輸入工單代號和其中任一個數值，系統立刻算出其餘數值。2026/11/10 起試用並與手算結果比對，2026/11/24 起正式上線。",
         "category": [
-          "生產管理",
-          "小工具",
+          "生產與品保",
+          "管理與業務工具",
           "流程自動化"
         ],
         "unit_request": "泰國宏福廠",
@@ -28325,8 +28268,8 @@
         "title": "Label Waste Unit Conversion System",
         "summary": "Waste produced after label slitting used to be converted by operators by hand between kilograms (kg), pieces (pcs) and meters (m) before it could be entered in the waste report, which was slow and error-prone. The Production Planning team built a conversion QR Code that is posted on each machine and draws its values from the single BOM database used across the whole plant. Enter a job code and any one of the values, and the system instantly calculates the others. Trial use with comparison against manual calculation began on 10 Nov 2026, and the system went live on 24 Nov 2026.",
         "category": [
-          "Production Management",
-          "Utility Tools",
+          "Production & QA",
+          "Management & Business Tools",
           "Process Automation"
         ],
         "unit_request": "Hon Chuan FD Packaging (Thailand)",
@@ -28448,8 +28391,8 @@
         "title": "标签废料单位换算系统",
         "summary": "标签分切（slitting）后产生的废料，过去要由作业员手算公斤（kg）、片数（pcs）与公尺（m）的换算，才能填报废料报表，既慢又容易出错。生产计划部门做了一个换算用的 QR Code，贴在每台机台上，数值取自全厂共用的同一份 BOM 数据库。输入工单代号和其中任一个数值，系统立刻算出其余数值。2026/11/10 起试用并与手算结果比对，2026/11/24 起正式上线。",
         "category": [
-          "生产管理",
-          "小工具",
+          "生产与品保",
+          "管理与业务工具",
           "流程自动化"
         ],
         "unit_request": "泰国宏福厂",
@@ -28618,7 +28561,7 @@
         "title": "BF 整合式生產管理系統",
         "summary": "過去 BF 機台的紙芯標籤要手寫、生產資料散落多處，主管還得走到現場才知道機台狀態。生產計畫部門因此建了一套整合系統：平板上的標籤站自動列印標籤、中央伺服器接收每一捲資料、同一網路下用手機或電腦就能開啟即時看板、班別摘要與歷史資料可供查詢，另有以中央 BOM 為基礎的單位換算工具。結果是作業員做事更快、手寫和錯誤減少，產能從每小時 5.6 箱提升到 9 箱以上。目前已安裝 4 台機台（BF12～BF15）。",
         "category": [
-          "生產管理",
+          "生產與品保",
           "流程自動化",
           "資料整合與分析"
         ],
@@ -28774,7 +28717,7 @@
         "title": "BF Integrated Production System",
         "summary": "Previously, roll-core labels on the BF machines were handwritten, production data was scattered across several places, and supervisors had to walk to the floor to check machine status. The Production Planning team therefore built one integrated system. It consists of a Label Station on a tablet that prints labels automatically, a central server that receives every roll, a live dashboard that supervisors can open from a phone or computer on the same network, shift summaries with historical data, and a unit converter based on a central BOM. The results: operators work faster, handwriting and errors are reduced, and output has risen from 5.6 boxes per hour to more than 9 boxes per hour. Four machines (BF12 to BF15) are installed now.",
         "category": [
-          "Production Management",
+          "Production & QA",
           "Process Automation",
           "Data Integration & Analysis"
         ],
@@ -28930,7 +28873,7 @@
         "title": "BF 集成式生产管理系统",
         "summary": "过去 BF 机台的纸芯标签要手写、生产数据散落多处，主管还得走到现场才知道机台状态。生产计划部门因此建了一套集成系统：平板上的标签站自动打印标签、中央服务器接收每一卷数据、同一网络下用手机或电脑就能打开即时看板、班别摘要与历史数据可供查询，另有以中央 BOM 为基础的单位换算工具。结果是作业员做事更快、手写和错误减少，产能从每小时 5.6 箱提升到 9 箱以上。目前已安装 4 台机台（BF12～BF15）。",
         "category": [
-          "生产管理",
+          "生产与品保",
           "流程自动化",
           "数据整合与分析"
         ],
@@ -29132,8 +29075,7 @@
         "title": "小蘇打粉及檸檬酸顆粒 GV 值換算系統",
         "summary": "針對飲料與食品碳酸化製程及實驗測試需求，將標準「GV 值（氣體體積比）對照表」數位化並結合化學計量公式，打造互動式網頁換算工具。使用者只需輸入液體容量、水溫與目標 GV 值（或錶壓 PSI），即可精準計算小蘇打粉與檸檬酸顆粒的配比克數及對應平衡壓力，大幅降低人工查表與手算誤差。",
         "category": [
-          "小工具",
-          "業務支援",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "研發技術處",
@@ -29240,8 +29182,7 @@
         "title": "GV Value Conversion System for Baking Soda and Citric Acid Granules",
         "summary": "For carbonation processes and lab testing of beverages and foods, the standard GV value (gas volume ratio) reference table was digitized and combined with stoichiometric formulas into an interactive web conversion tool. The user enters the liquid volume, water temperature and the target GV value (or gauge pressure in PSI), and the tool calculates the grams of baking soda and citric acid granules and the corresponding equilibrium pressure, greatly reducing errors from manual table lookup and hand calculation.",
         "category": [
-          "Utility Tools",
-          "Business Support",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "R&D Technology Division",
@@ -29348,8 +29289,7 @@
         "title": "小苏打粉及柠檬酸颗粒 GV 值换算系统",
         "summary": "针对饮料与食品碳酸化制程及实验测试需求，将标准「GV 值（气体体积比）对照表」数字化并结合化学计量公式，打造交互式网页换算工具。用户只需输入液体容量、水温与目标 GV 值（或表压 PSI），即可精准计算小苏打粉与柠檬酸颗粒的配比克数及对应平衡压力，大幅降低人工查表与手算误差。",
         "category": [
-          "小工具",
-          "业务支援",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "研发技术处",
@@ -29503,9 +29443,8 @@
         "title": "瓶胚／空瓶包裝數量與裝載配置預估工具",
         "summary": "為工廠生管、包裝人員、倉管與採購製作的互動式網頁工具。使用者輸入瓶身、紙箱、棧板或貨櫃尺寸，即可估算紙箱裝瓶量、純棧板堆疊數量或貨櫃箱／籠裝載數，並查看俯視與側視排列示意，協助包裝規劃與數量初估。",
         "category": [
-          "小工具",
-          "生產管理",
-          "業務支援"
+          "管理與業務工具",
+          "生產與品保"
         ],
         "unit_request": "研發技術處",
         "unit_owner": "研發技術處",
@@ -29637,9 +29576,8 @@
         "title": "Preform / Empty Bottle Packing Quantity and Loading Layout Estimator",
         "summary": "An interactive web tool built for factory production planners, packing staff, warehouse staff and purchasers. By entering the dimensions of the bottle, carton, pallet or container, users can estimate how many bottles fit in a carton, how many stack on a bare pallet, or how many cartons/cages load into a container, and view top-view and side-view layout diagrams to support packing planning and quick quantity estimates.",
         "category": [
-          "Utility Tools",
-          "Production Management",
-          "Business Support"
+          "Management & Business Tools",
+          "Production & QA"
         ],
         "unit_request": "R&D Technology Division",
         "unit_owner": "R&D Technology Division",
@@ -29771,9 +29709,8 @@
         "title": "瓶胚／空瓶包装数量与装载配置预估工具",
         "summary": "为工厂生管、包装人员、仓管与采购制作的交互式网页工具。用户输入瓶身、纸箱、托盘或集装箱尺寸，即可估算纸箱装瓶量、纯托盘堆叠数量或集装箱箱／笼装载数，并查看俯视与侧视排列示意，协助包装规划与数量初估。",
         "category": [
-          "小工具",
-          "生产管理",
-          "业务支援"
+          "管理与业务工具",
+          "生产与品保"
         ],
         "unit_request": "研发技术处",
         "unit_owner": "研发技术处",
@@ -29951,8 +29888,8 @@
         "title": "雲端瓶胚射出機製程參數查詢系統",
         "summary": "瓶胚廠換模或再次生產同一品項時，調機人員可登入系統，依機台、瓶胚重量、模號及版本日期，調出上次留下的製程參數。人員先核對這筆紀錄與本次生產條件，再依現場程序調機、確認品質。這讓前一班調機完成後留下的設定，成為下一次生產可查用的起點。",
         "category": [
-          "生產管理",
-          "內部管理工具",
+          "生產與品保",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "瓶胚廠（射出生產與調機人員）",
@@ -30059,8 +29996,8 @@
         "title": "Cloud-Based Preform Injection Machine Process Parameter Lookup System",
         "summary": "When a preform plant changes molds or runs the same item again, setup technicians can log in to the system and retrieve the process parameters left from the last run by machine, preform weight, mold number and version date. They first check that record against the current production conditions, then set up the machine and confirm quality following the on-site procedure. This turns the settings left by the previous shift's setup into a starting point that can be looked up for the next run.",
         "category": [
-          "Production Management",
-          "Internal Management Tools",
+          "Production & QA",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "Preform plant (injection production and setup staff)",
@@ -30167,8 +30104,8 @@
         "title": "云端瓶胚射出机制程参数查询系统",
         "summary": "瓶胚厂换模或再次生产同一品项时，调机人员可登录系统，依机台、瓶胚重量、模号及版本日期，调出上次留下的制程参数。人员先核对这笔记录与本次生产条件，再依现场程序调机、确认质量。这让前一班调机完成后留下的设置，成为下一次生产可查用的起点。",
         "category": [
-          "生产管理",
-          "内部管理工具",
+          "生产与品保",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "瓶胚厂（射出生产与调机人员）",
@@ -30321,9 +30258,8 @@
         "title": "壓模機生產異常查修 AI 建議系統",
         "summary": "塑蓋壓模機出現異常時，維修人員可以用現場用語描述症狀，也可以直接輸入警報碼或零件料號。例如詢問「轉盤開機時無法定位，以前怎麼處理？」，即可查找過去的處理紀錄、零件及來源。遇到需要整理多筆資料的問題，系統可用 AI 協助彙整，供人員對照當前機況，決定下一步要查什麼。",
         "category": [
-          "生產管理",
-          "工程管理",
-          "內部管理工具"
+          "生產與品保",
+          "管理與業務工具"
         ],
         "unit_request": "",
         "unit_owner": "海外技術處",
@@ -30430,9 +30366,8 @@
         "title": "AI Repair Suggestion System for Press Molding Machine Production Faults",
         "summary": "When a plastic cap press molding machine has a fault, maintenance staff can describe the symptom in shop-floor language, or enter an alarm code or part number directly. For example, asking \"the turntable cannot position at start-up, how was it handled before?\" retrieves past handling records, parts and their sources. For questions that need several records pulled together, the system can use AI to compile them, so staff can compare against the machine's current condition and decide what to check next.",
         "category": [
-          "Production Management",
-          "Engineering Management",
-          "Internal Management Tools"
+          "Production & QA",
+          "Management & Business Tools"
         ],
         "unit_request": "",
         "unit_owner": "Overseas Technical Division",
@@ -30539,9 +30474,8 @@
         "title": "压模机生产异常查修 AI 建议系统",
         "summary": "塑盖压模机出现异常时，维修人员可以用现场用语描述症状，也可以直接输入警报码或零件料号。例如询问「转盘开机时无法定位，以前怎么处理？」，即可查找过去的处理记录、零件及来源。遇到需要整理多笔数据的问题，系统可用 AI 协助汇总，供人员对照当前机况，决定下一步要查什么。",
         "category": [
-          "生产管理",
-          "工程管理",
-          "内部管理工具"
+          "生产与品保",
+          "管理与业务工具"
         ],
         "unit_request": "",
         "unit_owner": "海外技术处",
@@ -30694,7 +30628,7 @@
         "title": "招標與廠商管理系統",
         "summary": "招標案件、得標廠商與合約過去分散在一份大型 Excel 總表裡，要查「某家廠商做過哪些案子」、「今年省了多少」都得人工翻找、手動加總。本案透過 Claude 協助自行開發一套內部網頁系統：把歷年招標資料匯入資料庫後，提供案件檢索、廠商管理、合約到期控管與總覽儀表板，並以網域帳號登入、依帳號分別設定檢視、修改、上傳權限，讓招標資料從 Excel 檔案變成可查詢、可統計、可追蹤的共用平台。",
         "category": [
-          "內部管理工具",
+          "管理與業務工具",
           "資料整合與分析"
         ],
         "unit_request": "稽核",
@@ -30848,7 +30782,7 @@
         "title": "Tender & Vendor Management System",
         "summary": "Tender cases, winning vendors and contracts used to be scattered across one large Excel master sheet, so finding out which projects a vendor had done, or how much was saved this year, meant manual searching and adding up by hand. With help from Claude, the team built an internal web system: past tender data is imported into a database, which provides case search, vendor management, contract expiry control and an overview dashboard. Users sign in with their company domain account, and view, edit and upload permissions are set per account, turning tender data from an Excel file into a shared platform that can be searched, summarized and tracked.",
         "category": [
-          "Internal Management Tools",
+          "Management & Business Tools",
           "Data Integration & Analysis"
         ],
         "unit_request": "Audit",
@@ -31002,7 +30936,7 @@
         "title": "招标与厂商管理系统",
         "summary": "招标案件、得标厂商与合约过去分散在一份大型 Excel 总表里，要查「某家厂商做过哪些案子」、「今年省了多少」都得人工翻找、手动加总。本案通过 Claude 协助自行开发一套内部网页系统：把历年招标数据导入数据库后，提供案件检索、厂商管理、合约到期控管与总览仪表板，并以网域帐号登录、依帐号分别设置查看、修改、上传权限，让招标数据从 Excel 文件变成可查询、可统计、可追踪的共用平台。",
         "category": [
-          "内部管理工具",
+          "管理与业务工具",
           "数据整合与分析"
         ],
         "unit_request": "稽核",
