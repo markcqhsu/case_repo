@@ -30860,6 +30860,14 @@
           "Windows",
           "免安裝",
           "AI 輔助開發"
+        ],
+        "comic_captions": [
+          "人資的 Excel 預估和勞動部的 TXT 明細格式不同，財務一問差額，就得一個人一個人翻找核對。",
+          "做一個 Windows 單機工具：選好兩份檔案就能核對，資料留在自己的電腦處理。",
+          "依護照號碼和姓名配對，再加總比較季度金額；對得上的標示一致，對不上的列為異常，不自行猜測。",
+          "用篩選就能只看需要查的案件，備註與計費期間集中呈現，也能匯出成 Excel。",
+          "姓名衝突、金額不同或配不到的案件，仍要人資查證原因；工具只整理線索，不判斷費用歸屬。",
+          "Windows 測試版已完成，使用者回報核對與匯出正常；格式不變的話，每季換上新檔案就能再用。"
         ]
       },
       "en": {
@@ -31005,6 +31013,14 @@
           "Windows",
           "No installation",
           "AI-assisted development"
+        ],
+        "comic_captions": [
+          "HR's Excel estimate and the Ministry of Labor's TXT details are in different formats, so when Finance asks about a difference, staff have to search and check person by person.",
+          "The idea: a standalone Windows tool. Pick the two files and it reconciles them, with the data staying on your own computer.",
+          "It matches on passport number and name, then totals and compares the quarterly amounts. Matches are marked as consistent, and anything else is listed as an exception, never guessed.",
+          "Filters show only the records that need review, with remarks and billing periods in one place, and the results can be exported to Excel.",
+          "Name conflicts, amount differences and unmatched records still need HR to find the cause. The tool only organizes the clues and does not decide how fees are attributed.",
+          "The Windows test version is done, and users report that reconciliation and export work. As long as the formats stay the same, it can be run again each quarter with new files."
         ]
       },
       "zh-CN": {
@@ -31150,11 +31166,53 @@
           "Windows",
           "免安装",
           "AI 辅助开发"
+        ],
+        "comic_captions": [
+          "人资的 Excel 预估和劳动部的 TXT 明细格式不同，财务一问差额，就得一个人一个人翻找核对。",
+          "做一个 Windows 单机工具：选好两份文件就能核对，数据留在自己的电脑处理。",
+          "依护照号码和姓名配对，再加总比较季度金额；对得上的标示一致，对不上的列为异常，不自行猜测。",
+          "用筛选就能只看需要查的案件，备注与计费期间集中呈现，也能导出成 Excel。",
+          "姓名冲突、金额不同或配不到的案件，仍要人资查证原因；工具只整理线索，不判断费用归属。",
+          "Windows 测试版已完成，用户回报核对与导出正常；格式不变的话，每季换上新文件就能再用。"
         ]
       }
     },
     "screenshots": [
       "assets/migrant-worker-fee-check-cover.jpg"
+    ],
+    "comic": [
+      "assets/comics/case-077-1.webp",
+      "assets/comics/case-077-2.webp",
+      "assets/comics/case-077-3.webp",
+      "assets/comics/case-077-4.webp",
+      "assets/comics/case-077-5.webp",
+      "assets/comics/case-077-6.webp"
+    ],
+    "comic_sizes": [
+      [
+        605,
+        398
+      ],
+      [
+        605,
+        398
+      ],
+      [
+        605,
+        398
+      ],
+      [
+        605,
+        398
+      ],
+      [
+        605,
+        397
+      ],
+      [
+        605,
+        397
+      ]
     ]
   },
   {
@@ -31300,6 +31358,14 @@
           "多幣別",
           "Excel 報表",
           "東南亞採購"
+        ],
+        "comic_captions": [
+          "招標靠 Email、Word 標單和一堆 Excel 來回，每家每輪的報價都要手動貼進比價表，費時又容易貼錯。",
+          "改成線上招標平台：採購建好品項、交貨地和受邀廠商，各家廠商直接上網報價。",
+          "報價送進資料庫後先上鎖，截止前和開標前，連採購與稽核都看不到金額。",
+          "開標後系統自動換算幣別並排名，最低價、第二低價一眼看出，也能接著進行多輪議價。",
+          "決標時逐項分配數量，系統驗算數量與金額；結案前仍要採購人工確認，目前只適用逐項報價的標案。",
+          "一鍵產出公司格式的 Excel 報表，操作都有紀錄；目前是測試版，採購試用驗收中，通過後才會正式上線。"
         ]
       },
       "en": {
@@ -31438,6 +31504,14 @@
           "Multi-currency",
           "Excel reports",
           "Southeast Asia procurement"
+        ],
+        "comic_captions": [
+          "Tenders ran on email, Word bid documents and piles of Excel files. Every vendor's quote for every round had to be pasted into a comparison sheet by hand, which was slow and error-prone.",
+          "The idea: an online tender platform. Procurement sets up the items, delivery sites and invited vendors, and each vendor quotes directly on the website.",
+          "Quotes are locked once they reach the database. Before the deadline and bid opening, not even Procurement or Audit can see the amounts.",
+          "After opening, the system converts currencies and ranks the quotes, the lowest and second-lowest stand out at a glance, and multi-round negotiation can follow.",
+          "At award, quantities are allocated item by item and the system checks quantities and amounts. Procurement still confirms manually before closing, and for now it only fits tenders quoted per item.",
+          "One click produces Excel reports in the company format, and every action is logged. It is still a test version in acceptance trial with Procurement, and goes live only after it passes."
         ]
       },
       "zh-CN": {
@@ -31576,11 +31650,53 @@
           "多币别",
           "Excel 报表",
           "东南亚采购"
+        ],
+        "comic_captions": [
+          "招标靠 Email、Word 标单和一堆 Excel 来回，每家每轮的报价都要手动贴进比价表，费时又容易贴错。",
+          "改成线上招标平台：采购建好品项、交货地和受邀厂商，各家厂商直接上网报价。",
+          "报价送进数据库后先上锁，截止前和开标前，连采购与稽核都看不到金额。",
+          "开标后系统自动换算币别并排名，最低价、第二低价一眼看出，也能接着进行多轮议价。",
+          "决标时逐项分配数量，系统验算数量与金额；结案前仍要采购人工确认，目前只适用逐项报价的标案。",
+          "一键产出公司格式的 Excel 报表，操作都有记录；目前是测试版，采购试用验收中，通过后才会正式上线。"
         ]
       }
     },
     "screenshots": [
       "assets/honchuan-tender-cover.jpg"
+    ],
+    "comic": [
+      "assets/comics/case-078-1.webp",
+      "assets/comics/case-078-2.webp",
+      "assets/comics/case-078-3.webp",
+      "assets/comics/case-078-4.webp",
+      "assets/comics/case-078-5.webp",
+      "assets/comics/case-078-6.webp"
+    ],
+    "comic_sizes": [
+      [
+        605,
+        399
+      ],
+      [
+        605,
+        399
+      ],
+      [
+        605,
+        398
+      ],
+      [
+        605,
+        398
+      ],
+      [
+        605,
+        399
+      ],
+      [
+        605,
+        399
+      ]
     ]
   }
 ]
