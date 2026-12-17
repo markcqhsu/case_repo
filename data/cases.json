@@ -30709,5 +30709,878 @@
         398
       ]
     ]
+  },
+  {
+    "id": "case-077",
+    "number": 77,
+    "updated": "2026.12",
+    "video": [],
+    "url": "",
+    "i18n": {
+      "zh": {
+        "title": "移工就業安定費核對工具",
+        "summary": "人資每月用 Excel 預估移工就業安定費，收到勞動部每季提供的 TXT 明細後，需要逐人確認金額差異。此工具將讀檔、配對、加總與異常整理做成 Windows 單機程式，讓同仁選取兩份檔案後，就能查看結果並匯出 Excel。每筆案件集中呈現兩邊金額、原始備註、計費期間與異常說明，協助人資查明原因、整理回覆財務所需的資料。",
+        "category": [
+          "流程自動化",
+          "資料整合與分析"
+        ],
+        "unit_request": "人資單位",
+        "unit_owner": "數位發展部",
+        "author": "陳姸惠",
+        "status": "已完成 Windows 測試版本，使用者回報核對及匯出操作正常。",
+        "region": "臺灣",
+        "problem_background": "人資按月編列移工就業安定費預估，勞動部則按季提供帳單及個人費用明細。當財務發現實際費用與預估金額不一致時，需要人資說明差異。兩份資料的格式、名單順序與計費明細不同，同一個人也可能有不同護照號碼或姓名寫法，人工核對時必須反覆查找、加總及翻閱備註。",
+        "core_problem": "只知道整體差額，還不足以判斷哪些資料需要查核。人資需要看見每筆案件兩邊的季度合計、各月預估、原始備註與計費期間；同時也必須區分金額差異、姓名衝突與無法可靠配對的資料，避免將配對問題直接當成漏估、離職或轉調原因。",
+        "solution": "建立完全在本機處理的 Windows 桌面工具。先以護照號碼與一致姓名配對，再將剩餘資料依已確認的姓名規則進行雙向唯一配對；有歧義或姓名衝突時保留異常，不自行猜測。結果以「全部核對」一案一列呈現，提供異常類型篩選及原始資料檢視，並匯出相同結構的 Excel。費用是否正確、差異原因及月份或單位歸屬，仍由人資判斷。",
+        "process": [
+          "釐清人資與財務的查核情境，確認工具只協助讀檔、配對、加總及整理異常。",
+          "實際讀取 Excel 與 TXT，辨識月份分頁、個人明細、帳單摘要、原始備註及不納入人員合計的結構列。",
+          "與使用者確認配對方式、姓名一致規則及無法可靠配對時的處理方式。",
+          "實作本機介面與共用核對結果，讓畫面及匯出 Excel 使用相同資料。",
+          "用實際附件核對加總、差額、姓名異常與來源位置，另以測試資料驗證重複、單邊缺資料、無效金額及非零調整金額。",
+          "依使用者回饋簡化報表，保留摘要、全部核對與來源明細，讓同仁以篩選方式查看異常。",
+          "完成 Windows 打包、自我檢查與使用者操作測試，提供整包交付方式及圖解使用手冊。"
+        ],
+        "features": [
+          {
+            "name": "讀取兩種來源",
+            "desc": "支援人資 .xls、.xlsx 三個月份分頁，以及勞動部 CP950 編碼 TXT 明細。"
+          },
+          {
+            "name": "護照與姓名配對",
+            "desc": "先核對護照及姓名，再依雙向唯一的姓名規則處理不同護照資料；工號只作查核資訊。"
+          },
+          {
+            "name": "姓名寫法辨識",
+            "desc": "依已確認規則忽略大小寫、字詞順序、多餘空白、句點及撇號，並保留原文。"
+          },
+          {
+            "name": "季度金額比較",
+            "desc": "加總各月人資預估與 TXT 個人明細，差額統一為「勞動部金額減人資預估」。"
+          },
+          {
+            "name": "異常篩選",
+            "desc": "區分金額異常、姓名衝突、資料異常、無法比對及金額一致，方便同仁聚焦需要查核的案件。"
+          },
+          {
+            "name": "原始資料集中檢視",
+            "desc": "同一案件可查看各月單位、金額、備註、姓名，以及 TXT 每段計費起迄、費用與來源位置。"
+          },
+          {
+            "name": "Excel 匯出",
+            "desc": "產生摘要、全部核對與來源明細三個分頁；畫面篩選不影響完整匯出。"
+          },
+          {
+            "name": "帳單提醒",
+            "desc": "帳款、調整與應繳金額分開顯示；調整金額非零時提醒人資確認，不自動分攤。"
+          },
+          {
+            "name": "單機免安裝交付",
+            "desc": "Windows 成品包含必要執行環境，完整解壓後雙擊使用，日常核對不需連網或安裝開發工具。"
+          }
+        ],
+        "ai_usage": [
+          "協助將口語需求整理成明確的資料欄位、配對規則、異常分類與驗證案例。",
+          "協助檢查來源資料結構、撰寫讀檔與核對程式，並以附件交叉檢查輸出結果。",
+          "配合使用者回饋調整介面與報表，讓同一筆案件的查核線索集中呈現。",
+          "協助分析 Windows 建置記錄、修正打包相容問題，並製作圖解使用手冊。",
+          "AI 用於開發與文件製作；完成後的核對工具依固定規則在本機執行，不呼叫 AI API，也不使用 AI 自動判定差異原因。"
+        ],
+        "tools": [
+          {
+            "name": "Codex",
+            "desc": "協助需求整理、程式開發、資料驗證、問題排查與文件製作。"
+          },
+          {
+            "name": "Python 與 Tkinter",
+            "desc": "建立本機核對邏輯及繁體中文桌面介面。"
+          },
+          {
+            "name": "xlrd 與 openpyxl",
+            "desc": "讀取 Excel 資料並產生新的 Excel 查核報表。"
+          },
+          {
+            "name": "PyInstaller",
+            "desc": "將程式與必要執行環境封裝成 Windows 可攜式成品。"
+          },
+          {
+            "name": "自動化測試與附件驗證工具",
+            "desc": "檢查配對、加總、來源追溯、異常處理及匯出結果。"
+          }
+        ],
+        "results": [
+          "已完成 Windows 打包，使用者回報程式開啟、檔案核對、異常篩選及 Excel 匯出測試正常。",
+          "以提供的 2026 年 4 至 6 月資料驗證，人資季度預估合計為 2,198,186 元，TXT 個人明細合計為 2,200,186 元，整體差額為 2,000 元。",
+          "本次附件整理為 371 件核對案件，其中 364 件金額一致、2 件金額異常、3 件姓名衝突、2 件無法比對；這些是該批資料的驗證結果，不是程式固定筆數。",
+          "已完成介面與匯出結果共用，保留原始金額、備註、姓名、計費期間及來源位置，輸入檔案不被修改。",
+          "已提供口語化圖解手冊，說明選檔、核對、匯出，以及在 Excel 取消勾選「金額一致」來查看異常。"
+        ],
+        "value": [
+          {
+            "name": "對人資單位",
+            "desc": "將分散在兩份檔案中的金額與備註集中整理，減少反覆查找與手動加總，讓查核工作聚焦在異常案件。"
+          },
+          {
+            "name": "對財務單位",
+            "desc": "取得有兩邊金額、來源及具體異常的查核資料，方便與人資確認差異及後續處理。"
+          },
+          {
+            "name": "對公司",
+            "desc": "將例行核對方式轉為可重複使用、可追溯的作業工具，資料留在本機處理，減少對特定同仁人工整理方式的依賴。"
+          }
+        ],
+        "extensions": [
+          "在來源格式及核對規則不變的前提下，每季換上該季的 Excel 與 TXT，即可繼續執行核對作業。",
+          "可將「讀取來源、明確配對、加總比較、異常篩選、保留證據」的方式，延伸至其他預估與實際費用核對情境。",
+          "若要套用其他費用或資料格式，須重新確認欄位、識別方式、計算範圍與異常定義，再調整程式及驗證。"
+        ],
+        "limitations": [
+          "工具是查核輔助，不重算政府費率，也不自行判斷差異原因、到離職、轉調、新舊護照關係或費用歸屬。",
+          "姓名配對僅採已確認的等價規則及雙向唯一條件，不用相似度百分比或相同金額猜測身份；有多個候選時保留待查。",
+          "同護照出現姓名衝突時，差額僅供參考；單邊找不到資料時，不將缺側當作已確認的零元或漏列。",
+          "請保留程式資料夾的全部檔案，不可只複製 exe 或刪除必要元件。",
+          "勞動部 TXT、人資 Excel 的必要欄位、格式或核對條件變更時，須通知數發協助評估、更新程式並重新驗證。",
+          "目前以 Windows 11 x64 為建置目標；其他 Windows 版本及無開發環境電腦的使用情況，仍須依實際測試確認。",
+          "真實人資資料與操作截圖包含個人資訊，公開案例或展示前應先去識別化。",
+          "本案例未量測人工與程式作業的工時差異，因此不宣稱固定節省時數或效率提升百分比。"
+        ],
+        "success_key": "先把「能否可靠配對」「金額是否不同」與「差異原因如何判斷」分清楚，再把人資需要的查核證據放在同一案件中。透過實際附件及使用者回饋調整規則與呈現方式，並讓單機介面、Excel 匯出及使用手冊一致，工具才能融入同仁原本的工作流程。",
+        "keywords": [
+          "移工",
+          "就業安定費",
+          "人資",
+          "財務核對",
+          "Excel",
+          "TXT",
+          "姓名配對",
+          "金額差異",
+          "異常查核",
+          "單機版",
+          "離線",
+          "Windows",
+          "免安裝",
+          "AI 輔助開發"
+        ]
+      },
+      "en": {
+        "title": "Migrant Worker Employment Security Fee Reconciliation Tool",
+        "summary": "Every month HR estimates the employment security fee for migrant workers in Excel, and when the Ministry of Labor provides its quarterly TXT detail file, amounts have to be checked person by person. This tool packages file reading, matching, totaling and exception review into a standalone Windows program: staff pick the two files, view the results and export to Excel. Each record shows both amounts, the original remarks, the billing period and an explanation of the exception, helping HR find the cause and prepare the information needed to reply to Finance.",
+        "category": [
+          "Process Automation",
+          "Data Integration & Analysis"
+        ],
+        "unit_request": "HR",
+        "unit_owner": "Digital Development Department",
+        "author": "Yen-Hui Chen",
+        "status": "Windows test version completed; users report that reconciliation and export work as expected.",
+        "region": "Taiwan",
+        "problem_background": "HR budgets an estimated employment security fee for migrant workers by month, while the Ministry of Labor issues bills and per-person fee details by quarter. When Finance finds that actual fees differ from the estimate, HR has to explain the difference. The two sources differ in format, list order and billing detail, and the same person may appear with different passport numbers or name spellings, so manual checking means repeated searching, totaling and reading through remarks.",
+        "core_problem": "Knowing only the overall difference is not enough to tell which records need review. For each record HR needs both quarterly totals, the monthly estimates, the original remarks and the billing period. Amount differences, name conflicts and records that cannot be matched reliably must also be kept separate, so that a matching problem is not read as a missed estimate, a resignation or a transfer.",
+        "solution": "A Windows desktop tool that processes everything locally. It first matches on passport number plus a consistent name, then pairs the remaining records only where confirmed name rules give a unique match in both directions. Ambiguous cases and name conflicts are kept as exceptions and never guessed. Results appear one record per row in an \"All records\" view with exception filters and access to the source data, and export to Excel in the same structure. Whether a fee is correct, why it differs, and which month or unit it belongs to remain HR's decisions.",
+        "process": [
+          "Clarified how HR and Finance review the data, and limited the tool to reading files, matching, totaling and organizing exceptions.",
+          "Read the actual Excel and TXT files to identify month sheets, personal details, bill summaries, original remarks and structural rows excluded from personal totals.",
+          "Confirmed with users the matching method, the name equivalence rules and how to handle records that cannot be matched reliably.",
+          "Built the local interface on a shared reconciliation result, so the screen and the exported Excel use the same data.",
+          "Verified totals, differences, name exceptions and source locations against real attachments, and used test data for duplicates, one-sided records, invalid amounts and non-zero adjustments.",
+          "Simplified the report based on user feedback, keeping the summary, all records and source details, with exceptions viewed through filters.",
+          "Completed Windows packaging, self-checks and user testing, and delivered the full package with an illustrated user guide."
+        ],
+        "features": [
+          {
+            "name": "Reads both sources",
+            "desc": "Supports HR .xls/.xlsx files with three month sheets and the Ministry of Labor's CP950-encoded TXT detail file."
+          },
+          {
+            "name": "Passport and name matching",
+            "desc": "Checks passport and name first, then handles records with different passport numbers only under a two-way unique name rule. Employee ID is shown for reference only."
+          },
+          {
+            "name": "Name variant recognition",
+            "desc": "Ignores case, word order, extra spaces, periods and apostrophes according to confirmed rules, while keeping the original text."
+          },
+          {
+            "name": "Quarterly amount comparison",
+            "desc": "Totals the monthly HR estimates and the TXT personal details. The difference is always Ministry of Labor amount minus HR estimate."
+          },
+          {
+            "name": "Exception filters",
+            "desc": "Separates amount differences, name conflicts, data errors, unmatchable records and matching amounts, so staff can focus on what needs review."
+          },
+          {
+            "name": "Source data in one place",
+            "desc": "For each record, shows monthly unit, amount, remarks and name, plus each TXT billing period, fee and source location."
+          },
+          {
+            "name": "Excel export",
+            "desc": "Produces three sheets: summary, all records and source details. On-screen filters do not affect the full export."
+          },
+          {
+            "name": "Bill reminders",
+            "desc": "Charges, adjustments and amount payable are shown separately. A non-zero adjustment prompts HR to confirm it and is not allocated automatically."
+          },
+          {
+            "name": "Standalone, no installation",
+            "desc": "The Windows build includes its runtime. Unzip and double-click; daily use needs no internet connection or development tools."
+          }
+        ],
+        "ai_usage": [
+          "Turning verbally described needs into defined data fields, matching rules, exception categories and test cases.",
+          "Inspecting source data structures, writing the reading and reconciliation code, and cross-checking output against the attachments.",
+          "Adjusting the interface and report from user feedback so the clues for each record appear together.",
+          "Analyzing Windows build logs, fixing packaging compatibility issues and producing the illustrated user guide.",
+          "AI is used for development and documentation only. The finished tool runs locally on fixed rules, calls no AI API and does not use AI to decide why amounts differ."
+        ],
+        "tools": [
+          {
+            "name": "Codex",
+            "desc": "Requirements, development, data verification, troubleshooting and documentation."
+          },
+          {
+            "name": "Python and Tkinter",
+            "desc": "Local reconciliation logic and a Traditional Chinese desktop interface."
+          },
+          {
+            "name": "xlrd and openpyxl",
+            "desc": "Read the Excel data and generate a new Excel review report."
+          },
+          {
+            "name": "PyInstaller",
+            "desc": "Packages the program and its runtime into a portable Windows build."
+          },
+          {
+            "name": "Automated tests and attachment checks",
+            "desc": "Verify matching, totals, source traceability, exception handling and export results."
+          }
+        ],
+        "results": [
+          "Windows packaging is complete. Users report that launching, reconciliation, exception filtering and Excel export tested normally.",
+          "Verified on the provided April to June 2026 data: the HR quarterly estimate totals NT$2,198,186, the TXT personal details total NT$2,200,186, and the overall difference is NT$2,000.",
+          "This batch produced 371 records: 364 with matching amounts, 2 amount differences, 3 name conflicts and 2 unmatchable. These are verification results for that batch, not fixed counts.",
+          "The interface and the export share one result set, preserving original amounts, remarks, names, billing periods and source locations. Input files are not modified.",
+          "A plain-language illustrated guide covers selecting files, reconciling, exporting, and unchecking \"matching amount\" in Excel to see the exceptions."
+        ],
+        "value": [
+          {
+            "name": "For HR",
+            "desc": "Brings amounts and remarks from two files together, reducing repeated searching and manual totaling so review effort goes to the exceptions."
+          },
+          {
+            "name": "For Finance",
+            "desc": "Receives review data with both amounts, sources and specific exceptions, making it easier to confirm differences and next steps with HR."
+          },
+          {
+            "name": "For the company",
+            "desc": "Turns a routine check into a reusable, traceable tool. Data stays on the local machine, with less dependence on one person's manual method."
+          }
+        ],
+        "extensions": [
+          "As long as the source formats and rules stay the same, each quarter's Excel and TXT files can be dropped in to run the reconciliation again.",
+          "The approach of reading sources, matching explicitly, comparing totals, filtering exceptions and keeping evidence can extend to other estimate-versus-actual fee checks.",
+          "Other fees or data formats require reconfirming fields, identifiers, calculation scope and exception definitions, then adjusting and re-verifying the program."
+        ],
+        "limitations": [
+          "This is a review aid. It does not recalculate government rates, or decide the cause of a difference, hiring or departure, transfers, links between old and new passports, or fee attribution.",
+          "Name matching uses only confirmed equivalence rules and two-way unique conditions. Identity is never guessed from similarity scores or equal amounts; multiple candidates stay pending.",
+          "When the same passport shows a name conflict, the difference is for reference only. A record missing on one side is not treated as a confirmed zero or an omission.",
+          "Keep all files in the program folder. Do not copy only the exe or delete required components.",
+          "If required fields, formats or rules in the Ministry of Labor TXT or the HR Excel change, notify Digital Development to assess, update and re-verify the program.",
+          "The build targets Windows 11 x64. Other Windows versions and computers without a development environment still need to be confirmed by actual testing.",
+          "Real HR data and screenshots contain personal information and should be de-identified before any public case study or demo.",
+          "Time spent manually versus with the program was not measured, so no fixed hours saved or efficiency percentage is claimed."
+        ],
+        "success_key": "First separate three questions: whether records can be matched reliably, whether the amounts differ, and how the cause of a difference is judged. Then put the evidence HR needs into the same record. Refining rules and presentation with real attachments and user feedback, and keeping the desktop interface, Excel export and user guide consistent, is what let the tool fit into the team's existing workflow.",
+        "keywords": [
+          "Migrant workers",
+          "Employment security fee",
+          "HR",
+          "Financial reconciliation",
+          "Excel",
+          "TXT",
+          "Name matching",
+          "Amount differences",
+          "Exception review",
+          "Standalone",
+          "Offline",
+          "Windows",
+          "No installation",
+          "AI-assisted development"
+        ]
+      },
+      "zh-CN": {
+        "title": "移工就业安定费核对工具",
+        "summary": "人资每月用 Excel 预估移工就业安定费，收到劳动部每季提供的 TXT 明细后，需要逐人确认金额差异。此工具将读档、配对、加总与异常整理做成 Windows 单机程序，让同仁选取两份文件后，就能查看结果并导出 Excel。每笔案件集中呈现两边金额、原始备注、计费期间与异常说明，协助人资查明原因、整理回复财务所需的数据。",
+        "category": [
+          "流程自动化",
+          "数据整合与分析"
+        ],
+        "unit_request": "人资单位",
+        "unit_owner": "数位发展部",
+        "author": "陳姸惠",
+        "status": "已完成 Windows 测试版本，用户回报核对及导出操作正常。",
+        "region": "台湾",
+        "problem_background": "人资按月编列移工就业安定费预估，劳动部则按季提供帐单及个人费用明细。当财务发现实际费用与预估金额不一致时，需要人资说明差异。两份数据的格式、名单顺序与计费明细不同，同一个人也可能有不同护照号码或姓名写法，人工核对时必须反复查找、加总及翻阅备注。",
+        "core_problem": "只知道整体差额，还不足以判断哪些数据需要查核。人资需要看见每笔案件两边的季度合计、各月预估、原始备注与计费期间；同时也必须区分金额差异、姓名冲突与无法可靠配对的数据，避免将配对问题直接当成漏估、离职或转调原因。",
+        "solution": "创建完全在本机处理的 Windows 桌面工具。先以护照号码与一致姓名配对，再将剩余数据依已确认的姓名规则进行双向唯一配对；有歧义或姓名冲突时保留异常，不自行猜测。结果以「全部核对」一案一列呈现，提供异常类型筛选及原始数据查看，并导出相同结构的 Excel。费用是否正确、差异原因及月份或单位归属，仍由人资判断。",
+        "process": [
+          "厘清人资与财务的查核情境，确认工具只协助读档、配对、加总及整理异常。",
+          "实际读取 Excel 与 TXT，辨识月份分页、个人明细、帐单摘要、原始备注及不纳入人员合计的结构列。",
+          "与用户确认配对方式、姓名一致规则及无法可靠配对时的处理方式。",
+          "实作本机界面与共用核对结果，让画面及导出 Excel 使用相同数据。",
+          "用实际附件核对加总、差额、姓名异常与来源位置，另以测试数据验证重复、单边缺数据、无效金额及非零调整金额。",
+          "依用户回馈简化报表，保留摘要、全部核对与来源明细，让同仁以筛选方式查看异常。",
+          "完成 Windows 打包、自我检查与用户操作测试，提供整包交付方式及图解使用手册。"
+        ],
+        "features": [
+          {
+            "name": "读取两种来源",
+            "desc": "支援人资 .xls、.xlsx 三个月份分页，以及劳动部 CP950 编码 TXT 明细。"
+          },
+          {
+            "name": "护照与姓名配对",
+            "desc": "先核对护照及姓名，再依双向唯一的姓名规则处理不同护照数据；工号只作查核资讯。"
+          },
+          {
+            "name": "姓名写法辨识",
+            "desc": "依已确认规则忽略大小写、字词顺序、多余空白、句点及撇号，并保留原文。"
+          },
+          {
+            "name": "季度金额比较",
+            "desc": "加总各月人资预估与 TXT 个人明细，差额统一为「劳动部金额减人资预估」。"
+          },
+          {
+            "name": "异常筛选",
+            "desc": "区分金额异常、姓名冲突、数据异常、无法比对及金额一致，方便同仁聚焦需要查核的案件。"
+          },
+          {
+            "name": "原始数据集中查看",
+            "desc": "同一案件可查看各月单位、金额、备注、姓名，以及 TXT 每段计费起迄、费用与来源位置。"
+          },
+          {
+            "name": "Excel 导出",
+            "desc": "产生摘要、全部核对与来源明细三个分页；画面筛选不影响完整导出。"
+          },
+          {
+            "name": "帐单提醒",
+            "desc": "帐款、调整与应缴金额分开显示；调整金额非零时提醒人资确认，不自动分摊。"
+          },
+          {
+            "name": "单机免安装交付",
+            "desc": "Windows 成品包含必要执行环境，完整解压后双击使用，日常核对不需连网或安装开发工具。"
+          }
+        ],
+        "ai_usage": [
+          "协助将口语需求整理成明确的数据字段、配对规则、异常分类与验证案例。",
+          "协助检查来源数据结构、撰写读档与核对程序，并以附件交叉检查输出结果。",
+          "配合用户回馈调整界面与报表，让同一笔案件的查核线索集中呈现。",
+          "协助分析 Windows 建置记录、修正打包兼容问题，并制作图解使用手册。",
+          "AI 用于开发与文档制作；完成后的核对工具依固定规则在本机执行，不调用 AI API，也不使用 AI 自动判定差异原因。"
+        ],
+        "tools": [
+          {
+            "name": "Codex",
+            "desc": "协助需求整理、程序开发、数据验证、问题排查与文档制作。"
+          },
+          {
+            "name": "Python 与 Tkinter",
+            "desc": "创建本机核对逻辑及繁体中文桌面界面。"
+          },
+          {
+            "name": "xlrd 与 openpyxl",
+            "desc": "读取 Excel 数据并产生新的 Excel 查核报表。"
+          },
+          {
+            "name": "PyInstaller",
+            "desc": "将程序与必要执行环境封装成 Windows 可携式成品。"
+          },
+          {
+            "name": "自动化测试与附件验证工具",
+            "desc": "检查配对、加总、来源追溯、异常处理及导出结果。"
+          }
+        ],
+        "results": [
+          "已完成 Windows 打包，用户回报程序打开、文件核对、异常筛选及 Excel 导出测试正常。",
+          "以提供的 2026 年 4 至 6 月数据验证，人资季度预估合计为 2,198,186 元，TXT 个人明细合计为 2,200,186 元，整体差额为 2,000 元。",
+          "本次附件整理为 371 件核对案件，其中 364 件金额一致、2 件金额异常、3 件姓名冲突、2 件无法比对；这些是该批数据的验证结果，不是程序固定笔数。",
+          "已完成界面与导出结果共用，保留原始金额、备注、姓名、计费期间及来源位置，输入文件不被修改。",
+          "已提供口语化图解手册，说明选档、核对、导出，以及在 Excel 取消勾选「金额一致」来查看异常。"
+        ],
+        "value": [
+          {
+            "name": "对人资单位",
+            "desc": "将分散在两份文件中的金额与备注集中整理，减少反复查找与手动加总，让查核工作聚焦在异常案件。"
+          },
+          {
+            "name": "对财务单位",
+            "desc": "取得有两边金额、来源及具体异常的查核数据，方便与人资确认差异及后续处理。"
+          },
+          {
+            "name": "对公司",
+            "desc": "将例行核对方式转为可重复使用、可追溯的作业工具，数据留在本机处理，减少对特定同仁人工整理方式的依赖。"
+          }
+        ],
+        "extensions": [
+          "在来源格式及核对规则不变的前提下，每季换上该季的 Excel 与 TXT，即可继续执行核对作业。",
+          "可将「读取来源、明确配对、加总比较、异常筛选、保留证据」的方式，延伸至其他预估与实际费用核对情境。",
+          "若要套用其他费用或数据格式，须重新确认字段、识别方式、计算范围与异常定义，再调整程序及验证。"
+        ],
+        "limitations": [
+          "工具是查核辅助，不重算政府费率，也不自行判断差异原因、到离职、转调、新旧护照关系或费用归属。",
+          "姓名配对仅采已确认的等价规则及双向唯一条件，不用相似度百分比或相同金额猜测身份；有多个候选时保留待查。",
+          "同护照出现姓名冲突时，差额仅供参考；单边找不到数据时，不将缺侧当作已确认的零元或漏列。",
+          "请保留程序文件夹的全部文件，不可只拷贝 exe 或删除必要组件。",
+          "劳动部 TXT、人资 Excel 的必要字段、格式或核对条件变更时，须通知数发协助评估、更新程序并重新验证。",
+          "目前以 Windows 11 x64 为建置目标；其他 Windows 版本及无开发环境电脑的使用情况，仍须依实际测试确认。",
+          "真实人资数据与操作截屏包含个人资讯，公开案例或展示前应先去识别化。",
+          "本案例未量测人工与程序作业的工时差异，因此不宣称固定节省时数或效率提升百分比。"
+        ],
+        "success_key": "先把「能否可靠配对」「金额是否不同」与「差异原因如何判断」分清楚，再把人资需要的查核证据放在同一案件中。通过实际附件及用户回馈调整规则与呈现方式，并让单机界面、Excel 导出及使用手册一致，工具才能融入同仁原本的工作流程。",
+        "keywords": [
+          "移工",
+          "就业安定费",
+          "人资",
+          "财务核对",
+          "Excel",
+          "TXT",
+          "姓名配对",
+          "金额差异",
+          "异常查核",
+          "单机版",
+          "离线",
+          "Windows",
+          "免安装",
+          "AI 辅助开发"
+        ]
+      }
+    },
+    "screenshots": [
+      "assets/migrant-worker-fee-check-cover.jpg"
+    ]
+  },
+  {
+    "id": "case-078",
+    "number": 78,
+    "updated": "2026.12",
+    "video": [],
+    "url": "https://honchuan-tender-demo.vercel.app",
+    "i18n": {
+      "zh": {
+        "title": "宏全招標系統",
+        "summary": "把東南亞採購中心原本用 Email、Word 標單與多份 Excel 手動進行的招標流程（邀標、廠商報價、開標比價、多輪議價、決標分配、結案），整合成一個線上系統。廠商在網站上看標單並直接報價，截止前任何內部人員都看不到金額；開標後系統自動依標案匯率換算台幣、排出最低價與第二低價，並產出與公司現行格式一致的「開標比價表」與「招標作業預算及結標價格表」Excel。",
+        "category": [
+          "流程自動化",
+          "管理與業務工具"
+        ],
+        "unit_request": "東南亞採購中心",
+        "unit_owner": "數位發展部",
+        "author": "陳姸惠",
+        "status": "已完成測試版本，採購驗收試用中",
+        "region": "東南亞（印尼、泰國、緬甸、越南），可延伸至其他地區",
+        "problem_background": "東南亞各廠的紙箱、蝴蝶籠等物料每半年或每年招標一次，一案常有 8 家以上廠商、十幾個品項與交貨地，議價最多到第 6 輪。過去採購用 Email 寄出 Word 標單，廠商回傳 Excel 或 Word，採購再把每家每輪的報價手動貼進比價表，換算多種幣別（USD、IDR、THB、VND 等）後排名，最後另外做結標價格表送簽。",
+        "core_problem": "- 報價分散在信件與附件中，整理耗時，容易貼錯格、漏掉某家或某輪。\n- 多幣別換算與排名靠手動公式，每輪重做一次。\n- 截止前金額保密只能靠人為約束，缺少系統紀錄。\n- 議價目標價、入圍名單、分配數量與結案資料沒有集中保存，事後追查困難。",
+        "solution": "建立線上招標平台：採購在系統建標（品項、交貨地、數量、匯率、受邀廠商），廠商用自己的帳號登入英文介面報價或上傳報價 Excel。截止前資料庫直接拒絕任何人讀取金額；採購按下開標後，系統自動比價、標出最低與第二低價、建議下一輪目標價，議價、分配、結案全程在系統完成，並一鍵產出公司格式的 Excel 報表。",
+        "process": [
+          "採購建立標案：選品項與交貨地、填數量與歷史價、設定標案匯率、勾選受邀廠商",
+          "發標後廠商登入確認公司資料，在網站填價或上傳報價 Excel，截止前可隨時修改",
+          "截止後採購正式開標，系統自動換算台幣並排名",
+          "依比價結果勾選入圍廠商、設定統一目標價，進行下一輪議價（最多 6 輪）",
+          "結束議價後分配各項目得標廠商與數量，系統驗算數量與金額一致",
+          "確認結案，凍結結案資料並下載預算及結標價格表、開標比價表"
+        ],
+        "features": [
+          {
+            "name": "線上報價",
+            "desc": "廠商英文介面，網站填價或上傳 Excel，醒目倒數提醒截止時間"
+          },
+          {
+            "name": "開標保密",
+            "desc": "截止前與開標前，採購與稽核都看不到金額，由資料庫權限強制執行"
+          },
+          {
+            "name": "自動比價",
+            "desc": "多幣別依標案匯率換算台幣，最低價綠底、第二低價黃底，並計算對現行與前次得標價的差異"
+          },
+          {
+            "name": "多輪議價",
+            "desc": "每輪選入圍廠商、設定統一目標價，未入圍者自動退出，歷史報價保留"
+          },
+          {
+            "name": "決標分配與驗算",
+            "desc": "逐項分配數量與比例，數量或金額不一致時不能結案"
+          },
+          {
+            "name": "公司格式報表",
+            "desc": "一鍵產出與現行格式一致的開標比價表、預算及結標價格表 Excel"
+          },
+          {
+            "name": "帳號與權限",
+            "desc": "採購、採購主管、稽核、稽核主管、超級管理者分權；帳號可停用不可刪除，異動全程留紀錄"
+          },
+          {
+            "name": "案件人員與移交",
+            "desc": "協辦採購、指派稽核、人員離職時可移交案件"
+          },
+          {
+            "name": "操作紀錄",
+            "desc": "開標、議價、結案、修訂等每個動作都記錄操作者與時間"
+          }
+        ],
+        "ai_usage": [
+          "用 Claude Code 依需求文件（規格、設計、任務清單）撰寫與修改全部程式，需求變更時同步更新文件",
+          "讀取公司現有的比價表、結標價格表 Excel，讓系統產出的報表格式與原本一致",
+          "自動撰寫並執行測試（含連線測試資料庫的權限測試），確認開標保密、帳號權限等規則確實生效",
+          "協助整理採購試用回饋，先提出需求、做法選項與風險，再決定是否修改"
+        ],
+        "tools": [
+          {
+            "name": "Claude Code",
+            "desc": "撰寫程式、測試、文件與部署"
+          },
+          {
+            "name": "Spectra",
+            "desc": "以規格驅動開發，管理需求、設計與任務進度"
+          },
+          {
+            "name": "Next.js",
+            "desc": "網站前後端"
+          },
+          {
+            "name": "Supabase",
+            "desc": "資料庫、登入與權限控管（報價保密由資料庫權限規則把關）"
+          },
+          {
+            "name": "Vercel",
+            "desc": "網站部署，分為測試網站與展示版"
+          },
+          {
+            "name": "ExcelJS",
+            "desc": "產出公司格式的 Excel 報表與讀取廠商上傳的報價單"
+          }
+        ],
+        "results": [
+          "完成從建標、報價、開標、議價、決標到結案的完整流程，測試網站與展示版均已上線",
+          "匯入印尼紙箱招標的實際資料（12 個項目、8 家廠商、3 輪報價）於測試環境驗證比價與分配",
+          "系統產出的開標比價表、預算及結標價格表與公司原本的 Excel 格式一致",
+          "建立自動測試，涵蓋開標保密、廠商只能看自家報價、帳號權限範圍等規則",
+          "採購已進行試用，依回饋調整標單語言、幣別小數位數、時間標示與倒數等細節"
+        ],
+        "value": [
+          {
+            "name": "對業務單位",
+            "desc": "採購不必再從信件整理報價、手動換算排名，每輪議價的比價表即時產生"
+          },
+          {
+            "name": "對客戶",
+            "desc": "廠商有固定的英文報價入口，截止時間清楚，可隨時查看與修改自己的報價"
+          },
+          {
+            "name": "對公司",
+            "desc": "報價保密與每個操作都有系統紀錄，稽核可直接查閱，人員異動時案件可移交不中斷"
+          }
+        ],
+        "extensions": [
+          "其他物料（塑膠托盤、包材、設備零件）只要是「品項 × 交貨地」逐項報價，都可直接套用",
+          "擴展到大陸、台灣等其他地區的採購單位",
+          "延伸稽核彙整表、預算與節省金額統計等管理報表"
+        ],
+        "limitations": [
+          "目前適用「品項 × 交貨地」逐項報價的標案；設備、工程、保險等一案一個總價的案件尚未支援",
+          "系統不寄信，邀請廠商與交付帳號密碼仍由採購以公司方式進行",
+          "結案前仍需採購人工確認分配與簽核人，系統只負責驗算與產出報表",
+          "目前為測試環境，正式上線前需完成採購驗收"
+        ],
+        "success_key": "先做可操作的展示版讓採購確認畫面與流程，再依確認結果開發正式系統；採購每次試用的回饋都先討論需求、做法與風險後才修改。報價保密與權限規則放在資料庫層級強制執行，並用自動測試持續驗證。",
+        "keywords": [
+          "線上招標",
+          "比價",
+          "議價",
+          "決標",
+          "採購數位化",
+          "開標保密",
+          "多幣別",
+          "Excel 報表",
+          "東南亞採購"
+        ]
+      },
+      "en": {
+        "title": "Honchuan Tender System",
+        "summary": "The Southeast Asia Procurement Center used to run tenders by hand with email, Word bid documents and multiple Excel files: invitations, vendor quotes, bid opening and comparison, multi-round negotiation, award allocation and closing. This online system brings the whole flow together. Vendors read the bid documents and quote on the website, and no internal user can see the amounts before the deadline. After opening, the system converts quotes to TWD at the tender's exchange rates, ranks the lowest and second-lowest prices, and produces the bid comparison sheet and the budget and final price sheet in the company's existing Excel formats.",
+        "category": [
+          "Process Automation",
+          "Management & Business Tools"
+        ],
+        "unit_request": "Southeast Asia Procurement Center",
+        "unit_owner": "Digital Development Department",
+        "author": "Yen-Hui Chen",
+        "status": "Test version completed; in acceptance trial with Procurement",
+        "region": "Southeast Asia (Indonesia, Thailand, Myanmar, Vietnam), extendable to other regions",
+        "problem_background": "Plants in Southeast Asia tender materials such as cartons and cage pallets every six or twelve months. One tender often has 8 or more vendors, over a dozen items and delivery sites, and up to 6 negotiation rounds. Buyers used to email Word bid documents, receive Excel or Word replies, paste every vendor's quote for every round into a comparison sheet, convert currencies (USD, IDR, THB, VND and others), rank them, and then prepare a separate final price sheet for approval.",
+        "core_problem": "- Quotes were scattered across emails and attachments; compiling them was slow and it was easy to paste into the wrong cell or miss a vendor or round.\n- Currency conversion and ranking relied on manual formulas, redone every round.\n- Keeping amounts confidential before the deadline depended on people, with no system record.\n- Target prices, shortlists, allocated quantities and closing data were not kept in one place, making later tracing difficult.",
+        "solution": "An online tender platform. Procurement creates the tender (items, delivery sites, quantities, exchange rates, invited vendors), and vendors sign in with their own account to quote through an English interface or upload a quote in Excel. Before the deadline the database refuses any read of the amounts. Once Procurement opens the bids, the system compares prices, marks the lowest and second-lowest and suggests a target price for the next round. Negotiation, allocation and closing all happen in the system, with one-click Excel reports in the company format.",
+        "process": [
+          "Procurement creates the tender: items and delivery sites, quantities and historical prices, exchange rates and invited vendors.",
+          "After publishing, vendors sign in, confirm their company details, and enter prices online or upload a quote in Excel. Quotes can be edited until the deadline.",
+          "After the deadline, Procurement formally opens the bids and the system converts to TWD and ranks them.",
+          "Based on the comparison, Procurement shortlists vendors, sets a common target price and runs the next negotiation round (up to 6 rounds).",
+          "When negotiation ends, winning vendors and quantities are allocated per item and the system checks that quantities and amounts reconcile.",
+          "On closing, the data is frozen and the budget and final price sheet and the bid comparison sheet can be downloaded."
+        ],
+        "features": [
+          {
+            "name": "Online quoting",
+            "desc": "English interface for vendors, online entry or Excel upload, with a prominent countdown to the deadline."
+          },
+          {
+            "name": "Sealed bids",
+            "desc": "Procurement and Audit cannot see amounts before the deadline and bid opening, enforced by database permissions."
+          },
+          {
+            "name": "Automatic comparison",
+            "desc": "Converts multiple currencies to TWD at the tender's rates, marks the lowest price in green and the second-lowest in yellow, and calculates the difference from current and previous award prices."
+          },
+          {
+            "name": "Multi-round negotiation",
+            "desc": "Each round selects shortlisted vendors and sets a common target price. Vendors not shortlisted drop out automatically and past quotes are kept."
+          },
+          {
+            "name": "Award allocation and checks",
+            "desc": "Allocates quantities and shares per item. The tender cannot be closed if quantities or amounts do not reconcile."
+          },
+          {
+            "name": "Company-format reports",
+            "desc": "One click produces the bid comparison sheet and the budget and final price sheet in the existing Excel formats."
+          },
+          {
+            "name": "Accounts and permissions",
+            "desc": "Separate roles for buyer, procurement manager, auditor, audit manager and super admin. Accounts can be disabled but not deleted, and every change is logged."
+          },
+          {
+            "name": "Case staff and handover",
+            "desc": "Supports co-buyers and assigned auditors, and cases can be handed over when someone leaves."
+          },
+          {
+            "name": "Activity log",
+            "desc": "Every action, including opening, negotiation, closing and revision, is recorded with the user and time."
+          }
+        ],
+        "ai_usage": [
+          "Claude Code wrote and revised all code from the requirement documents (specs, design, task list), updating the documents as requirements changed.",
+          "Read the company's existing comparison and final price Excel files so the generated reports match the original formats.",
+          "Wrote and ran automated tests, including permission tests against a test database, to confirm that sealed-bid and account rules actually hold.",
+          "Helped organize feedback from the procurement trial, laying out the need, options and risks before deciding whether to change anything."
+        ],
+        "tools": [
+          {
+            "name": "Claude Code",
+            "desc": "Coding, testing, documentation and deployment"
+          },
+          {
+            "name": "Spectra",
+            "desc": "Spec-driven development for managing requirements, design and task progress"
+          },
+          {
+            "name": "Next.js",
+            "desc": "Website front end and back end"
+          },
+          {
+            "name": "Supabase",
+            "desc": "Database, sign-in and access control; quote confidentiality is enforced by database permission rules"
+          },
+          {
+            "name": "Vercel",
+            "desc": "Website deployment, split into a test site and a demo"
+          },
+          {
+            "name": "ExcelJS",
+            "desc": "Generates company-format Excel reports and reads quotes uploaded by vendors"
+          }
+        ],
+        "results": [
+          "Completed the full flow from tender creation through quoting, opening, negotiation, award and closing. Both the test site and the demo are online.",
+          "Imported real data from an Indonesian carton tender (12 items, 8 vendors, 3 rounds of quotes) to verify comparison and allocation in the test environment.",
+          "The generated bid comparison sheet and budget and final price sheet match the company's original Excel formats.",
+          "Built automated tests covering sealed bids, vendors seeing only their own quotes, and the scope of account permissions.",
+          "Procurement has trialed the system, and details such as bid document language, currency decimals, time labels and the countdown were adjusted from their feedback."
+        ],
+        "value": [
+          {
+            "name": "For the business unit",
+            "desc": "Buyers no longer compile quotes from emails or convert and rank them by hand; the comparison sheet for each round is generated immediately."
+          },
+          {
+            "name": "For customers",
+            "desc": "Vendors have a fixed English entry point for quoting, a clear deadline, and can view and edit their own quotes at any time."
+          },
+          {
+            "name": "For the company",
+            "desc": "Quote confidentiality and every action are on record, Audit can review them directly, and cases can be handed over without interruption when staff change."
+          }
+        ],
+        "extensions": [
+          "Other materials (plastic pallets, packaging, equipment parts) can use it directly as long as they are quoted per item and delivery site.",
+          "Extend to procurement units in other regions such as Mainland China and Taiwan.",
+          "Add management reports such as audit summaries and budget and savings statistics."
+        ],
+        "limitations": [
+          "Currently fits tenders quoted per item and delivery site. Single-total-price cases such as equipment, construction or insurance are not supported yet.",
+          "The system does not send email. Inviting vendors and delivering account credentials is still done by Procurement through company channels.",
+          "Procurement still confirms the allocation and approvers manually before closing; the system only checks the figures and produces the reports.",
+          "This is currently a test environment. Procurement acceptance is required before go-live."
+        ],
+        "success_key": "Start with a working demo so Procurement can confirm the screens and flow, then build the real system on what was confirmed. Every piece of trial feedback is discussed for need, approach and risk before any change. Quote confidentiality and permission rules are enforced at the database level and continuously verified by automated tests.",
+        "keywords": [
+          "Online tendering",
+          "Price comparison",
+          "Negotiation",
+          "Award",
+          "Procurement digitalization",
+          "Sealed bids",
+          "Multi-currency",
+          "Excel reports",
+          "Southeast Asia procurement"
+        ]
+      },
+      "zh-CN": {
+        "title": "宏全招标系统",
+        "summary": "把东南亚采购中心原本用 Email、Word 标单与多份 Excel 手动进行的招标流程（邀标、厂商报价、开标比价、多轮议价、决标分配、结案），整合成一个线上系统。厂商在网站上看标单并直接报价，截止前任何内部人员都看不到金额；开标后系统自动依标案汇率换算台币、排出最低价与第二低价，并产出与公司现行格式一致的「开标比价表」与「招标作业预算及结标价格表」Excel。",
+        "category": [
+          "流程自动化",
+          "管理与业务工具"
+        ],
+        "unit_request": "东南亚采购中心",
+        "unit_owner": "数位发展部",
+        "author": "陳姸惠",
+        "status": "已完成测试版本，采购验收试用中",
+        "region": "东南亚（印尼、泰国、缅甸、越南），可延伸至其他地区",
+        "problem_background": "东南亚各厂的纸箱、蝴蝶笼等物料每半年或每年招标一次，一案常有 8 家以上厂商、十几个品项与交货地，议价最多到第 6 轮。过去采购用 Email 寄出 Word 标单，厂商回传 Excel 或 Word，采购再把每家每轮的报价手动贴进比价表，换算多种币别（USD、IDR、THB、VND 等）后排名，最后另外做结标价格表送签。",
+        "core_problem": "- 报价分散在信件与附件中，整理耗时，容易贴错格、漏掉某家或某轮。\n- 多币别换算与排名靠手动公式，每轮重做一次。\n- 截止前金额保密只能靠人为约束，缺少系统记录。\n- 议价目标价、入围名单、分配数量与结案数据没有集中保存，事后追查困难。",
+        "solution": "创建线上招标平台：采购在系统建标（品项、交货地、数量、汇率、受邀厂商），厂商用自己的帐号登录英文界面报价或上传报价 Excel。截止前数据库直接拒绝任何人读取金额；采购按下开标后，系统自动比价、标出最低与第二低价、建议下一轮目标价，议价、分配、结案全程在系统完成，并一键产出公司格式的 Excel 报表。",
+        "process": [
+          "采购创建标案：选品项与交货地、填数量与历史价、设置标案汇率、勾选受邀厂商",
+          "发标后厂商登录确认公司数据，在网站填价或上传报价 Excel，截止前可随时修改",
+          "截止后采购正式开标，系统自动换算台币并排名",
+          "依比价结果勾选入围厂商、设置统一目标价，进行下一轮议价（最多 6 轮）",
+          "结束议价后分配各项目得标厂商与数量，系统验算数量与金额一致",
+          "确认结案，冻结结案数据并下载预算及结标价格表、开标比价表"
+        ],
+        "features": [
+          {
+            "name": "线上报价",
+            "desc": "厂商英文界面，网站填价或上传 Excel，醒目倒数提醒截止时间"
+          },
+          {
+            "name": "开标保密",
+            "desc": "截止前与开标前，采购与稽核都看不到金额，由数据库权限强制执行"
+          },
+          {
+            "name": "自动比价",
+            "desc": "多币别依标案汇率换算台币，最低价绿底、第二低价黄底，并计算对现行与前次得标价的差异"
+          },
+          {
+            "name": "多轮议价",
+            "desc": "每轮选入围厂商、设置统一目标价，未入围者自动退出，历史报价保留"
+          },
+          {
+            "name": "决标分配与验算",
+            "desc": "逐项分配数量与比例，数量或金额不一致时不能结案"
+          },
+          {
+            "name": "公司格式报表",
+            "desc": "一键产出与现行格式一致的开标比价表、预算及结标价格表 Excel"
+          },
+          {
+            "name": "帐号与权限",
+            "desc": "采购、采购主管、稽核、稽核主管、超级管理者分权；帐号可停用不可删除，异动全程留记录"
+          },
+          {
+            "name": "案件人员与移交",
+            "desc": "协办采购、指派稽核、人员离职时可移交案件"
+          },
+          {
+            "name": "操作记录",
+            "desc": "开标、议价、结案、修订等每个动作都记录操作者与时间"
+          }
+        ],
+        "ai_usage": [
+          "用 Claude Code 依需求文档（规格、设计、任务清单）撰写与修改全部程序，需求变更时同步更新文档",
+          "读取公司现有的比价表、结标价格表 Excel，让系统产出的报表格式与原本一致",
+          "自动撰写并执行测试（含连接测试数据库的权限测试），确认开标保密、帐号权限等规则确实生效",
+          "协助整理采购试用回馈，先提出需求、做法选项与风险，再决定是否修改"
+        ],
+        "tools": [
+          {
+            "name": "Claude Code",
+            "desc": "撰写程序、测试、文档与部署"
+          },
+          {
+            "name": "Spectra",
+            "desc": "以规格驱动开发，管理需求、设计与任务进度"
+          },
+          {
+            "name": "Next.js",
+            "desc": "网站前后端"
+          },
+          {
+            "name": "Supabase",
+            "desc": "数据库、登录与权限控管（报价保密由数据库权限规则把关）"
+          },
+          {
+            "name": "Vercel",
+            "desc": "网站部署，分为测试网站与展示版"
+          },
+          {
+            "name": "ExcelJS",
+            "desc": "产出公司格式的 Excel 报表与读取厂商上传的报价单"
+          }
+        ],
+        "results": [
+          "完成从建标、报价、开标、议价、决标到结案的完整流程，测试网站与展示版均已上线",
+          "导入印尼纸箱招标的实际数据（12 个项目、8 家厂商、3 轮报价）于测试环境验证比价与分配",
+          "系统产出的开标比价表、预算及结标价格表与公司原本的 Excel 格式一致",
+          "创建自动测试，涵盖开标保密、厂商只能看自家报价、帐号权限范围等规则",
+          "采购已进行试用，依回馈调整标单语言、币别小数字数、时间标示与倒数等细节"
+        ],
+        "value": [
+          {
+            "name": "对业务单位",
+            "desc": "采购不必再从信件整理报价、手动换算排名，每轮议价的比价表即时产生"
+          },
+          {
+            "name": "对客户",
+            "desc": "厂商有固定的英文报价入口，截止时间清楚，可随时查看与修改自己的报价"
+          },
+          {
+            "name": "对公司",
+            "desc": "报价保密与每个操作都有系统记录，稽核可直接查阅，人员异动时案件可移交不中断"
+          }
+        ],
+        "extensions": [
+          "其他物料（塑料托盘、包材、设备零件）只要是「品项 × 交货地」逐项报价，都可直接套用",
+          "扩展到大陆、台湾等其他地区的采购单位",
+          "延伸稽核汇总表、预算与节省金额统计等管理报表"
+        ],
+        "limitations": [
+          "目前适用「品项 × 交货地」逐项报价的标案；设备、工程、保险等一案一个总价的案件尚未支援",
+          "系统不寄信，邀请厂商与交付帐号密码仍由采购以公司方式进行",
+          "结案前仍需采购人工确认分配与签核人，系统只负责验算与产出报表",
+          "目前为测试环境，正式上线前需完成采购验收"
+        ],
+        "success_key": "先做可操作的展示版让采购确认画面与流程，再依确认结果开发正式系统；采购每次试用的回馈都先讨论需求、做法与风险后才修改。报价保密与权限规则放在数据库层级强制执行，并用自动测试持续验证。",
+        "keywords": [
+          "线上招标",
+          "比价",
+          "议价",
+          "决标",
+          "采购数字化",
+          "开标保密",
+          "多币别",
+          "Excel 报表",
+          "东南亚采购"
+        ]
+      }
+    },
+    "screenshots": [
+      "assets/honchuan-tender-cover.jpg"
+    ]
   }
 ]
