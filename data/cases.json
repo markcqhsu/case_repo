@@ -765,7 +765,7 @@
           "流程自動化",
           "資料整合與分析"
         ],
-        "unit_request": "宏全三廠",
+        "unit_request": "無菌三廠",
         "unit_owner": "數位發展部",
         "author": "徐馬克",
         "status": "實際測試與使用中",
@@ -864,7 +864,7 @@
           "Process Automation",
           "Data Integration & Analysis"
         ],
-        "unit_request": "Hon Chuan Plant 3",
+        "unit_request": "Aseptic Factory 3",
         "unit_owner": "Digital Development Department",
         "author": "Mark Hsu",
         "status": "In Actual Testing and Use",
@@ -963,7 +963,7 @@
           "流程自动化",
           "数据整合与分析"
         ],
-        "unit_request": "宏全三厂",
+        "unit_request": "无菌三厂",
         "unit_owner": "数位发展部",
         "author": "徐馬克",
         "status": "实际测试与使用中",
@@ -6191,7 +6191,7 @@
         "category": [
           "管理與業務工具"
         ],
-        "unit_request": "集團各事業單位",
+        "unit_request": "全集團",
         "unit_owner": "數位發展部",
         "author": "徐喬奎",
         "status": "正式上線",
@@ -6295,7 +6295,7 @@
         "category": [
           "Management & Business Tools"
         ],
-        "unit_request": "Group business units",
+        "unit_request": "Entire Group",
         "unit_owner": "Digital Development Department",
         "author": "徐喬奎",
         "status": "Live",
@@ -6399,7 +6399,7 @@
         "category": [
           "管理与业务工具"
         ],
-        "unit_request": "集团各事业单位",
+        "unit_request": "全集团",
         "unit_owner": "数位发展部",
         "author": "徐喬奎",
         "status": "正式上线",
@@ -7619,7 +7619,7 @@
           "管理與業務工具",
           "流程自動化"
         ],
-        "unit_request": "創新平台使用團隊",
+        "unit_request": "研發技術處",
         "unit_owner": "研發技術處",
         "author": "吳承運",
         "status": "已完成測試版本，待建立 Git checkpoint",
@@ -7735,7 +7735,7 @@
           "Management & Business Tools",
           "Process Automation"
         ],
-        "unit_request": "Innovation Platform User Team",
+        "unit_request": "R&D Technology Division",
         "unit_owner": "R&D Technology Division",
         "author": "Cheng-Yun Wu",
         "status": "Test version complete, pending Git checkpoint",
@@ -7851,7 +7851,7 @@
           "管理与业务工具",
           "流程自动化"
         ],
-        "unit_request": "创新平台使用团队",
+        "unit_request": "研发技术处",
         "unit_owner": "研发技术处",
         "author": "吳承運",
         "status": "已完成测试版本，待创建 Git checkpoint",
@@ -17380,7 +17380,7 @@
         "category": [
           "職安環保與訓練"
         ],
-        "unit_request": "全體員工",
+        "unit_request": "全集團",
         "unit_owner": "職安衛中心",
         "author": "陳芝妮",
         "status": "教育訓練教材及動畫完成",
@@ -17515,7 +17515,7 @@
         "category": [
           "EHS & Training"
         ],
-        "unit_request": "All employees",
+        "unit_request": "Entire Group",
         "unit_owner": "Occupational Safety & Health Center",
         "author": "陳芝妮",
         "status": "Training materials and animations completed",
@@ -17650,7 +17650,7 @@
         "category": [
           "职安环保与培训"
         ],
-        "unit_request": "全体员工",
+        "unit_request": "全集团",
         "unit_owner": "职安卫中心",
         "author": "陳芝妮",
         "status": "教育训练教材及动画完成",
@@ -18761,7 +18761,7 @@
           "管理與業務工具",
           "流程自動化"
         ],
-        "unit_request": "環保管理單位與各廠區承辦人（實際單位待確認）",
+        "unit_request": "職安衛中心",
         "unit_owner": "職安衛中心",
         "author": "林玟臻",
         "status": "案例規劃；實際建置與上線狀態待確認",
@@ -18891,7 +18891,7 @@
           "Management & Business Tools",
           "Process Automation"
         ],
-        "unit_request": "Environmental management unit and plant-level permit handlers (exact unit to be confirmed)",
+        "unit_request": "Occupational Safety & Health Center",
         "unit_owner": "Occupational Safety & Health Center",
         "author": "林玟臻",
         "status": "Case planning; actual build and launch status to be confirmed",
@@ -19021,7 +19021,7 @@
           "管理与业务工具",
           "流程自动化"
         ],
-        "unit_request": "环保管理单位与各厂区承办人（实际单位待确认）",
+        "unit_request": "职安卫中心",
         "unit_owner": "职安卫中心",
         "author": "林玟臻",
         "status": "案例规划；实际建置与上线状态待确认",
