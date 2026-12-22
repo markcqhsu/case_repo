@@ -31375,5 +31375,1392 @@
         399
       ]
     ]
+  },
+  {
+    "id": "case-079",
+    "number": 79,
+    "updated": "2026.12",
+    "video": [],
+    "url": "https://aiweb01.honchuan.com.tw/group-production-equipment/",
+    "i18n": {
+      "zh": {
+        "title": "集團生產設備資訊平台",
+        "summary": "把原本每季人工維護的設備清單 Excel 與標準產能表，轉成一個可搜尋、可追溯的內部網頁平台。集團各地區的設備數量、所在工廠、狀態與標準產能，主管與技術人員登入公司帳號即可查詢；移機、廠別更正與每一筆資料異動都會留下紀錄。整個平台從規格、程式、測試到內網部署，都以 AI 程式代理（Claude Code、Codex）協作完成。",
+        "category": [
+          "管理與業務工具",
+          "資料整合與分析"
+        ],
+        "unit_request": "研發技術處",
+        "unit_owner": "研發技術處",
+        "author": "吳承運",
+        "status": "正式上線",
+        "region": "台灣、中國、東南亞、非洲（集團各廠）",
+        "problem_background": "集團的生產設備清單與標準產能資料分散在多份 Excel，約每季由人工彙整更新一次。不同檔案的工廠名稱寫法不一、設備搬到別廠後歷史不易追查，產能表也與設備清單分開維護。主管要掌握「某類設備在哪些廠、有幾台」，往往需要等下一次彙整，或請人另外整理。",
+        "core_problem": "- 沒有單一可信的資料來源，同一台設備在不同檔案可能有不同的廠別或狀態。\n- 資料修改沒有紀錄，無法知道誰在什麼時候改了什麼。\n- 設備移機後只剩最新位置，搬遷歷程容易遺失。\n- 查詢與統計依賴人工整理，時效落後實際狀況。",
+        "solution": "建立一個部署在公司內網的設備資訊平台，以資料庫作為唯一的資料來源，Excel 改為受控的匯入與匯出介面。每台設備有固定不變的 ID，即使搬到其他工廠或地區，身分與歷史都能延續；目前所在工廠與移機歷程分開記錄。登入沿用公司 LDAP 帳號，依角色（Admin／維護者／檢視者）與負責地區控管可修改的範圍，所有異動都寫入變更紀錄。",
+        "process": [
+          "釐清範圍：先定義 V1 只做設備清單、標準產能查詢、移機與變更紀錄，避免一開始就膨脹成 MES 或保養系統。",
+          "打通部署：先完成內網路徑、容器、資料庫與 GitLab CI/CD 部署，再開始做功能。",
+          "建立資料模型：工廠使用與產品平台共用的固定代碼，設備分類各自有明確的產能公式與單位。",
+          "匯入資料：既有 Excel 經過驗證與差異預覽，確認後才寫入正式資料庫。",
+          "上線與迭代：接上公司 LDAP 登入與權限，之後依使用回饋陸續加入新功能。",
+          "每次更新：自動測試通過後，正式環境先備份資料庫、再升級結構、最後部署，確保可回復。"
+        ],
+        "features": [
+          {
+            "name": "設備總覽",
+            "desc": "依設備分類顯示各類台數，並以長條圖呈現各工廠分布，可依地區與狀態篩選。"
+          },
+          {
+            "name": "設備清單",
+            "desc": "依地區、分類、品牌與關鍵字快速查詢，清單依地區與工廠排序。"
+          },
+          {
+            "name": "設備詳細彈出視窗",
+            "desc": "在清單上點設備即彈出詳細資料，不必離開目前頁面。"
+          },
+          {
+            "name": "標準產能查詢",
+            "desc": "依各設備分類的固定公式（例如週期與穴數）計算每小時產能，並可跨設備查詢與比較。"
+          },
+          {
+            "name": "移機紀錄",
+            "desc": "記錄設備從哪個廠搬到哪個廠、原因與完成時間。"
+          },
+          {
+            "name": "變更紀錄",
+            "desc": "每一筆新增、修改、移機與廠別更正都有時間、內容與執行者。"
+          },
+          {
+            "name": "廠別更正",
+            "desc": "Admin 可修正登錄或匯入時的廠別錯誤，並與實際移機分開記錄。"
+          },
+          {
+            "name": "帳號權限與 Admin 管理",
+            "desc": "依角色與地區授權，主檔維護、近期登入、匯出紀錄與平台設定分頁管理。"
+          },
+          {
+            "name": "匯出與列印",
+            "desc": "Admin 可下載可列印的 Excel 報表與 CSV，每次匯出都會留下紀錄。"
+          },
+          {
+            "name": "多國語言與浮水印",
+            "desc": "支援 8 種語言介面，畫面帶有登入者浮水印，降低資料外流風險。"
+          }
+        ],
+        "ai_usage": [
+          "以 Claude Code 與 Codex 作為 AI 程式代理，從需求討論、撰寫規格、實作程式、撰寫測試到部署腳本全程協作。",
+          "以專案內的 AGENTS.md 作為兩個 AI 代理共用的規則，例如範圍邊界、部署限制與資料規則，避免 AI 自行擴大範圍。",
+          "每項新功能先寫進規格文件，經負責人核准後才實作，並以自動測試驗證。",
+          "由 AI 協助檢查資料匯入、權限與安全性，並在每次部署前後實際驗證正式環境。",
+          "開發與測試一律使用匿名化的示範資料，真實設備資料不進入 AI 開發用的測試資料。",
+          "平台本身不含 AI 問答，查詢結果全部來自資料庫中的核准資料。"
+        ],
+        "tools": [
+          {
+            "name": "Claude Code",
+            "desc": "主要 AI 程式代理，負責功能實作、測試、資料庫升級與部署驗證。"
+          },
+          {
+            "name": "Codex",
+            "desc": "AI 程式代理，參與早期規格、資料匯入與程式交叉檢查。"
+          },
+          {
+            "name": "React + TypeScript",
+            "desc": "網頁前端介面。"
+          },
+          {
+            "name": "Node.js + TypeScript",
+            "desc": "後端 API 與權限控管。"
+          },
+          {
+            "name": "PostgreSQL",
+            "desc": "設備、產能、移機與變更紀錄的資料庫。"
+          },
+          {
+            "name": "GitLab CI/CD + Docker",
+            "desc": "自動測試、建置映像檔，並部署到公司內網 aiweb01。"
+          },
+          {
+            "name": "公司 LDAP",
+            "desc": "沿用公司帳號登入，不另建帳密。"
+          },
+          {
+            "name": "Notion",
+            "desc": "專案進度與決策的同步備忘。"
+          }
+        ],
+        "results": [
+          "首批核准的 644 台設備、53 個工廠、14 種設備分類集中到同一個平台。",
+          "已正式上線於公司內網，使用公司帳號登入。",
+          "每筆資料異動、移機與匯出都可追溯到人與時間。",
+          "80 項自動測試在每次更新時執行；正式環境升級前自動備份資料庫。",
+          "介面支援 8 種語言，方便海外各廠同仁使用。"
+        ],
+        "value": [
+          {
+            "name": "對業務單位",
+            "desc": "主管可即時查詢各類設備在各廠的台數與狀態，不必等每季彙整。"
+          },
+          {
+            "name": "對技術人員",
+            "desc": "設備資料與標準產能在同一處查詢，移機與異動歷史清楚可查。"
+          },
+          {
+            "name": "對公司",
+            "desc": "建立設備資料的單一可信來源與稽核軌跡，也驗證了以 AI 程式代理快速開發內部系統的做法。"
+          }
+        ],
+        "extensions": [
+          "廠區產線導覽：以平面圖呈現各廠產線與設備位置，點設備即可查看資料（規劃中）。",
+          "附屬設備與產線資料：把成型機、視檢機等附屬設備納入，建立產線與設備的串接關係（規劃中）。",
+          "與產品平台共用工廠代碼，未來可與其他平台的資料互相對照。",
+          "同樣的開發方式（規格先行、AI 代理實作、自動測試、內網部署）可套用到其他以 Excel 維護的管理清單。"
+        ],
+        "limitations": [
+          "僅限公司內網使用，需以公司帳號登入，並依角色與地區授權。",
+          "標準產能為依公式計算的參考值，部分數值尚未正式驗證，不作為工程可行性判斷。",
+          "平台不含排產、保養、OEE、MES 或 ERP 整合。",
+          "完整資料匯出僅限 Admin，且每次匯出都會留下紀錄。",
+          "本案例截圖使用匿名化的示範資料，非真實設備資料。"
+        ],
+        "success_key": "先把範圍收斂、先打通內網部署，再逐步加功能；以資料庫作為唯一來源並保留所有異動紀錄；用規格文件與共用規則約束 AI 代理，每項變更都經負責人核准並以自動測試驗證；真實資料不進入 AI 開發環境，兼顧開發速度與資訊安全。",
+        "keywords": [
+          "設備管理",
+          "標準產能",
+          "資料治理",
+          "內網平台",
+          "AI 輔助開發",
+          "Claude Code",
+          "Codex",
+          "LDAP",
+          "GitLab CI/CD",
+          "PostgreSQL"
+        ],
+        "comic_captions": [
+          "各廠的設備清單散在好幾份 Excel，約每季才由人工彙整一次，主管想知道哪類設備在哪個廠，只能等。",
+          "改成一個資料庫當唯一的資料來源，各地區的主管與技術人員用公司帳號登入查詢。",
+          "既有的 Excel 先經過驗證與差異預覽，確認沒問題才匯入資料庫，設備依工廠歸位。",
+          "設備總覽、清單與標準產能查詢都在同一個網站，可依地區、分類和狀態篩選。",
+          "設備移機和每一筆異動都留下紀錄；標準產能是依公式計算的參考值，部分數值尚未正式驗證。",
+          "平台已正式上線於公司內網，依角色與地區授權；開發與測試只用匿名化的示範資料。"
+        ]
+      },
+      "en": {
+        "title": "Group Production Equipment Information Platform",
+        "summary": "Turns the equipment list and standard capacity tables that were maintained by hand in Excel every quarter into a searchable, traceable internal web platform. Managers and engineers sign in with their company account to look up equipment counts, plants, status and standard capacity across the Group's regions, and every relocation, plant correction and data change is logged. The whole platform, from specification, code and tests to intranet deployment, was built in collaboration with AI coding agents (Claude Code and Codex).",
+        "category": [
+          "Management & Business Tools",
+          "Data Integration & Analysis"
+        ],
+        "unit_request": "R&D Technology Division",
+        "unit_owner": "R&D Technology Division",
+        "author": "Cheng-Yun Wu",
+        "status": "Officially Launched",
+        "region": "Taiwan, China, Southeast Asia, Africa (Group plants)",
+        "problem_background": "The Group's production equipment lists and standard capacity data were spread across several Excel files, compiled by hand roughly once a quarter. Plant names were written differently in different files, the history was hard to trace once equipment moved to another plant, and the capacity tables were kept apart from the equipment list. To learn which plants have how many machines of a given type, managers often had to wait for the next compilation or ask someone to prepare it separately.",
+        "core_problem": "- There was no single trusted source: the same machine could show a different plant or status in different files.\n- Changes were not recorded, so no one could tell who changed what and when.\n- After a relocation only the latest location remained, so the moving history was easily lost.\n- Searching and statistics depended on manual compilation and lagged behind reality.",
+        "solution": "An equipment information platform deployed on the company intranet, with a database as the only source of data and Excel reduced to a controlled import and export channel. Each machine has a permanent ID, so its identity and history continue even when it moves to another plant or region, and its current plant is recorded separately from its relocation history. Sign-in uses the company LDAP account, the role (Admin / Maintainer / Viewer) and assigned region control what can be edited, and every change is written to a change log.",
+        "process": [
+          "Defined the scope: V1 covers only the equipment list, standard capacity lookup, relocation and change logs, so it would not balloon into an MES or maintenance system.",
+          "Got deployment working first, with the intranet path, containers, database and GitLab CI/CD, before building features.",
+          "Built the data model, using fixed codes for plants shared with the product platform, and giving each equipment category its own capacity formula and unit.",
+          "Imported the existing Excel files with validation and a difference preview, and wrote to the production database only after confirmation.",
+          "Went live with company LDAP sign-in and permissions, then added features step by step from user feedback.",
+          "For every update: after automated tests pass, production first backs up the database, then upgrades the schema, and finally deploys, so it can always be rolled back."
+        ],
+        "features": [
+          {
+            "name": "Equipment overview",
+            "desc": "Shows the count per equipment category and a bar chart of the distribution across plants, filterable by region and status."
+          },
+          {
+            "name": "Equipment list",
+            "desc": "Quick search by region, category, brand and keyword, sorted by region and plant."
+          },
+          {
+            "name": "Detail pop-up",
+            "desc": "Click a machine in the list to see its details in a pop-up without leaving the page."
+          },
+          {
+            "name": "Standard capacity lookup",
+            "desc": "Calculates hourly capacity from a fixed formula for each category (for example cycle time and number of cavities), and lets you look up and compare across equipment."
+          },
+          {
+            "name": "Relocation records",
+            "desc": "Records which plant a machine moved from and to, the reason and the completion time."
+          },
+          {
+            "name": "Change log",
+            "desc": "Every addition, edit, relocation and plant correction is recorded with time, content and the person who made it."
+          },
+          {
+            "name": "Plant correction",
+            "desc": "Admins can fix wrong plants entered at registration or import, recorded separately from real relocations."
+          },
+          {
+            "name": "Accounts, permissions and Admin tools",
+            "desc": "Authorization by role and region, with tabs for master data, recent sign-ins, export records and platform settings."
+          },
+          {
+            "name": "Export and print",
+            "desc": "Admins can download printable Excel reports and CSV files, and every export is logged."
+          },
+          {
+            "name": "Multi-language and watermark",
+            "desc": "The interface supports 8 languages, and each page carries a watermark of the signed-in user to reduce the risk of data leaks."
+          }
+        ],
+        "ai_usage": [
+          "Claude Code and Codex, as AI coding agents, worked through requirements discussion, specification, implementation, tests and deployment scripts.",
+          "A shared AGENTS.md in the project sets the rules both agents follow, such as scope boundaries, deployment limits and data rules, so AI does not expand the scope on its own.",
+          "Each new feature is written into the specification first, implemented only after the owner approves, and verified with automated tests.",
+          "AI helps check data import, permissions and security, and verifies the production environment before and after each deployment.",
+          "Development and testing use only anonymized demo data. Real equipment data never enters the AI development test data.",
+          "The platform itself has no AI Q&A. All query results come from approved data in the database."
+        ],
+        "tools": [
+          {
+            "name": "Claude Code",
+            "desc": "Main AI coding agent for implementation, testing, database upgrades and deployment checks."
+          },
+          {
+            "name": "Codex",
+            "desc": "AI coding agent that took part in early specification, data import and cross-checking the code."
+          },
+          {
+            "name": "React + TypeScript",
+            "desc": "Web front end."
+          },
+          {
+            "name": "Node.js + TypeScript",
+            "desc": "Back-end API and permission control."
+          },
+          {
+            "name": "PostgreSQL",
+            "desc": "Database for equipment, capacity, relocation and change records."
+          },
+          {
+            "name": "GitLab CI/CD + Docker",
+            "desc": "Automated tests, image builds and deployment to the company intranet server aiweb01."
+          },
+          {
+            "name": "Company LDAP",
+            "desc": "Reuses company accounts for sign-in, with no separate passwords."
+          },
+          {
+            "name": "Notion",
+            "desc": "Synced notes on project progress and decisions."
+          }
+        ],
+        "results": [
+          "The first approved batch of 644 machines, 53 plants and 14 equipment categories is now in one platform.",
+          "Officially live on the company intranet, with sign-in through company accounts.",
+          "Every data change, relocation and export can be traced to a person and a time.",
+          "80 automated tests run on every update, and production is backed up automatically before an upgrade.",
+          "The interface supports 8 languages, making it easier for colleagues at overseas plants."
+        ],
+        "value": [
+          {
+            "name": "For the business unit",
+            "desc": "Managers can check the count and status of each type of equipment in each plant at any time, without waiting for the quarterly compilation."
+          },
+          {
+            "name": "For engineers",
+            "desc": "Equipment data and standard capacity are in one place, with a clear history of relocations and changes."
+          },
+          {
+            "name": "For the company",
+            "desc": "Creates a single trusted source and an audit trail for equipment data, and shows that AI coding agents can build internal systems quickly."
+          }
+        ],
+        "extensions": [
+          "Plant floor navigation: show each plant's production lines and equipment locations on a floor plan and click a machine to see its data (planned).",
+          "Auxiliary equipment and line data: add auxiliary equipment such as molding and inspection machines and link lines to equipment (planned).",
+          "Shares plant codes with the product platform, so data can later be cross-referenced with other platforms.",
+          "The same approach (specification first, AI agent implementation, automated tests, intranet deployment) can be applied to other management lists kept in Excel."
+        ],
+        "limitations": [
+          "Available only on the company intranet, with company account sign-in and authorization by role and region.",
+          "Standard capacity is a reference value calculated by formula, and some values are not yet formally verified, so it must not be used to judge engineering feasibility.",
+          "The platform does not include scheduling, maintenance, OEE, MES or ERP integration.",
+          "Full data export is limited to Admins, and every export is logged.",
+          "Screenshots in this case use anonymized demo data, not real equipment data."
+        ],
+        "success_key": "Narrow the scope first and get intranet deployment working before adding features. Make the database the only source and keep a record of every change. Bind the AI agents with specification documents and shared rules, have every change approved by the owner and verified by automated tests, and keep real data out of the AI development environment, balancing development speed with information security.",
+        "keywords": [
+          "Equipment management",
+          "Standard capacity",
+          "Data governance",
+          "Intranet platform",
+          "AI-assisted development",
+          "Claude Code",
+          "Codex",
+          "LDAP",
+          "GitLab CI/CD",
+          "PostgreSQL"
+        ],
+        "comic_captions": [
+          "Each plant's equipment list was scattered across several Excel files and compiled by hand about once a quarter, so a manager wanting to know which plant has which type of equipment could only wait.",
+          "The idea: one database as the single source of data, which managers and engineers in every region sign in to query with their company accounts.",
+          "The existing Excel files are validated and previewed for differences first, and only imported into the database once confirmed, with each machine placed under its plant.",
+          "The equipment overview, list and standard capacity lookup are all on one website, filterable by region, category and status.",
+          "Every equipment relocation and every change is recorded. Standard capacity is a reference value calculated by formula, and some values are not yet formally verified.",
+          "The platform is live on the company intranet with access by role and region, and development and testing use only anonymized demo data."
+        ]
+      },
+      "zh-CN": {
+        "title": "集团生产设备资讯平台",
+        "summary": "把原本每季人工维护的设备清单 Excel 与标准产能表，转成一个可搜索、可追溯的内部网页平台。集团各地区的设备数量、所在工厂、状态与标准产能，主管与技术人员登录公司帐号即可查询；移机、厂别更正与每一笔数据异动都会留下记录。整个平台从规格、程序、测试到内网部署，都以 AI 程序代理（Claude Code、Codex）协作完成。",
+        "category": [
+          "管理与业务工具",
+          "数据整合与分析"
+        ],
+        "unit_request": "研发技术处",
+        "unit_owner": "研发技术处",
+        "author": "吳承運",
+        "status": "正式上线",
+        "region": "台湾、中国、东南亚、非洲（集团各厂）",
+        "problem_background": "集团的生产设备清单与标准产能数据分散在多份 Excel，约每季由人工汇总更新一次。不同文件的工厂名称写法不一、设备搬到别厂后历史不易追查，产能表也与设备清单分开维护。主管要掌握「某类设备在哪些厂、有几台」，往往需要等下一次汇总，或请人另外整理。",
+        "core_problem": "- 没有单一可信的数据源，同一台设备在不同文件可能有不同的厂别或状态。\n- 数据修改没有记录，无法知道谁在什么时候改了什么。\n- 设备移机后只剩最新位置，搬迁历程容易遗失。\n- 查询与统计依赖人工整理，时效落后实际状况。",
+        "solution": "创建一个部署在公司内网的设备资讯平台，以数据库作为唯一的数据源，Excel 改为受控的导入与导出界面。每台设备有固定不变的 ID，即使搬到其他工厂或地区，身分与历史都能延续；目前所在工厂与移机历程分开记录。登录沿用公司 LDAP 帐号，依角色（Admin／维护者／查看者）与负责地区控管可修改的范围，所有异动都写入变更记录。",
+        "process": [
+          "厘清范围：先定义 V1 只做设备清单、标准产能查询、移机与变更记录，避免一开始就膨胀成 MES 或保养系统。",
+          "打通部署：先完成内网络径、容器、数据库与 GitLab CI/CD 部署，再开始做功能。",
+          "创建数据模型：工厂使用与产品平台共用的固定代码，设备分类各自有明确的产能公式与单位。",
+          "导入数据：既有 Excel 经过验证与差异预览，确认后才写入正式数据库。",
+          "上线与迭代：接上公司 LDAP 登录与权限，之后依使用回馈陆续加入新功能。",
+          "每次更新：自动测试通过后，正式环境先备份数据库、再升级结构、最后部署，确保可回复。"
+        ],
+        "features": [
+          {
+            "name": "设备总览",
+            "desc": "依设备分类显示各类台数，并以长条图呈现各工厂分布，可依地区与状态筛选。"
+          },
+          {
+            "name": "设备清单",
+            "desc": "依地区、分类、品牌与关键字快速查询，清单依地区与工厂排序。"
+          },
+          {
+            "name": "设备详细弹出窗口",
+            "desc": "在清单上点设备即弹出详细数据，不必离开目前页面。"
+          },
+          {
+            "name": "标准产能查询",
+            "desc": "依各设备分类的固定公式（例如周期与穴数）计算每小时产能，并可跨设备查询与比较。"
+          },
+          {
+            "name": "移机记录",
+            "desc": "记录设备从哪个厂搬到哪个厂、原因与完成时间。"
+          },
+          {
+            "name": "变更记录",
+            "desc": "每一笔添加、修改、移机与厂别更正都有时间、内容与执行者。"
+          },
+          {
+            "name": "厂别更正",
+            "desc": "Admin 可修正登录或导入时的厂别错误，并与实际移机分开记录。"
+          },
+          {
+            "name": "帐号权限与 Admin 管理",
+            "desc": "依角色与地区授权，主档维护、近期登录、导出记录与平台设置分页管理。"
+          },
+          {
+            "name": "导出与打印",
+            "desc": "Admin 可下载可打印的 Excel 报表与 CSV，每次导出都会留下记录。"
+          },
+          {
+            "name": "多国语言与浮水印",
+            "desc": "支援 8 种语言界面，画面带有登录者浮水印，降低数据外流风险。"
+          }
+        ],
+        "ai_usage": [
+          "以 Claude Code 与 Codex 作为 AI 程序代理，从需求讨论、撰写规格、实作程序、撰写测试到部署脚本全程协作。",
+          "以项目内的 AGENTS.md 作为两个 AI 代理共用的规则，例如范围边界、部署限制与数据规则，避免 AI 自行扩大范围。",
+          "每项新功能先写进规格文档，经负责人核准后才实作，并以自动测试验证。",
+          "由 AI 协助检查数据导入、权限与安全性，并在每次部署前后实际验证正式环境。",
+          "开发与测试一律使用匿名化的示范数据，真实设备数据不进入 AI 开发用的测试数据。",
+          "平台本身不含 AI 问答，查询结果全部来自数据库中的核准数据。"
+        ],
+        "tools": [
+          {
+            "name": "Claude Code",
+            "desc": "主要 AI 程序代理，负责功能实作、测试、数据库升级与部署验证。"
+          },
+          {
+            "name": "Codex",
+            "desc": "AI 程序代理，参与早期规格、数据导入与程序交叉检查。"
+          },
+          {
+            "name": "React + TypeScript",
+            "desc": "网页前端界面。"
+          },
+          {
+            "name": "Node.js + TypeScript",
+            "desc": "后端 API 与权限控管。"
+          },
+          {
+            "name": "PostgreSQL",
+            "desc": "设备、产能、移机与变更记录的数据库。"
+          },
+          {
+            "name": "GitLab CI/CD + Docker",
+            "desc": "自动测试、建置映像档，并部署到公司内网 aiweb01。"
+          },
+          {
+            "name": "公司 LDAP",
+            "desc": "沿用公司帐号登录，不另建帐密。"
+          },
+          {
+            "name": "Notion",
+            "desc": "项目进度与决策的同步备忘。"
+          }
+        ],
+        "results": [
+          "首批核准的 644 台设备、53 个工厂、14 种设备分类集中到同一个平台。",
+          "已正式上线于公司内网，使用公司帐号登录。",
+          "每笔数据异动、移机与导出都可追溯到人与时间。",
+          "80 项自动测试在每次更新时执行；正式环境升级前自动备份数据库。",
+          "界面支援 8 种语言，方便海外各厂同仁使用。"
+        ],
+        "value": [
+          {
+            "name": "对业务单位",
+            "desc": "主管可即时查询各类设备在各厂的台数与状态，不必等每季汇总。"
+          },
+          {
+            "name": "对技术人员",
+            "desc": "设备数据与标准产能在同一处查询，移机与异动历史清楚可查。"
+          },
+          {
+            "name": "对公司",
+            "desc": "创建设备数据的单一可信来源与稽核轨迹，也验证了以 AI 程序代理快速开发内部系统的做法。"
+          }
+        ],
+        "extensions": [
+          "厂区产线导览：以平面图呈现各厂产线与设备位置，点设备即可查看数据（规划中）。",
+          "附属设备与产线数据：把成型机、视检机等附属设备纳入，创建产线与设备的串接关系（规划中）。",
+          "与产品平台共用工厂代码，未来可与其他平台的数据互相对照。",
+          "同样的开发方式（规格先行、AI 代理实作、自动测试、内网部署）可套用到其他以 Excel 维护的管理清单。"
+        ],
+        "limitations": [
+          "仅限公司内网使用，需以公司帐号登录，并依角色与地区授权。",
+          "标准产能为依公式计算的参考值，部分数值尚未正式验证，不作为工程可行性判断。",
+          "平台不含排产、保养、OEE、MES 或 ERP 集成。",
+          "完整数据导出仅限 Admin，且每次导出都会留下记录。",
+          "本案例截屏使用匿名化的示范数据，非真实设备数据。"
+        ],
+        "success_key": "先把范围收敛、先打通内网部署，再逐步加功能；以数据库作为唯一来源并保留所有异动记录；用规格文档与共用规则约束 AI 代理，每项变更都经负责人核准并以自动测试验证；真实数据不进入 AI 开发环境，兼顾开发速度与资讯安全。",
+        "keywords": [
+          "设备管理",
+          "标准产能",
+          "数据治理",
+          "内网平台",
+          "AI 辅助开发",
+          "Claude Code",
+          "Codex",
+          "LDAP",
+          "GitLab CI/CD",
+          "PostgreSQL"
+        ],
+        "comic_captions": [
+          "各厂的设备清单散在好几份 Excel，约每季才由人工汇总一次，主管想知道哪类设备在哪个厂，只能等。",
+          "改成一个数据库当唯一的数据源，各地区的主管与技术人员用公司帐号登录查询。",
+          "既有的 Excel 先经过验证与差异预览，确认没问题才导入数据库，设备依工厂归位。",
+          "设备总览、清单与标准产能查询都在同一个网站，可依地区、分类和状态筛选。",
+          "设备移机和每一笔异动都留下记录；标准产能是依公式计算的参考值，部分数值尚未正式验证。",
+          "平台已正式上线于公司内网，依角色与地区授权；开发与测试只用匿名化的示范数据。"
+        ]
+      }
+    },
+    "screenshots": [
+      "assets/group-equipment-platform-cover.jpg",
+      "assets/group-equipment-platform-01.jpg"
+    ],
+    "comic": [
+      "assets/comics/case-079-1.webp",
+      "assets/comics/case-079-2.webp",
+      "assets/comics/case-079-3.webp",
+      "assets/comics/case-079-4.webp",
+      "assets/comics/case-079-5.webp",
+      "assets/comics/case-079-6.webp"
+    ],
+    "comic_sizes": [
+      [
+        604,
+        399
+      ],
+      [
+        602,
+        399
+      ],
+      [
+        604,
+        395
+      ],
+      [
+        602,
+        395
+      ],
+      [
+        604,
+        398
+      ],
+      [
+        602,
+        398
+      ]
+    ]
+  },
+  {
+    "id": "case-080",
+    "number": 80,
+    "updated": "2026.12",
+    "video": [],
+    "url": "https://hitachi-chiller-control.vercel.app/",
+    "i18n": {
+      "zh": {
+        "title": "HITACHI 冰水機容量控制互動教學系統",
+        "summary": "運用生成式 AI 將冰水機原廠控制原理、現場 HMI 設定參數及溫度控制曲線轉換為互動式教學網站。使用者可直接調整設定出水溫度、中性區及加卸載相關參數，即時觀察各控制區間及停機、再啟動條件的變化。系統提供繁體中文、英文、泰文、印尼文及越南文版本，供東南亞各廠機電及設備操作人員進行自主學習與教育訓練。",
+        "category": [
+          "職安環保與訓練",
+          "生產與品保"
+        ],
+        "unit_request": "東南亞技術處",
+        "unit_owner": "東南亞技術處",
+        "author": "馬崇耀",
+        "status": "正式上線（互動教學版）",
+        "region": "台灣、東南亞各廠",
+        "problem_background": "各廠冰水機操作人員對於設備 HMI 參數及冰機容量控制邏輯的理解程度不一。傳統原廠手冊多以文字、公式及靜態曲線呈現，現場人員較難直覺理解不同參數之間的關係，加上東南亞各廠存在語言差異，技術知識傳遞與教育訓練不易標準化。",
+        "core_problem": "冰水機設定出水溫度並不等於實際出水溫度。操作人員需理解中性區（Neutral Zone）、加載、卸載、溫控停機及再啟動條件，才能正確判讀設備運轉狀態，而非僅依設定溫度判斷設備是否異常。",
+        "solution": "以 HITACHI 冰水機原廠控制資料及現場 HMI 設定為基礎，透過 AI 協助解析控制邏輯、開發互動網站及製作多語系內容。將抽象的控制參數轉換為可調整、可視化的溫度區間與示意曲線，使現場人員能透過實際操作理解各項設定的影響。",
+        "process": [
+          "蒐集現場冰水機 HMI 照片、設定數值及原廠控制資料。",
+          "整理設定出水溫度、中性區、加卸載、停機及再啟動等控制邏輯。",
+          "運用 AI 協助將控制公式與原理轉換為互動式網頁及動態圖表。",
+          "比對現場設定與原廠控制資料，逐步修正圖表呈現與說明內容。",
+          "建立繁體中文、英文、泰文、印尼文及越南文版本。",
+          "將網站部署至 Vercel，供跨廠區教育訓練及自主學習使用。"
+        ],
+        "features": [
+          {
+            "name": "HMI 參數模擬",
+            "desc": "可調整設定出水溫度、中性區、停機溫差、再啟動溫差及加載時間等參數。"
+          },
+          {
+            "name": "即時溫度控制圖",
+            "desc": "依輸入數值更新快速加載、緩慢加載、中性區、卸載及溫控停機區間。"
+          },
+          {
+            "name": "停機與再啟動說明",
+            "desc": "以進出水溫度示意曲線呈現溫控停機及再啟動門檻的關係。"
+          },
+          {
+            "name": "容量控制時間說明",
+            "desc": "視覺化呈現加載訊號持續時間與輸出週期。"
+          },
+          {
+            "name": "現場 HMI 對照",
+            "desc": "提供現場冰水機 HMI 原始設定照片供學習者比對。"
+          },
+          {
+            "name": "多語系切換",
+            "desc": "支援繁體中文、英文、泰文、印尼文及越南文，降低跨廠區語言障礙。"
+          }
+        ],
+        "ai_usage": [
+          "協助解析原廠技術資料與現場 HMI 參數，整理控制邏輯及公式關係。",
+          "協助生成 HTML、CSS、JavaScript 程式碼，將技術資料轉換為具備即時運算能力的互動圖表。",
+          "透過多次人機協作修正控制曲線、圖表配置及教學說明，提高資訊清楚度。",
+          "協助翻譯及調整多語系介面，建立跨國廠區可共用的教學資源。"
+        ],
+        "tools": [
+          {
+            "name": "ChatGPT",
+            "desc": "技術資料解析、控制邏輯整理、程式碼生成、介面設計及多語系翻譯。"
+          },
+          {
+            "name": "HTML、CSS、JavaScript",
+            "desc": "建立互動式教學介面、即時數值運算及動態控制圖表。"
+          },
+          {
+            "name": "Vercel",
+            "desc": "網站部署及提供跨地區瀏覽入口。"
+          }
+        ],
+        "results": [
+          "完成具備 HMI 參數調整與即時控制區間視覺化功能的冰水機互動教學網站。",
+          "完成五種語言版本，並統一於同一網站入口供各廠使用。",
+          "將原本分散於原廠手冊、現場照片及工程經驗中的控制知識整理為可反覆操作的數位教材。",
+          "於 2026 年 12 月 21 日集團 AI 分享會中進行應用成果展示。"
+        ],
+        "value": [
+          {
+            "name": "對現場操作人員",
+            "desc": "降低設備控制原理的學習門檻，協助正確理解設定溫度與實際運轉狀態的差異。"
+          },
+          {
+            "name": "對工程技術單位",
+            "desc": "建立可重複使用的標準化教材，降低跨廠區重複說明及教育訓練的負擔。"
+          },
+          {
+            "name": "對公司",
+            "desc": "促進跨國技術知識共享及經驗傳承，建立可延伸至其他設備的教育訓練模式。"
+          }
+        ],
+        "extensions": [
+          "延伸至其他品牌及機型的冰水機控制原理教學。",
+          "應用於空壓機、冷卻塔、泵浦、變頻器等公用設備的運轉原理與參數模擬。",
+          "未來可結合實際運轉數據、設備異常案例及故障判讀流程，進一步建立公用設備數位教育訓練平台。"
+        ],
+        "limitations": [
+          "網站曲線為控制原理示意，並非即時監控數據或實際熱力性能模擬。",
+          "不同機型、控制器版本及現場運轉條件可能具有不同控制邏輯，實際設定及操作須依適用的原廠手冊、現場規範與權責人員確認。",
+          "多語系技術用詞宜由各地工程人員再次確認。",
+          "目前未進行量化的教育訓練成效或節能效益統計，不將預期價值列為已驗證的績效。"
+        ],
+        "success_key": "以實際工程問題及原廠控制資料為出發點，由機電工程人員主導技術邏輯確認，運用 AI 加速程式開發、視覺化及多語系轉換，使技術知識從靜態文件轉化為可操作、可共享且可持續延伸的教育訓練工具。",
+        "keywords": [
+          "HITACHI",
+          "冰水機",
+          "HMI",
+          "中性區",
+          "容量控制",
+          "教育訓練",
+          "互動模擬",
+          "生成式 AI",
+          "多語系",
+          "東南亞"
+        ],
+        "comic_captions": [
+          "原廠手冊都是文字、公式和靜態曲線，現場人員很難看懂設定溫度和實際出水溫度為什麼不一樣。",
+          "把原廠控制資料和現場 HMI 設定，整理成一個可以自己動手調整的互動教學網站。",
+          "拖動設定出水溫度、中性區、加載時間等參數，畫面上的控制區間會跟著即時變化。",
+          "曲線上標出溫控停機與再啟動的門檻，也能看到加載訊號持續多久、多久輸出一次。",
+          "網站曲線只是控制原理的示意，不是即時監控；實際設定仍要對照原廠手冊、現場規範與負責人員。",
+          "提供繁中、英文、泰文、印尼文與越南文，東南亞各廠同仁可以用自己的語言自主學習。"
+        ]
+      },
+      "en": {
+        "title": "HITACHI Chiller Capacity Control Interactive Training System",
+        "summary": "Uses generative AI to turn the chiller manufacturer's control principles, on-site HMI settings and temperature control curves into an interactive training website. Users can adjust the leaving water temperature setpoint, the neutral zone and the loading and unloading parameters, and see the control zones and the shutdown and restart conditions change right away. The site comes in Traditional Chinese, English, Thai, Indonesian and Vietnamese, for self-study and training of electromechanical and equipment operators at plants across Southeast Asia.",
+        "category": [
+          "EHS & Training",
+          "Production & QA"
+        ],
+        "unit_request": "Southeast Asia Technical Division",
+        "unit_owner": "Southeast Asia Technical Division",
+        "author": "馬崇耀",
+        "status": "Officially launched (interactive training version)",
+        "region": "Taiwan, plants in Southeast Asia",
+        "problem_background": "Chiller operators at the plants understand the equipment's HMI parameters and capacity control logic to very different degrees. Manufacturer manuals mostly present text, formulas and static curves, which makes it hard for on-site staff to grasp how the parameters relate to each other. Language differences across the Southeast Asia plants also make it hard to standardize the transfer of technical knowledge and training.",
+        "core_problem": "A chiller's leaving water temperature setpoint is not the same as its actual leaving water temperature. Operators need to understand the neutral zone, loading, unloading, temperature-based shutdown and restart conditions to read the machine's operating state correctly, instead of judging a fault from the setpoint alone.",
+        "solution": "Based on HITACHI's manufacturer control data and the on-site HMI settings, AI helped interpret the control logic, build the interactive website and produce the multilingual content. Abstract control parameters become adjustable, visual temperature zones and schematic curves, so on-site staff can understand the effect of each setting by trying it themselves.",
+        "process": [
+          "Collected photos of the on-site chiller HMI, setting values and the manufacturer's control data.",
+          "Organized the control logic for leaving water setpoint, neutral zone, loading and unloading, shutdown and restart.",
+          "Used AI to turn the control formulas and principles into an interactive web page with dynamic charts.",
+          "Compared the on-site settings with the manufacturer's data and corrected the charts and explanations step by step.",
+          "Built the Traditional Chinese, English, Thai, Indonesian and Vietnamese versions.",
+          "Deployed the website on Vercel for cross-plant training and self-study."
+        ],
+        "features": [
+          {
+            "name": "HMI parameter simulation",
+            "desc": "Adjust parameters such as the leaving water setpoint, neutral zone, shutdown differential, restart differential and loading time."
+          },
+          {
+            "name": "Live temperature control chart",
+            "desc": "Updates the fast loading, slow loading, neutral, unloading and temperature shutdown zones from the values entered."
+          },
+          {
+            "name": "Shutdown and restart explanation",
+            "desc": "Shows how the temperature shutdown and restart thresholds relate, using a schematic curve of entering and leaving water temperature."
+          },
+          {
+            "name": "Capacity control timing",
+            "desc": "Visualizes how long the loading signal lasts and the output cycle."
+          },
+          {
+            "name": "On-site HMI comparison",
+            "desc": "Provides photos of the original on-site chiller HMI settings for learners to compare against."
+          },
+          {
+            "name": "Language switching",
+            "desc": "Supports Traditional Chinese, English, Thai, Indonesian and Vietnamese to lower language barriers across plants."
+          }
+        ],
+        "ai_usage": [
+          "Helped interpret the manufacturer's technical data and the on-site HMI parameters, and organize the control logic and formula relationships.",
+          "Helped generate HTML, CSS and JavaScript that turn technical data into interactive charts with live calculation.",
+          "Refined the control curves, chart layout and teaching text over several rounds of human-AI collaboration to make them clearer.",
+          "Helped translate and adjust the multilingual interface, building a teaching resource that plants in different countries can share."
+        ],
+        "tools": [
+          {
+            "name": "ChatGPT",
+            "desc": "Technical data interpretation, control logic, code generation, interface design and multilingual translation."
+          },
+          {
+            "name": "HTML, CSS, JavaScript",
+            "desc": "Build the interactive teaching interface, live calculation and dynamic control charts."
+          },
+          {
+            "name": "Vercel",
+            "desc": "Website deployment and a browsing entry point across regions."
+          }
+        ],
+        "results": [
+          "Completed an interactive chiller training website with HMI parameter adjustment and live visualization of the control zones.",
+          "Completed five language versions, all reached from the same website entry for use at every plant.",
+          "Turned control knowledge that was scattered across manufacturer manuals, on-site photos and engineering experience into digital material that can be practiced repeatedly.",
+          "Presented the result at the Group AI sharing session on December 21, 2026."
+        ],
+        "value": [
+          {
+            "name": "For on-site operators",
+            "desc": "Lowers the barrier to learning how the equipment is controlled and helps them understand the difference between the setpoint and the actual operating state."
+          },
+          {
+            "name": "For the engineering units",
+            "desc": "Creates reusable standard training material, reducing repeated explanation and training effort across plants."
+          },
+          {
+            "name": "For the company",
+            "desc": "Promotes sharing of technical knowledge and experience across countries, and builds a training model that can extend to other equipment."
+          }
+        ],
+        "extensions": [
+          "Extend to control principle training for other chiller brands and models.",
+          "Apply to the operating principles and parameter simulation of utilities such as air compressors, cooling towers, pumps and inverters.",
+          "In future, combine actual operating data, equipment fault cases and diagnosis procedures to build a digital training platform for utility equipment."
+        ],
+        "limitations": [
+          "The curves on the site illustrate the control principle. They are not live monitoring data or an actual thermodynamic performance simulation.",
+          "Different models, controller versions and site conditions may use different control logic. Actual settings and operation must be confirmed against the applicable manufacturer manual, site rules and the responsible personnel.",
+          "Technical terms in each language should be rechecked by local engineers.",
+          "No quantified training effectiveness or energy savings have been measured, so expected value is not presented as verified performance."
+        ],
+        "success_key": "Start from a real engineering problem and the manufacturer's control data, have electromechanical engineers confirm the technical logic, and use AI to speed up coding, visualization and multilingual conversion, so that technical knowledge moves from static documents into a training tool that can be operated, shared and extended.",
+        "keywords": [
+          "HITACHI",
+          "Chiller",
+          "HMI",
+          "Neutral zone",
+          "Capacity control",
+          "Training",
+          "Interactive simulation",
+          "Generative AI",
+          "Multilingual",
+          "Southeast Asia"
+        ],
+        "comic_captions": [
+          "Manufacturer manuals are text, formulas and static curves, so it is hard for on-site staff to see why the setpoint differs from the actual leaving water temperature.",
+          "The idea: turn the manufacturer's control data and the on-site HMI settings into an interactive training website that learners can adjust themselves.",
+          "Drag parameters such as the leaving water setpoint, neutral zone and loading time, and the control zones on screen change right away.",
+          "The curve marks the temperature shutdown and restart thresholds, and shows how long the loading signal lasts and how often it is output.",
+          "The curves are only an illustration of the control principle, not live monitoring. Actual settings must still be checked against the manufacturer manual, site rules and the responsible personnel.",
+          "Available in Traditional Chinese, English, Thai, Indonesian and Vietnamese, so colleagues at the Southeast Asia plants can learn on their own in their own language."
+        ]
+      },
+      "zh-CN": {
+        "title": "HITACHI 冰水机容量控制交互教学系统",
+        "summary": "运用生成式 AI 将冰水机原厂控制原理、现场 HMI 设置参数及温度控制曲线转换为交互式教学网站。用户可直接调整设置出水温度、中性区及加卸载相关参数，即时观察各控制区间及停机、再启动条件的变化。系统提供繁体中文、英文、泰文、印尼文及越南文版本，供东南亚各厂机电及设备操作人员进行自主学习与教育训练。",
+        "category": [
+          "职安环保与培训",
+          "生产与品保"
+        ],
+        "unit_request": "东南亚技术处",
+        "unit_owner": "东南亚技术处",
+        "author": "馬崇耀",
+        "status": "正式上线（交互教学版）",
+        "region": "台湾、东南亚各厂",
+        "problem_background": "各厂冰水机操作人员对于设备 HMI 参数及冰机容量控制逻辑的理解程度不一。传统原厂手册多以文字、公式及静态曲线呈现，现场人员较难直觉理解不同参数之间的关系，加上东南亚各厂存在语言差异，技术知识传递与教育训练不易标准化。",
+        "core_problem": "冰水机设置出水温度并不等于实际出水温度。操作人员需理解中性区（Neutral Zone）、加载、卸载、温控停机及再启动条件，才能正确判读设备运转状态，而非仅依设置温度判断设备是否异常。",
+        "solution": "以 HITACHI 冰水机原厂控制数据及现场 HMI 设置为基础，通过 AI 协助解析控制逻辑、开发交互网站及制作多语系内容。将抽象的控制参数转换为可调整、可视化的温度区间与示意曲线，使现场人员能通过实际操作理解各项设置的影响。",
+        "process": [
+          "搜集现场冰水机 HMI 照片、设置数值及原厂控制数据。",
+          "整理设置出水温度、中性区、加卸载、停机及再启动等控制逻辑。",
+          "运用 AI 协助将控制公式与原理转换为交互式网页及动态图表。",
+          "比对现场设置与原厂控制数据，逐步修正图表呈现与说明内容。",
+          "创建繁体中文、英文、泰文、印尼文及越南文版本。",
+          "将网站部署至 Vercel，供跨厂区教育训练及自主学习使用。"
+        ],
+        "features": [
+          {
+            "name": "HMI 参数仿真",
+            "desc": "可调整设置出水温度、中性区、停机温差、再启动温差及加载时间等参数。"
+          },
+          {
+            "name": "即时温度控制图",
+            "desc": "依输入数值更新快速加载、缓慢加载、中性区、卸载及温控停机区间。"
+          },
+          {
+            "name": "停机与再启动说明",
+            "desc": "以进出水温度示意曲线呈现温控停机及再启动门槛的关系。"
+          },
+          {
+            "name": "容量控制时间说明",
+            "desc": "可视化呈现加载信号持续时间与输出周期。"
+          },
+          {
+            "name": "现场 HMI 对照",
+            "desc": "提供现场冰水机 HMI 原始设置照片供学习者比对。"
+          },
+          {
+            "name": "多语系切换",
+            "desc": "支援繁体中文、英文、泰文、印尼文及越南文，降低跨厂区语言障碍。"
+          }
+        ],
+        "ai_usage": [
+          "协助解析原厂技术数据与现场 HMI 参数，整理控制逻辑及公式关系。",
+          "协助生成 HTML、CSS、JavaScript 代码，将技术数据转换为具备即时运算能力的交互图表。",
+          "通过多次人机协作修正控制曲线、图表配置及教学说明，提高资讯清楚度。",
+          "协助翻译及调整多语系界面，创建跨国厂区可共用的教学资源。"
+        ],
+        "tools": [
+          {
+            "name": "ChatGPT",
+            "desc": "技术数据解析、控制逻辑整理、代码生成、界面设计及多语系翻译。"
+          },
+          {
+            "name": "HTML、CSS、JavaScript",
+            "desc": "创建交互式教学界面、即时数值运算及动态控制图表。"
+          },
+          {
+            "name": "Vercel",
+            "desc": "网站部署及提供跨地区浏览入口。"
+          }
+        ],
+        "results": [
+          "完成具备 HMI 参数调整与即时控制区间可视化功能的冰水机交互教学网站。",
+          "完成五种语言版本，并统一于同一网站入口供各厂使用。",
+          "将原本分散于原厂手册、现场照片及工程经验中的控制知识整理为可反复操作的数字教材。",
+          "于 2026 年 12 月 21 日集团 AI 分享会中进行应用成果展示。"
+        ],
+        "value": [
+          {
+            "name": "对现场操作人员",
+            "desc": "降低设备控制原理的学习门槛，协助正确理解设置温度与实际运转状态的差异。"
+          },
+          {
+            "name": "对工程技术单位",
+            "desc": "创建可重复使用的标准化教材，降低跨厂区重复说明及教育训练的负担。"
+          },
+          {
+            "name": "对公司",
+            "desc": "促进跨国技术知识共享及经验传承，创建可延伸至其他设备的教育训练模式。"
+          }
+        ],
+        "extensions": [
+          "延伸至其他品牌及机型的冰水机控制原理教学。",
+          "应用于空压机、冷却塔、泵浦、变频器等公用设备的运转原理与参数仿真。",
+          "未来可结合实际运转数据、设备异常案例及故障判读流程，进一步创建公用设备数字教育训练平台。"
+        ],
+        "limitations": [
+          "网站曲线为控制原理示意，并非即时监控数据或实际热力性能仿真。",
+          "不同机型、控制器版本及现场运转条件可能具有不同控制逻辑，实际设置及操作须依适用的原厂手册、现场规范与权责人员确认。",
+          "多语系技术用词宜由各地工程人员再次确认。",
+          "目前未进行量化的教育训练成效或节能效益统计，不将预期价值列为已验证的绩效。"
+        ],
+        "success_key": "以实际工程问题及原厂控制数据为出发点，由机电工程人员主导技术逻辑确认，运用 AI 加速程序开发、可视化及多语系转换，使技术知识从静态文档转化为可操作、可共享且可持续延伸的教育训练工具。",
+        "keywords": [
+          "HITACHI",
+          "冰水机",
+          "HMI",
+          "中性区",
+          "容量控制",
+          "教育训练",
+          "交互仿真",
+          "生成式 AI",
+          "多语系",
+          "东南亚"
+        ],
+        "comic_captions": [
+          "原厂手册都是文字、公式和静态曲线，现场人员很难看懂设置温度和实际出水温度为什么不一样。",
+          "把原厂控制数据和现场 HMI 设置，整理成一个可以自己动手调整的交互教学网站。",
+          "拖动设置出水温度、中性区、加载时间等参数，画面上的控制区间会跟着即时变化。",
+          "曲线上标出温控停机与再启动的门槛，也能看到加载信号持续多久、多久输出一次。",
+          "网站曲线只是控制原理的示意，不是即时监控；实际设置仍要对照原厂手册、现场规范与负责人员。",
+          "提供繁中、英文、泰文、印尼文与越南文，东南亚各厂同仁可以用自己的语言自主学习。"
+        ]
+      }
+    },
+    "screenshots": [
+      "assets/hitachi-chiller-control-cover.jpg"
+    ],
+    "comic": [
+      "assets/comics/case-080-1.webp",
+      "assets/comics/case-080-2.webp",
+      "assets/comics/case-080-3.webp",
+      "assets/comics/case-080-4.webp",
+      "assets/comics/case-080-5.webp",
+      "assets/comics/case-080-6.webp"
+    ],
+    "comic_sizes": [
+      [
+        606,
+        398
+      ],
+      [
+        605,
+        398
+      ],
+      [
+        606,
+        396
+      ],
+      [
+        605,
+        396
+      ],
+      [
+        606,
+        399
+      ],
+      [
+        605,
+        399
+      ]
+    ]
+  },
+  {
+    "id": "case-081",
+    "number": 81,
+    "updated": "2026.12",
+    "video": [],
+    "url": "",
+    "i18n": {
+      "zh": {
+        "title": "飲料無菌線管路導覽與 3D 漫遊教學系統",
+        "summary": "乳液從哪裡進槽？出料時又往哪裡走？這套系統整合泰國宏信廠與印尼 KIIC 廠的管路資料，讓使用者點選設備就能追查來源與去向。宏信廠還能把 2D 配置圖與 3D 廠區並排顯示，讓新人先看懂主要製程，再沿著管線認識現場設備，遇到疑問時直接對照工程原圖。",
+        "category": [
+          "職安環保與訓練",
+          "生產與品保"
+        ],
+        "unit_request": "東南亞技術處",
+        "unit_owner": "東南亞技術處",
+        "author": "馬崇耀",
+        "status": "已完成本機測試版，持續核對現場資料",
+        "region": "泰國（宏信廠）、印尼（KIIC 廠）",
+        "problem_background": "新人學習飲料製程時，常要在管線及儀表圖（P&ID）、廠區配置圖與現場設備之間反覆比對。工程圖能說明管線如何接續，配置圖能幫人找到設備，但要從一座槽追到下一台泵，仍得辨認沿途的閥件、分支與跨圖接口。",
+        "core_problem": "以宏信廠的 T75 乳液儲槽為例，進料和出料共用一段槽底管。若把兩個方向分開畫，再同時播放相反的箭頭，看起來就像乳液在槽底循環。新手需要看懂哪些是同一根管、哪些是可選支路，以及在不同操作下液體會往哪裡走。",
+        "solution": "將設備位號、工程圖上的接法與配置圖上的位置連結起來。使用者點選 T75 時，只會看到一條共用底管。選「看進槽」，可沿箭頭看到乳液經 PHE7.1 冷卻後進入 T75。切到「看出料」，同一段管路的箭頭反向，顯示乳液經閥組送往 P7P31。講師可以在同一個畫面示範兩種操作，再開啟原圖核對。",
+        "process": [
+          "整理兩廠的工程圖、配置圖與現場照片，按廠別、製程區和設備位號建立索引。",
+          "依 P&ID 逐段核對來源、去向、流向及閥件順序，分辨管線交叉、實際接點與共用管段。",
+          "依配置圖建立設備位置，參照現場照片製作宏信廠的 3D 設備模型，讓平面圖與立體畫面能同步追蹤。",
+          "依使用者試看回饋，調整共用底管、熱水回流及冰水夾套的畫法，將宏信漫遊的預設顯示改為「基本管路」。",
+          "用 Chrome 和 Edge 測試設備點選、管路切換及偏好記憶，並以自動化程式檢查管段方向與端點接續。"
+        ],
+        "features": [
+          {
+            "name": "兩廠導覽",
+            "desc": "在同一個網站切換宏信廠與 KIIC 廠，依製程區、設備名稱或位號查找管線。"
+          },
+          {
+            "name": "設備追蹤",
+            "desc": "點選設備或管段即可高亮相關路線，點空白處取消，保留原本的觀察視角。"
+          },
+          {
+            "name": "分層教學",
+            "desc": "宏信漫遊預設顯示基本管路。例如分離機先顯示通往 T44、T45 儲槽的路線，切到完整管路才展開其他支線。系統會記住上次選擇。"
+          },
+          {
+            "name": "2D 與 3D 並排",
+            "desc": "在宏信廠一邊看平面位置，一邊從現場視角辨認桶槽、泵浦、均質機和熱交換器。"
+          },
+          {
+            "name": "原圖對照",
+            "desc": "從宏信全線總覽、製程區或設備側欄開啟對應工程圖，核對設備與相鄰管段。"
+          },
+          {
+            "name": "清洗管路判讀",
+            "desc": "查看就地清洗（CIP）的供液與回液，分辨清洗路線和生產時的物料流向。"
+          }
+        ],
+        "ai_usage": [
+          "輔助讀圖｜利用 AI 比對原圖局部、設備位號與跨圖標記，整理可能的接續關係，將證據不足的接點列為待核。",
+          "協助開發｜以自然語言描述教學需求，透過 Codex 修改互動介面、3D 模型與管路顯示邏輯。",
+          "擴大檢查範圍｜從 T75 的顯示問題出發，協助撰寫檢查程式，逐槽找出同類問題，再對照原圖確認哪些管段可以合併顯示。",
+          "驗證查核能力｜用模擬的回液接錯槽、管段中斷與流向顛倒等案例，確認程式能指出出錯位置和原因。"
+        ],
+        "tools": [
+          {
+            "name": "OpenAI Codex",
+            "desc": "輔助圖面判讀、程式開發、測試與核圖紀錄整理。"
+          },
+          {
+            "name": "Python",
+            "desc": "放大工程圖指定區域，保留圖號與座標供複核。"
+          },
+          {
+            "name": "JavaScript、SVG、Canvas",
+            "desc": "製作可縮放的 2D 配置圖、管線高亮與流向動畫。"
+          },
+          {
+            "name": "Three.js、WebGL",
+            "desc": "建立宏信廠的 3D 設備、立體管路與漫遊視角。"
+          },
+          {
+            "name": "Node.js、Playwright",
+            "desc": "自動操作瀏覽器、比對路線與端點，保存測試畫面及結果。"
+          }
+        ],
+        "results": [
+          "整合兩座工廠的管路查詢入口，宏信廠涵蓋 10 個製程區。",
+          "逐一核對宏信廠 35 座桶槽，確認 17 座共用產品底口，另 18 座的主要進出口分開，依接法調整顯示。",
+          "宏信廠 220 條路線共 1,826 組選路完成檢查，5,931 項端點檢查均通過。",
+          "在 Chrome 和 Edge 檢查宏信廠 153 台設備的 158 組基本管路範例，並實測切換設備、重新整理及從 CIP 返回後的顯示偏好。"
+        ],
+        "value": [
+          {
+            "name": "對新人",
+            "desc": "先掌握物料從哪裡來、送到哪裡，再逐步認識分支與閥件，減少第一次看圖時的資訊負擔。"
+          },
+          {
+            "name": "對講師",
+            "desc": "可在同一視角切換進料、出料與清洗情境，讓學員比較流向差異，並回到原圖驗證答案。"
+          },
+          {
+            "name": "對工程與現場人員",
+            "desc": "討論管線疑點時能指向同一設備、管段與圖面位置，清楚區分已確認的接法與待查項目。"
+          }
+        ],
+        "extensions": [
+          "沿用設備索引、圖面定位及管路檢查方式，逐步納入其他工廠或新增產線。",
+          "將常見問題設計成新人實作題，例如從調配槽反查五種進料來源，或沿共用底管找出出料泵。",
+          "設備改造後，依新版工程圖更新受影響的管段，重跑既有測試並保留前後差異。"
+        ],
+        "limitations": [
+          "本版供教學與查圖使用。畫面顯示可選通路，未連接即時閥位或生產狀態，不能據此判定哪些支路正在同時運轉。",
+          "3D 管高、轉折與間距為教學示意。施工、改管及現場操作須依核准圖面、現場確認與作業程序辦理。",
+          "原圖未交代的接法或操作時序仍須查證。例如 T73、T74 可分槽選路，是否交替進出料需核對現場控制條件。",
+          "工廠圖面、設備位號及截圖涉及廠內資料，對外分享前須確認揭露範圍。"
+        ],
+        "success_key": "先讓學員說得出一段管線的來源、去向與使用情境，再決定畫面要顯示多少細節。以 T75 為例，保留一條共用底管、分開演示進出方向，就能讓學員看懂同一根管如何承擔兩種用途。每次調整畫法後，再回到原圖核對接法，並檢查其他設備是否也有相同問題。",
+        "keywords": [
+          "飲料製程",
+          "無菌線",
+          "管路導覽",
+          "P&ID",
+          "3D 漫遊",
+          "CIP 清洗",
+          "教育訓練",
+          "AI 輔助開發",
+          "Codex",
+          "跨廠知識傳承"
+        ],
+        "comic_captions": [
+          "新人要在管線圖、配置圖和現場設備之間反覆比對，光要從一座槽追到下一台泵，就得看懂沿途的閥件和分支。",
+          "把泰國宏信廠和印尼 KIIC 廠的管路資料整合成一個導覽網站，點選設備就能追查來源與去向。",
+          "像 T75 儲槽，進料和出料共用一根槽底管，所以只畫一條管，再選「看進槽」或「看出料」切換箭頭方向。",
+          "宏信廠可以把 2D 配置圖和 3D 廠區並排，一邊看位置、一邊沿著管線認識現場設備。",
+          "每次調整畫法都要回到工程原圖核對；原圖沒交代的接法列為待查，不能當成已確認。",
+          "目前是本機測試版，仍在持續核對現場資料；講師可以帶著各廠的新人一起看管路、再回原圖驗證。"
+        ]
+      },
+      "en": {
+        "title": "Beverage Aseptic Line Piping Guide and 3D Walkthrough Training System",
+        "summary": "Where does the emulsion enter the tank, and where does it go when it is discharged? This system brings together the piping data of the Honshin plant in Thailand and the KIIC plant in Indonesia, so users can click an equipment item to trace its sources and destinations. For Honshin, the 2D layout and the 3D plant can be shown side by side, letting newcomers first understand the main process and then follow the lines to get to know the equipment on site, and go straight to the engineering drawing whenever they have a question.",
+        "category": [
+          "EHS & Training",
+          "Production & QA"
+        ],
+        "unit_request": "Southeast Asia Technical Division",
+        "unit_owner": "Southeast Asia Technical Division",
+        "author": "馬崇耀",
+        "status": "Local test version completed; site data is still being verified",
+        "region": "Thailand (Honshin plant), Indonesia (KIIC plant)",
+        "problem_background": "When newcomers learn the beverage process, they often have to compare piping and instrumentation diagrams (P&ID), plant layouts and the equipment on site again and again. Engineering drawings show how pipes connect, and layouts help find the equipment, but following the line from one tank to the next pump still means recognizing the valves, branches and cross-sheet connections along the way.",
+        "core_problem": "Take the T75 emulsion tank at the Honshin plant as an example: the inlet and outlet share one pipe at the bottom of the tank. If the two directions are drawn separately and played with opposite arrows at the same time, the emulsion looks as if it is circulating at the bottom of the tank. Newcomers need to see which pipes are the same pipe, which are optional branches, and where the liquid goes under different operations.",
+        "solution": "Links equipment tags, the connections shown on the engineering drawings and the positions on the layout. When the user clicks T75, only one shared bottom pipe is shown. Choosing \"view inlet\" follows the arrows to show the emulsion cooled by PHE7.1 and entering T75. Switching to \"view outlet\" reverses the arrows on the same pipe and shows the emulsion going through the valve group to P7P31. An instructor can demonstrate both operations on the same screen and then open the original drawing to check.",
+        "process": [
+          "Organized the engineering drawings, layouts and site photos of both plants, indexed by plant, process area and equipment tag.",
+          "Checked each line against the P&ID for source, destination, flow direction and valve order, separating crossing lines, real connection points and shared pipe sections.",
+          "Built equipment positions from the layouts and made 3D equipment models for the Honshin plant from site photos, so the plan and the 3D view can be traced in sync.",
+          "Based on user trial feedback, adjusted how shared bottom pipes, hot water return and chilled water jackets are drawn, and changed the default Honshin walkthrough display to \"basic piping\".",
+          "Tested equipment selection, pipe switching and preference memory in Chrome and Edge, and used automated programs to check segment directions and endpoint connections."
+        ],
+        "features": [
+          {
+            "name": "Two-plant guide",
+            "desc": "Switch between the Honshin and KIIC plants on one website, and find lines by process area, equipment name or tag."
+          },
+          {
+            "name": "Equipment tracing",
+            "desc": "Click equipment or a pipe segment to highlight the related route, click empty space to clear it, and keep the current viewing angle."
+          },
+          {
+            "name": "Layered teaching",
+            "desc": "The Honshin walkthrough shows basic piping by default. For example, a separator first shows the route to tanks T44 and T45, and other branches appear only when switching to full piping. The system remembers the last choice."
+          },
+          {
+            "name": "2D and 3D side by side",
+            "desc": "At the Honshin plant, see the plan position on one side and recognize tanks, pumps, homogenizers and heat exchangers from a site viewpoint on the other."
+          },
+          {
+            "name": "Original drawing check",
+            "desc": "Open the matching engineering drawing from the Honshin overview, a process area or the equipment side panel to verify the equipment and adjacent pipe segments."
+          },
+          {
+            "name": "Cleaning line reading",
+            "desc": "View the supply and return of clean-in-place (CIP) cleaning, and tell cleaning routes apart from the product flow during production."
+          }
+        ],
+        "ai_usage": [
+          "Drawing reading support: uses AI to compare drawing details, equipment tags and cross-sheet markers, organizing possible connections, and marks connections with insufficient evidence as pending verification.",
+          "Development support: describes teaching needs in natural language and uses Codex to modify the interactive interface, the 3D models and the piping display logic.",
+          "Wider checking: starting from the T75 display issue, helped write checking programs that find the same kind of problem tank by tank, then verified against the drawings which segments can be merged in the display.",
+          "Verifying the checks: used simulated cases such as return lines connected to the wrong tank, broken segments and reversed flow to confirm the programs point out where and why something is wrong."
+        ],
+        "tools": [
+          {
+            "name": "OpenAI Codex",
+            "desc": "Drawing interpretation, programming, testing and organizing drawing-check records."
+          },
+          {
+            "name": "Python",
+            "desc": "Enlarges specified areas of the engineering drawings while keeping the drawing number and coordinates for review."
+          },
+          {
+            "name": "JavaScript, SVG, Canvas",
+            "desc": "Build the zoomable 2D layout, line highlighting and flow animation."
+          },
+          {
+            "name": "Three.js, WebGL",
+            "desc": "Build the 3D equipment, 3D piping and walkthrough views of the Honshin plant."
+          },
+          {
+            "name": "Node.js, Playwright",
+            "desc": "Operate the browser automatically, compare routes and endpoints, and save test screenshots and results."
+          }
+        ],
+        "results": [
+          "Combined the piping lookup of both plants into one entry point, with the Honshin plant covering 10 process areas.",
+          "Checked all 35 tanks at the Honshin plant one by one: 17 share a product bottom port and the other 18 have separate main inlets and outlets, and the display was adjusted to match each connection.",
+          "At the Honshin plant, all 1,826 route selections on 220 routes were checked, and all 5,931 endpoint checks passed.",
+          "In Chrome and Edge, checked 158 basic piping examples for 153 Honshin equipment items, and tested the display preference when switching equipment, refreshing, and returning from CIP."
+        ],
+        "value": [
+          {
+            "name": "For newcomers",
+            "desc": "First learn where material comes from and where it goes, then get to know branches and valves step by step, reducing the information load when reading drawings for the first time."
+          },
+          {
+            "name": "For instructors",
+            "desc": "Can switch between inlet, outlet and cleaning scenarios from the same viewpoint so learners compare flow directions, and go back to the original drawing to verify answers."
+          },
+          {
+            "name": "For engineering and site staff",
+            "desc": "When discussing doubtful piping, they can point to the same equipment, pipe segment and drawing location, and clearly separate confirmed connections from items still to be checked."
+          }
+        ],
+        "extensions": [
+          "Reuse the equipment index, drawing positioning and piping checks to bring in other plants or new lines step by step.",
+          "Turn common questions into practice exercises for newcomers, such as tracing five feed sources back from a blending tank or following a shared bottom pipe to find the discharge pump.",
+          "After equipment modifications, update the affected segments from the new drawings, rerun the existing tests and keep the before and after differences."
+        ],
+        "limitations": [
+          "This version is for teaching and drawing lookup. It shows selectable routes and is not connected to live valve positions or production status, so it cannot be used to decide which branches are running at the same time.",
+          "3D pipe heights, turns and spacing are illustrative. Construction, piping changes and site operation must follow approved drawings, on-site confirmation and operating procedures.",
+          "Connections or operating sequences that the original drawings do not specify still need to be verified. For example, T73 and T74 allow separate tank routing, and whether they alternate between inlet and outlet needs to be checked against the site control conditions.",
+          "Plant drawings, equipment tags and screenshots contain internal plant information, so the scope of disclosure must be confirmed before sharing externally."
+        ],
+        "success_key": "First let learners state the source, destination and use of a pipe segment, then decide how much detail to show. Taking T75 as an example, keeping one shared bottom pipe and demonstrating inlet and outlet separately lets learners see how one pipe carries two uses. After every change in how something is drawn, go back to the original drawing to verify the connection and check whether other equipment has the same problem.",
+        "keywords": [
+          "Beverage process",
+          "Aseptic line",
+          "Piping guide",
+          "P&ID",
+          "3D walkthrough",
+          "CIP cleaning",
+          "Training",
+          "AI-assisted development",
+          "Codex",
+          "Cross-plant knowledge transfer"
+        ],
+        "comic_captions": [
+          "Newcomers have to compare line drawings, layouts and the equipment on site again and again, and just following the line from one tank to the next pump means reading every valve and branch along the way.",
+          "The idea: bring the piping data of the Honshin plant in Thailand and the KIIC plant in Indonesia into one guide website, where clicking equipment traces its sources and destinations.",
+          "Take tank T75: the inlet and outlet share one bottom pipe, so only one pipe is drawn, and \"view inlet\" or \"view outlet\" switches the arrow direction.",
+          "At the Honshin plant, the 2D layout and the 3D plant sit side by side, so learners see the position on one side and follow the pipes to recognize the equipment on site on the other.",
+          "Every change in how something is drawn is checked against the original engineering drawing. Connections the drawing does not specify are marked as pending and not treated as confirmed.",
+          "It is currently a local test version, with site data still being verified. Instructors can walk newcomers from each plant through the piping and then go back to the original drawing to verify."
+        ]
+      },
+      "zh-CN": {
+        "title": "饮料无菌线管路导览与 3D 漫游教学系统",
+        "summary": "乳液从哪里进槽？出料时又往哪里走？这套系统集成泰国宏信厂与印尼 KIIC 厂的管路数据，让用户点击设备就能追查来源与去向。宏信厂还能把 2D 配置图与 3D 厂区并排显示，让新人先看懂主要制程，再沿着管线认识现场设备，遇到疑问时直接对照工程原图。",
+        "category": [
+          "职安环保与培训",
+          "生产与品保"
+        ],
+        "unit_request": "东南亚技术处",
+        "unit_owner": "东南亚技术处",
+        "author": "馬崇耀",
+        "status": "已完成本机测试版，持续核对现场数据",
+        "region": "泰国（宏信厂）、印尼（KIIC 厂）",
+        "problem_background": "新人学习饮料制程时，常要在管线及仪表图（P&ID）、厂区配置图与现场设备之间反复比对。工程图能说明管线如何接续，配置图能帮人找到设备，但要从一座槽追到下一台泵，仍得辨认沿途的阀件、分支与跨图接口。",
+        "core_problem": "以宏信厂的 T75 乳液储槽为例，进料和出料共用一段槽底管。若把两个方向分开画，再同时播放相反的箭头，看起来就像乳液在槽底循环。新手需要看懂哪些是同一根管、哪些是可选支路，以及在不同操作下液体会往哪里走。",
+        "solution": "将设备位号、工程图上的接法与配置图上的位置链接起来。用户点击 T75 时，只会看到一条共用底管。选「看进槽」，可沿箭头看到乳液经 PHE7.1 冷却后进入 T75。切到「看出料」，同一段管路的箭头反向，显示乳液经阀组送往 P7P31。讲师可以在同一个画面示范两种操作，再打开原图核对。",
+        "process": [
+          "整理两厂的工程图、配置图与现场照片，按厂别、制程区和设备位号创建索引。",
+          "依 P&ID 逐段核对来源、去向、流向及阀件顺序，分辨管线交叉、实际接点与共用管段。",
+          "依配置图创建设备位置，参照现场照片制作宏信厂的 3D 设备模型，让平面图与立体画面能同步追踪。",
+          "依用户试看回馈，调整共用底管、热水回流及冰水夹套的画法，将宏信漫游的缺省显示改为「基本管路」。",
+          "用 Chrome 和 Edge 测试设备点击、管路切换及偏好记忆，并以自动化程序检查管段方向与端点接续。"
+        ],
+        "features": [
+          {
+            "name": "两厂导览",
+            "desc": "在同一个网站切换宏信厂与 KIIC 厂，依制程区、设备名称或位号查找管线。"
+          },
+          {
+            "name": "设备追踪",
+            "desc": "点击设备或管段即可高亮相关路线，点空白处取消，保留原本的观察视角。"
+          },
+          {
+            "name": "分层教学",
+            "desc": "宏信漫游缺省显示基本管路。例如分离机先显示通往 T44、T45 储槽的路线，切到完整管路才展开其他支线。系统会记住上次选择。"
+          },
+          {
+            "name": "2D 与 3D 并排",
+            "desc": "在宏信厂一边看平面位置，一边从现场视角辨认桶槽、泵浦、均质机和热交换器。"
+          },
+          {
+            "name": "原图对照",
+            "desc": "从宏信全线总览、制程区或设备侧栏打开对应工程图，核对设备与相邻管段。"
+          },
+          {
+            "name": "清洗管路判读",
+            "desc": "查看就地清洗（CIP）的供液与回液，分辨清洗路线和生产时的物料流向。"
+          }
+        ],
+        "ai_usage": [
+          "辅助读图｜利用 AI 比对原图局部、设备位号与跨图标记，整理可能的接续关系，将证据不足的接点列为待核。",
+          "协助开发｜以自然语言描述教学需求，通过 Codex 修改交互界面、3D 模型与管路显示逻辑。",
+          "扩大检查范围｜从 T75 的显示问题出发，协助撰写检查程序，逐槽找出同类问题，再对照原图确认哪些管段可以合并显示。",
+          "验证查核能力｜用仿真的回液接错槽、管段中断与流向颠倒等案例，确认程序能指出出错位置和原因。"
+        ],
+        "tools": [
+          {
+            "name": "OpenAI Codex",
+            "desc": "辅助图面判读、程序开发、测试与核图记录整理。"
+          },
+          {
+            "name": "Python",
+            "desc": "放大工程图指定区域，保留图号与座标供复核。"
+          },
+          {
+            "name": "JavaScript、SVG、Canvas",
+            "desc": "制作可缩放的 2D 配置图、管线高亮与流向动画。"
+          },
+          {
+            "name": "Three.js、WebGL",
+            "desc": "创建宏信厂的 3D 设备、立体管路与漫游视角。"
+          },
+          {
+            "name": "Node.js、Playwright",
+            "desc": "自动操作浏览器、比对路线与端点，保存测试画面及结果。"
+          }
+        ],
+        "results": [
+          "集成两座工厂的管路查询入口，宏信厂涵盖 10 个制程区。",
+          "逐一核对宏信厂 35 座桶槽，确认 17 座共用产品底口，另 18 座的主要进出口分开，依接法调整显示。",
+          "宏信厂 220 条路线共 1,826 组选路完成检查，5,931 项端点检查均通过。",
+          "在 Chrome 和 Edge 检查宏信厂 153 台设备的 158 组基本管路范例，并实测切换设备、刷新及从 CIP 返回后的显示偏好。"
+        ],
+        "value": [
+          {
+            "name": "对新人",
+            "desc": "先掌握物料从哪里来、送到哪里，再逐步认识分支与阀件，减少第一次看图时的资讯负担。"
+          },
+          {
+            "name": "对讲师",
+            "desc": "可在同一视角切换进料、出料与清洗情境，让学员比较流向差异，并回到原图验证答案。"
+          },
+          {
+            "name": "对工程与现场人员",
+            "desc": "讨论管线疑点时能指向同一设备、管段与图面位置，清楚区分已确认的接法与待查项目。"
+          }
+        ],
+        "extensions": [
+          "沿用设备索引、图面定位及管路检查方式，逐步纳入其他工厂或添加产线。",
+          "将常见问题设计成新人实作题，例如从调配槽反查五种进料来源，或沿共用底管找出出料泵。",
+          "设备改造后，依新版工程图更新受影响的管段，重跑既有测试并保留前后差异。"
+        ],
+        "limitations": [
+          "本版供教学与查图使用。画面显示可选通路，未连接即时阀位或生产状态，不能据此判定哪些支路正在同时运转。",
+          "3D 管高、转折与间距为教学示意。施工、改管及现场操作须依核准图面、现场确认与作业程序办理。",
+          "原图未交代的接法或操作时序仍须查证。例如 T73、T74 可分槽选路，是否交替进出料需核对现场控制条件。",
+          "工厂图面、设备位号及截屏涉及厂内数据，对外分享前须确认揭露范围。"
+        ],
+        "success_key": "先让学员说得出一段管线的来源、去向与使用情境，再决定画面要显示多少细节。以 T75 为例，保留一条共用底管、分开演示进出方向，就能让学员看懂同一根管如何承担两种用途。每次调整画法后，再回到原图核对接法，并检查其他设备是否也有相同问题。",
+        "keywords": [
+          "饮料制程",
+          "无菌线",
+          "管路导览",
+          "P&ID",
+          "3D 漫游",
+          "CIP 清洗",
+          "教育训练",
+          "AI 辅助开发",
+          "Codex",
+          "跨厂知识传承"
+        ],
+        "comic_captions": [
+          "新人要在管线图、配置图和现场设备之间反复比对，光要从一座槽追到下一台泵，就得看懂沿途的阀件和分支。",
+          "把泰国宏信厂和印尼 KIIC 厂的管路数据整合成一个导览网站，点击设备就能追查来源与去向。",
+          "像 T75 储槽，进料和出料共用一根槽底管，所以只画一条管，再选「看进槽」或「看出料」切换箭头方向。",
+          "宏信厂可以把 2D 配置图和 3D 厂区并排，一边看位置、一边沿着管线认识现场设备。",
+          "每次调整画法都要回到工程原图核对；原图没交代的接法列为待查，不能当成已确认。",
+          "目前是本机测试版，仍在持续核对现场数据；讲师可以带着各厂的新人一起看管路、再回原图验证。"
+        ]
+      }
+    },
+    "screenshots": [
+      "assets/aseptic-pipe-guide-cover.jpg",
+      "assets/aseptic-pipe-guide-01.jpg",
+      "assets/aseptic-pipe-guide-02.jpg",
+      "assets/aseptic-pipe-guide-03.jpg",
+      "assets/aseptic-pipe-guide-04.jpg",
+      "assets/aseptic-pipe-guide-05.jpg",
+      "assets/aseptic-pipe-guide-06.jpg"
+    ],
+    "comic": [
+      "assets/comics/case-081-1.webp",
+      "assets/comics/case-081-2.webp",
+      "assets/comics/case-081-3.webp",
+      "assets/comics/case-081-4.webp",
+      "assets/comics/case-081-5.webp",
+      "assets/comics/case-081-6.webp"
+    ],
+    "comic_sizes": [
+      [
+        606,
+        398
+      ],
+      [
+        606,
+        398
+      ],
+      [
+        606,
+        397
+      ],
+      [
+        606,
+        397
+      ],
+      [
+        606,
+        398
+      ],
+      [
+        606,
+        398
+      ]
+    ]
   }
 ]

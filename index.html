@@ -1723,8 +1723,8 @@ let viewAll = false;
 let unitsExpanded = false;
 let activeUnit = null;
 
-// 暫時固定的精選案例（案例編號）；清空這個陣列就會恢復每次隨機挑選並顯示「換一批」
-const FIXED_FEATURED_NUMBERS = ['42', '51', '40', '60', '44'];
+// 固定精選案例（案例編號）；目前留空＝每次隨機挑選並顯示「換一批」。要再固定時填入編號，例如 ['42', '51', '40', '60', '44']
+const FIXED_FEATURED_NUMBERS = [];
 
 function pickFeatured() {
   if (FIXED_FEATURED_NUMBERS.length) {

@@ -64,7 +64,7 @@ def main():
     im = Image.open(os.path.expanduser(a.image)).convert("RGB")
     g = np.asarray(im).astype(float).mean(2)
     xs = ys = None
-    for thr in (240, 235, 230):  # 間隔偏灰時（例如案例 3）放寬門檻再試
+    for thr in (245, 240, 235, 230):  # 先用嚴格門檻（畫面內有白色貼紙邊框時，例如案例 79）；間隔偏灰時（例如案例 3）再放寬
         try:
             xs = cells(runs(g.mean(0), thr), im.size[0], 2)
             ys = cells(runs(g.mean(1), thr), im.size[1], 3)
@@ -72,8 +72,8 @@ def main():
         except SystemExit:
             if thr == 230:
                 raise
-    if thr != 240:
-        print("（白色門檻放寬到", thr, "才偵測到格線）")
+    if thr != 245:
+        print("（白色門檻調整為", thr, "才偵測到格線）")
     boxes = [(x0, y0, x1, y1) for (y0, y1) in ys for (x0, x1) in xs]
     print("原圖", im.size, "欄", xs, "列", ys)
     sizes = [[b[2] - b[0], b[3] - b[1]] for b in boxes]
