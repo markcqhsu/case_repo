@@ -1,45 +1,45 @@
 {
   "number": 67,
   "id": "case-067",
-  "title": "各站別不良率紀錄表",
-  "ai_in_operation": false,
+  "title": "THC 情報中心：月報週報整合與業績分析平台",
+  "ai_in_operation": true,
   "panels": [
     {
       "role": "痛點",
-      "scene": "a production line quality area with several workstations. Xiao Li, in a teal work uniform and white safety helmet, writes on a paper record sheet on a clipboard at a station, while on a table nearby a stack of many identical paper forms is piled up; another operator (clearly a different person, in a teal uniform with a green cap) fills another sheet. In a small office corner a clerk types the paper figures into a spreadsheet, looking tired. Ping-zai is not in this panel. Mood: lots of handwritten forms, slow retyping, risk of typos and delay.",
-      "caption": "四個組別早晚班共 8 張紙本表單，事後全靠人工打進 Excel，又慢又容易打錯。"
+      "scene": "a sales department office. A sales manager (clearly a different person, a man in a grey suit) sits in front of a laptop with many spreadsheet windows stacked and overlapping, each with a different layout of grey bars, flipping between monthly and weekly reports with a puzzled face. Xiao Li, in a teal work uniform and white safety helmet, brings yet another report file on a tablet. Ping-zai is not in this panel. Mood: reports scattered across different formats, months and worksheets, hard to follow one customer over time.",
+      "caption": "各單位的月報、週報格式不同、分散在多份 Excel，要看同一客戶的歷月變化很費力。"
     },
     {
       "role": "想法",
-      "scene": "a small meeting corner near the production floor. Lao Chen, grey hair, round glasses, dark blue jacket, points at a tablet showing a simple online sheet with columns for stations and a bar-chart icon. Xiao Li leans in, nodding. Ping-zai stands on the table next to the tablet pointing at the sheet. Mood: move the forms online and let the formulas do the calculating.",
-      "caption": "把紙本表單改成線上試算表，集中記錄各站別的生產與不良數據。"
+      "scene": "a meeting room. Lao Chen, grey hair, round glasses, dark blue jacket, points at a wall display showing a platform concept: several report file icons flowing into a single hub with a customer icon in the center and key-and-lock icons around it. Xiao Li and the sales manager in a grey suit watch. Ping-zai stands on the meeting table pointing at the hub. Mood: one place to read the reports, with permissions.",
+      "caption": "整合成一個內部平台，各單位有自己的報告空間，只有被授權的人能看。"
     },
     {
-      "role": "做法",
-      "scene": "at a workstation, Xiao Li taps entries on a tablet on a stand showing a spreadsheet-style form with small columns and a green fill indicator, instead of a clipboard. Another operator in a teal uniform with a green cap does the same at the next station. A tiny calculator icon floats above the sheet and a percent-sign icon appears in a result column. Ping-zai stands on the workbench next to the tablet. Mood: record right on site, rates calculated automatically.",
-      "caption": "早晚班直接在 Google 試算表填資料，不良率由公式自動算出。"
+      "role": "匯入核對",
+      "scene": "a laptop where an Excel file icon is dropped into an import window; a preview shows rows as grey bars, with hidden worksheets faded and skipped with a small crossed-eye icon, and a comparison panel with two bars of slightly different lengths and an orange difference marker between them. Xiao Li drags the file in. Ping-zai sits on the laptop edge, holding a small magnifying glass over the difference marker. Mood: check the source, show differences honestly instead of hiding them.",
+      "caption": "匯入時檢查期間與來源，隱藏內容不解析，金額差異直接標出來。"
     },
     {
-      "role": "比較",
-      "scene": "a monitor in the quality office displaying a bar chart comparing stations: several bars in grey and green, one bar taller and highlighted in orange to show an abnormal station, with no numbers or labels. Lao Chen points at the orange bar and Xiao Li notes it on a small notepad. Ping-zai sits on the desk pointing at the orange bar with a little stick. Mood: spot the abnormal station quickly and compare across stations.",
-      "caption": "各站別不良率可以直接比較，異常站別一眼就看得出來。"
+      "role": "查閱與摘要",
+      "scene": "a large monitor with a performance dashboard: horizontal bars comparing budget and actual per team in green and grey, a trend line, and a customer card expanded to show a timeline of monthly notes with a small sparkle-icon summary box beside a small original-document excerpt icon linked by a thin line. The sales manager in a grey suit points at it. Ping-zai stands on the desk next to the monitor pointing at the excerpt link. Mood: AI-organized progress summaries sit beside the original source.",
+      "caption": "主管看圖表與客戶歷程，AI 整理的進度摘要旁邊都附有原文依據。"
     },
     {
       "role": "核對與限制",
-      "scene": "Xiao Li and the operator in a teal uniform with a green cap stand by a whiteboard that shows only simple checklist icons: a ruler for unified standards, a lock for access rights and a ticked box for complete entries; a tablet shows a sheet with a few empty cells highlighted yellow. Lao Chen watches with arms folded, nodding. Ping-zai stands on the table pointing at the lock icon. Mood: data only helps if everyone fills it in the same way, with proper access control.",
-      "caption": "大家要依統一標準完整填寫，試算表也要設好存取權限，避免被誤改。"
+      "scene": "Lao Chen and the sales manager in a grey suit sit together reviewing a customer card: a summary box on one side and the original excerpt on the other, joined by a line, with an orange question-mark icon on an unconfirmed customer match. A small calculator icon with a gear stands for formal amounts being computed by the program, separate from the AI sparkle icon, and a padlock icon shows login is required. Ping-zai sits on the table holding a tiny stamp. Mood: amounts computed by rules, AI only organizes text, people confirm uncertain matches.",
+      "caption": "正式金額由程式計算，AI 只整理文字；未確認的客戶對應仍要人工核對。"
     },
     {
       "role": "成果",
-      "scene": "a bright production office. Xiao Li and the clerk (clearly a different person in a light-blue shirt) relax, with a much smaller paper pile in the corner and an online sheet displayed on a wall screen showing a clean chart. Lao Chen gives a thumbs-up. A small leaf icon floats above the paper bin hinting at less paper. Ping-zai stands in front holding a small flag. Mood: less paper, less retyping, in use now; no numbers shown.",
-      "caption": "紙本變少、資料集中，人員不用再重複打字，已上線使用。"
+      "scene": "a bright office. Xiao Li, the sales manager in a grey suit and a section chief (clearly a different person, a woman with short black hair in a light-blue shirt) look at the platform on a laptop and on a phone, giving thumbs-up; a green check mark icon floats on the wall display. Lao Chen smiles. Ping-zai stands in front holding a small flag. Mood: officially launched and in use for monthly and weekly reports, effects not yet measured; no numbers shown.",
+      "caption": "平台已正式發布，可查閱月報與週報；實際節省工時與使用率尚未量測。"
     }
   ],
   "notes": [
-    "這個表單系統運作時沒有用 AI（Gemini 只協助規劃、設計表單），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。",
-    "案例寫了每日人時與每月小時的估算，但屬案例負責人的估計，漫畫與說明文字不放具體數字。",
-    "案例限制是統一不良項目、計算方式與填寫標準，並設定試算表權限，第 5 格刻意畫出。",
-    "圖表、表單只畫色塊與灰色長條，不要出現站別名稱、數值或可讀文字。",
-    "ChatGPT 容易把現場畫成不符實際的機台，請維持簡單的作業台與站別示意。"
+    "這個平台運作時有用 AI（整理進度、問題與下一步並附來源），所以可寫 AI；但案例強調正式金額由程式計算、AI 不決定權限，第 5 格刻意畫出分工。",
+    "案例明說尚未量測工時節省、使用率或營收影響，成果格不放任何效益暗示或數字。",
+    "案例註明對外展示應使用合成資料，漫畫的報表、客戶、金額、帳號一律只畫色塊與灰色色條。",
+    "隱藏工作表不解析也不送 AI、需登入授權才可閱讀，這些限制要保留，不要畫成人人都能打開。",
+    "ChatGPT 容易在儀表板上亂寫數字與文字，請提醒只畫圖形。"
   ]
 }

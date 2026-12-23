@@ -1,45 +1,45 @@
 {
   "number": 18,
   "id": "case-018",
-  "title": "SDS 化學品申報總表一鍵更新系統",
+  "title": "現代化飲料產品型錄與權限管理系統",
   "ai_in_operation": false,
   "panels": [
     {
       "role": "痛點",
-      "scene": "an environmental and safety office with shelves of binders of chemical safety data sheets and a desk piled with printed documents and spreadsheets. Xiao Li copies ingredient information from a data sheet to a spreadsheet by hand, a calculator beside, looking tired. Lao Chen stands holding a thick annual purchase list with a worried look. Ping-zai is not in this panel. Mood: scattered data, repetitive copying and calculating, easy to err.",
-      "caption": "每次新增或更新 SDS，都要人工查成分、CAS 與濃度，再配合年度採購重量計算，又繁又容易出錯。"
+      "scene": "a beverage sales office with shelves of many bottle products in different shapes and colors on display, and a messy spreadsheet on a laptop with a slow loading spinner icon. Xiao Li, acting as a salesperson, scrolls through a long list while a customer, clearly a different person in a casual jacket, waits at the table holding a tablet, impatient. Lao Chen stands with a worried look. Ping-zai is not in this panel. Mood: slow search, hard to find the right product quickly.",
+      "caption": "產品資料又多又雜，搜尋很慢，客戶來了還要翻半天才找到要的飲料。"
     },
     {
       "role": "想法",
-      "scene": "a computer desk with a folder icon labeled only by a chemical bottle symbol and a double-click shortcut icon shaped like a lightning bolt on the desktop. Xiao Li places data sheet files into the folder. Ping-zai stands next to the monitor pointing at the shortcut icon like a guide. Lao Chen leans in with curiosity. Mood: a spark of an idea, one folder, one double-click.",
-      "caption": "把 SDS 放進指定資料夾，雙擊一次，就重新讀取全部資料。"
+      "scene": "a laptop showing a clean product catalog page: a search bar with a magnifying glass icon, a grid of product cards with bottle thumbnails and grey bars, and a small globe icon for language. Xiao Li smiles at it. Ping-zai stands on the table next to the laptop pointing at the search bar like a guide. Lao Chen leans in with interest. Mood: a spark of an idea, a fast searchable catalog.",
+      "caption": "建立一個型錄平台，輸入關鍵字就能很快找到產品，也能切換語言。"
     },
     {
       "role": "做法",
-      "scene": "a monitor showing the tool reading files: PDF and spreadsheet document icons moving into a funnel, then extracting an ingredient list drawn as grey bars with a highlighted top row meaning the highest ratio. Xiao Li watches. Ping-zai sits on the desk beside the monitor holding a magnifying glass prop. Lao Chen nods. Mood: automatic reading of formats, picking the highest ingredient ratio.",
-      "caption": "工具讀取 PDF 與 Excel 格式的 SDS，依料號擷取成分與最高比例。"
+      "scene": "a screen showing a login page with a simple Google-style sign-in button icon and a shield, then a small allow-list drawn as a list of person icons with a green checkmark next to one and a red cross next to another unknown person. Xiao Li watches. Ping-zai stands beside the monitor like a gatekeeper holding a small door key prop. Lao Chen nods. Mood: only approved people get in.",
+      "caption": "用公司帳號單一登入，系統在背景檢查是不是白名單或管理員，再進到首頁。"
     },
     {
       "role": "做法（續）",
-      "scene": "a monitor showing three result sheets as three tabs with grey bars, a scale icon converting purchase weight into chemical weight, and a threshold line on a bar chart with items above and below. Xiao Li compares a few cells with a formula trace icon. Ping-zai stands on the desk pointing at the threshold line. Lao Chen watches. Mood: clear formulas, traceable results.",
-      "caption": "依採購重量換算、跨料號彙總後判斷是否需申報，並與既有物質清單比對，公式可追溯。"
+      "scene": "a laptop where the user types in the search bar and product cards appear instantly, with a small lightning icon beside it; a second panel shows a backup database icon taking over when a search service icon is greyed out. Xiao Li types, a customer looks at the grid. Ping-zai points at the lightning icon on the desk. Mood: quick search with a backup plan.",
+      "caption": "搜尋同時整合全文檢索與原生查詢，搜尋額度用完時還有備援。"
     },
     {
       "role": "核對與限制",
-      "scene": "a desk where a safety officer, clearly a different person in a white lab coat and glasses, examines a scanned-looking blurred document with a question mark icon sticker and a list of items marked as to-be-checked with yellow dots. Xiao Li hands over the items. Ping-zai sits on the desk with a tick-shaped sign. Lao Chen nods seriously. Mood: careful, specialist confirms before official filing.",
-      "caption": "掃描型或特殊版面的 PDF 可能讀不到，待查項目也要人工確認，再由熟悉法規的人員核可。"
+      "scene": "an admin desk where a manager, clearly a different person with a lanyard, edits and deletes product cards on the laptop with a trash icon and a pencil icon visible, while Xiao Li on a second laptop can only see the grid without edit buttons. A small lock icon sits between them. Ping-zai sits on the desk pointing at the lock. Lao Chen checks the screen. Mood: clear roles, only admins can modify.",
+      "caption": "只有指定的管理員信箱能新增、編輯與刪除產品，一般使用者只能查看；目前也只是測試版本。"
     },
     {
       "role": "成果",
-      "scene": "an office where Xiao Li opens a neat spreadsheet with three tabs on the monitor, with green tick icons and a small yellow-dot list for to-be-checked items. A test checklist beside it is fully ticked in green. Lao Chen gives a thumbs up. Ping-zai stands on the desk cheering with raised arms. Mood: tidy, reliable, repeatable process.",
-      "caption": "產出三張結果工作表，自動化測試也通過，申報與待查項目更容易複核。"
+      "scene": "a beverage exhibition-style room where Xiao Li shows the product catalog on a large tablet to the customer, who points at a product card; bottles are lined up on the shelf behind. Lao Chen smiles. Ping-zai stands on the table cheering with raised arms. Mood: quick, smooth, easy to present products.",
+      "caption": "業務能很快查找與展示飲料產品，行銷與展演更順暢。"
     }
   ],
   "notes": [
-    "這個工具是本機的 Python 程式加 Excel，運作時沒有用 AI（AI 只用在需求拆解、寫程式與測試），所以說明文字不寫『AI』。",
-    "案例的限制很重要：掃描或加密 PDF 可能讀不到、無效或保密 CAS 要人工處理、結果需由熟悉法規人員確認，第 5 格已呈現。",
-    "案例有 9 份 SDS、42 筆等具體數字，漫畫與說明不放具體數字。",
-    "SDS 與化學品畫面只用圖示與灰色色條，不要出現真實化學品名稱或 CAS 號碼。",
+    "這個系統運作時沒有用 AI（Algolia 是全文檢索服務，不是 AI 功能），所以說明文字不寫『AI』。",
+    "案例狀態是已完成測試版本，且後台只有指定管理員可修改，第 5 格已畫出權限區分與限制。",
+    "案例提到毫秒級回應，但沒有實測數據，說明文字不放具體數字。",
+    "產品卡片只用瓶子縮圖與灰色色條，不要出現品牌名、價格或登入帳號文字；瓶子外觀請避免畫成特定品牌。",
     "案例若已有封面圖或截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。"
   ]
 }

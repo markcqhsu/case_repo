@@ -1,4 +1,4 @@
-# case-041 工作日誌彙整優化：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-041 外銷COA 自動建立：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,54 +15,54 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a quality-assurance office beside a beverage factory floor. Xiao Li sits at a desk with a tablet leaning on a stand on his left and a large spreadsheet on a monitor on his right, copying from one to the other by hand, with a tired look and a stack of paper forms beside him. A clock-shaped icon floats above his head to show time passing. Through the window, machines run in a row. Ping-zai is not in this panel. Mood: tedious repeated copying, risk of typing mistakes.
+Scene: a quality-assurance office. Xiao Li sits among stacks of papers and barcode printouts (abstract stripes only), typing shipping details into a document by hand with several different customer templates open on a monitor as colorful tiles. A clock icon and sweat drops show it takes a long time; a few tiles have small question-mark icons. Ping-zai is not in this panel. Mood: heavy, error-prone manual work.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the same office. Xiao Li holds the tablet showing a simple audit form with checkboxes and grey bars (abstract icons only). Ping-zai stands on the desk next to the tablet, pointing at it like a guide. Lao Chen leans in from the side with a curious, interested expression. A dotted arrow icon goes from the tablet to a spreadsheet icon on the monitor. Mood: a spark of an idea, the data already exists digitally so why copy it again.
+Scene: Xiao Li stands at a warehouse dock holding a barcode scanner and a tablet, scanning a carton; a data file icon (text document icon) floats out from the scanner. Ping-zai stands on a pallet near him, pointing at the file icon. Lao Chen stands behind with a clipboard, nodding. Mood: capture shipping data once, let the program load it.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li sits at the desk using a small tool window on the monitor: two simple input boxes (a calendar icon and a person icon) and one big start button, all shown as abstract icons with grey bars. Ping-zai sits on the desk beside the keyboard pointing at the start button. Lao Chen stands behind, nodding. Mood: simple, only two things to enter.
+Scene: a split-view scene: on the left a folder icon holding many template files in different colors, with a magnifying glass picking the one that matches a product; on the right a small Python tool window with arrows from three sources: a shipping data file, an inspection database icon and a spreadsheet of extra measurements, all merging into one document. Xiao Li watches the monitor, Ping-zai sits beside the monitor pointing at the merging arrows. Mood: data from three places combined automatically.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：自動匯出
+## 第 4 格：自動產出
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a split-view scene: on the left a browser window with a report-system icon logging in by itself (a cursor arrow moves on its own), a CSV file icon flying out; on the right a spreadsheet work-log with rows filling in automatically, with colored cells appearing one after another. Xiao Li watches with arms crossed and a pleased face. Ping-zai stands on the desk holding a small stopwatch prop. Mood: automatic, quick, no hand copying.
+Scene: Xiao Li at his desk with two monitors, which show document layouts that differ for each customer (grey bars and table-grid icons only, no readable text), one in a word-processor style and one in a spreadsheet style. A small PDF icon waits at the side with an arrow. Ping-zai stands on the desk holding a small stopwatch. Mood: documents produced in the right format for each customer.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li carefully reviews the filled spreadsheet on the monitor with a pen in hand and a magnifying glass icon over a few rows, while a small calendar and an hourglass icon float nearby to suggest the audit must be recorded first. Another monitor shows a browser window that he must keep open, with a small warning triangle icon. Ping-zai sits on the desk holding a checklist prop. Lao Chen stands nearby reading the work-log with a thoughtful look. Mood: careful checking, steady and responsible.
+Scene: Xiao Li and Lao Chen review a document on the monitor side by side, Xiao Li pointing at rows with a pen while Lao Chen holds a checklist. Nearby, a folder with misplaced file icons and a spreadsheet with a warning triangle suggest the data files must keep a fixed format and templates must be stored correctly. Ping-zai sits on the desk holding a magnifying glass prop. Mood: careful human check before conversion to PDF.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright factory-side office. Xiao Li smiles, relaxed, standing up to walk out toward the production line with his tablet, leaving the finished work-log on the monitor. Lao Chen reads the work-log on a laptop and writes a reply with a pen icon. A second staff member (clearly a different person, in a teal uniform with a green cap) gives a thumbs-up in the background. Ping-zai stands in front holding a small flag. Mood: time saved for floor audits, no more copying.
+Scene: a bright office. Xiao Li gives a thumbs-up beside a monitor, a pile of finished PDF document icons beside him. Lao Chen smiles; a second staff member (clearly a different person, in a teal uniform with a green cap) pins a world-map icon with a few pins on the wall to suggest overseas customers. A small calendar with a few unfinished items suggests two products are still in development. Ping-zai stands in front holding a small flag. Mood: partially rolled out, progress continuing.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 每天早晚班都要把平板上的稽核資料，一台一台謄寫到 Excel 工作日誌，費時又容易抄錯。 |
-| 2 | 稽核資料早就在 IRP 系統裡了，何必再用人工搬一次？ |
-| 3 | 只要輸入報表日期和稽核人員姓名，按下開始，程式就接手。 |
-| 4 | 程式自動登入 IRP 下載當天報表檔，再依各產品格式填進工作日誌，約一到兩分鐘完成。 |
-| 5 | 同仁要先完成稽核記錄、執行時不關視窗，匯出後仍要確認內容，每種產品用各自的版本。 |
-| 6 | 已在一廠與二廠上線，免去逐台謄寫、避免抄錯，省下的時間可投入現場稽核。 |
+| 1 | 外銷 COA 每個客戶格式不同、資訊又多，人工逐份登打又慢，箱號和流水號常出錯。 |
+| 2 | 出貨資訊從現場條碼取得後存成檔案，直接讓程式載入，不再用手輸入。 |
+| 3 | 程式整合出貨檔、IRP 檢驗數據和額外量測的 Excel，再依產品料號從範本資料夾找出客戶專屬範本。 |
+| 4 | 依客戶需求自動產出 Word 或 Excel 格式的英文版 COA，確認後再轉成 PDF。 |
+| 5 | 出貨檔格式要固定、範本要放對位置，內容經同仁確認無誤後才轉 PDF。 |
+| 6 | 已支援多家外銷客戶的專屬格式，製作時間明顯縮短；另有兩種產品仍在開發中。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個工具是 Python 匯出程式，運作時沒有用 AI（Claude 只用在協助寫程式與設計操作介面），所以說明文字不寫「AI」。
-- 案例的限制（各產品要用各自版本、須先完成稽核記錄、執行中不可關視窗、網站格式變更要改程式）已放進第 5 格，不要畫成「完全不用人看」。
-- 螢幕、報表、日誌一律只用圖示和灰色色條，ChatGPT 容易在畫面上亂生文字，請檢查並重畫；不要出現真實機台編號、料號或人名。
-- 案例寫到約 1～2 分鐘完成，是案例自己的成果描述，caption 有保留；若有封面圖或截圖，漫畫放在「執行成果、產生價值」後面。
+- 這個工具是 Python 自動化程式，運作時沒有用 AI（Claude 只用在協助寫程式與除錯），所以說明文字不寫「AI」。
+- 案例目前是「部分上線」，尚有 2 種產品開發中，第 6 格已刻意保留這個狀態，不要畫成全部完成。
+- 案例寫到每份從至少 30 分鐘縮到約 5～7 分鐘，caption 不放具體數字；客戶名稱、PO 碼、箱號都不畫進圖裡。
+- 文件與範本畫面請只用灰色色條與圖示，ChatGPT 容易自己生出文字，請檢查。

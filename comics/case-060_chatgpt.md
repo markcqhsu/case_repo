@@ -1,4 +1,4 @@
-# case-060 東南亞六國多語言績效考核系統：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-060 AI 一般物件圖片辨識系統：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: an HR office. An HR staff member (clearly a different person, beige cardigan) sits surrounded by stacks of printed forms and several open laptop windows with spreadsheets and form icons, copying data between them with sweat on her brow. A phone on the desk is ringing. Xiao Li holds a paper form and a supervisor (clearly a different person, in a grey suit) waits holding a list. Lao Chen looks worried. Ping-zai is not in this panel. Mood: copy-paste between forms, chasing progress by hand.
+Scene: a shipping and logistics office with a warehouse window behind. Xiao Li, in a teal work uniform and white safety helmet, sits at a desk with a stack of photos and delivery paperwork, looking at one photo through a magnifying glass, then typing into a spreadsheet by hand, with a few crumpled sheets nearby. The photos show abstract boxes and labels with only grey bars. Ping-zai is not in this panel. Mood: slow, repetitive visual checking, easy to miss things.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the same office. Xiao Li sketches on a whiteboard a simple flow: a central spreadsheet icon in the middle, a phone web page icon on the left for employees, a supervisor icon on the right and several small factory icons at the bottom. Lao Chen nods. Ping-zai stands on the table pointing at the central icon. Mood: one central back office, one entrance for staff and supervisors.
+Scene: the same logistics office. Lao Chen, grey hair, round glasses, dark blue jacket, holds up a tablet showing an abstract photo icon being scanned by a glowing grid of small squares and bounding frames drawn around a few objects. Xiao Li leans in with wide eyes. Ping-zai stands on the desk next to the tablet, pointing at it like a guide. Mood: curiosity, trying an in-house image-recognition tool.
 No text, letters, numbers or logos anywhere.
 
-## 第 3 格：員工自評
+## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a production area break corner. A line worker (clearly a different person, orange cap and grey uniform) uses a smartphone to log in with a small key icon and a keypad icon, no company email needed; the screen shows a personal list of items with sliders drawn as abstract bars and a language switch icon (globe). A few world-language icons float nearby (abstract speech bubbles of different colors, no text). Xiao Li helps. Ping-zai stands on the bench watching the phone. Mood: easy to fill in, in my own language.
+Scene: a computer monitor with a simple tool window: an upload area with an image icon on the left and, on the right, the same image with colored frames around a shipping label and a delivery note, each frame linked by a line to a small tag icon with grey bars. Xiao Li drags a photo into the upload area. Ping-zai sits on the monitor stand watching the frames appear. Mood: photo goes in, objects are picked out.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：主管評核
+## 第 4 格：輸出
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a supervisor's desk with a laptop. Three supervisors (clearly different people: green shirt, blue shirt and a grey suit) are shown as three stacked small portrait icons in sequence with arrows going from first to second to third. The screen shows the employee's self-evaluation and a comment area, and a small translate icon (two speech bubbles). Xiao Li looks on. Ping-zai points at the arrows. Mood: scored one level after another, each independent.
+Scene: a laptop where the recognized items are arranged into a neat table with grey bars, and a spreadsheet file icon with a green arrow is exported beside it. Xiao Li clicks the export button; a printer in the background and a stack of delivery notes show the real documents involved. Ping-zai stands on the laptop palm rest holding a small spreadsheet prop. Mood: results turn into an Excel file automatically.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: an IT and HR planning table. Xiao Li and an HR staff member (clearly a different person, beige cardigan) check a spreadsheet back office with its column headers shown as grey bars, with a lock icon on each factory file and a small wrench-and-rocket icon showing that changes need redeploying. A translated comment on the screen has a small magnifier beside it for checking the original meaning. Lao Chen points at it. Ping-zai holds a clipboard. Mood: back-office fields must stay stable, permissions per factory, translation needs a human check.
+Scene: a desk with a tablet showing the recognition result on one side and the original photo on the other; Xiao Li compares them closely with a pen in hand, ticking a checklist, with an orange warning mark beside a blurry, dim, angled photo on the side. A small icon set around the desk shows a light bulb, an angle arrow and a blocked-object icon, suggesting lighting, angle and occlusion matter. Lao Chen stands by and nods. Ping-zai holds a tiny magnifying glass over the result. Mood: careful, AI results must be verified by a person.
 No text, letters, numbers or logos anywhere.
 
-## 第 6 格：成果
+## 第 6 格：現況
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright office. A wall screen shows a map of several small factory icons around a central one with arrows going outward only (one direction) and each with a small progress bar made of colored segments. The HR staff member (clearly a different person) and Lao Chen look at it. Xiao Li gives a thumbs-up. Ping-zai holds a small flag. A tiny label-less test-tube icon sits in the corner to show that testing and fixing continue. Mood: working version, still being tested. No numbers.
+Scene: a bright office wall with a simple progress bar that is about one third filled, next to a few test-photo folders and a tablet running the tool. Xiao Li gives a modest thumbs-up. Lao Chen and a second colleague (clearly a different person, a woman with short black hair in a light-blue shirt) review the folders together. Ping-zai stands in front holding a small flag. Mood: encouraging but still early, testing continues; no numbers shown.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 考核散在 Excel、表單和人工整理之間，HR 要不斷複製貼上、追進度。 |
-| 2 | 想法是用 Google 表格當後台，做一個網頁入口，員工和主管都從這裡進出。 |
-| 3 | 沒有公司信箱的員工，用工號和 PIN 登入，用熟悉的語言填寫自評。 |
-| 4 | 第一、二、三階主管依序獨立評分，評語還可以按需要翻譯。 |
-| 5 | 後台欄位不能亂改、各廠權限要分開設定，翻譯的評語主管仍要核對原意。 |
-| 6 | 可操作版本已完成並持續試填修正；節省多少工時，還需要量化確認。 |
+| 1 | 要判讀圖片裡的物件，只能一張一張人工查看，再手動整理成表格。 |
+| 2 | 自己開發一套圖片辨識系統，把圖片丟進去，讓 AI 找出裡面的物件。 |
+| 3 | 把出貨標籤、出貨單的照片放進系統，由 AI 辨識圖片中的內容。 |
+| 4 | 已能辨識出貨標籤與出貨單，並把結果匯出成 Excel 檔案。 |
+| 5 | 辨識結果可能受光線、角度、遮蔽影響，仍要由人對照原圖核對。 |
+| 6 | 系統還在持續開發與測試，先累積辨識成功與失敗的紀錄，再評估後續用途。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個系統運作時沒有用 AI（AI 只協助開發程式、文件和翻譯資源），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。
-- 案例狀態是「已完成可操作版本，持續試填與修正中」，六國正式上線與工時效益尚未確認，第 6 格刻意畫成進行中，不暗示已全面上線或有節省數字。
-- 畫面只用圖示、色條與抽象語言氣泡，不要出現任何文字、語言名稱、員工姓名、分數或 PIN；ChatGPT 容易自己加字。
-- 各階主管與員工要畫成明顯不同的人，避免被畫成同一個人。
-- 漫畫放在「執行成果、產生價值」後面，不取代案例原有的圖片。
+- 這個系統運作時確實用了 AI 影像辨識，所以說明文字可以寫 AI，但要同時畫出人工核對的情節。
+- 案例狀態只有約三成進度，成果只寫到已能辨識出貨標籤與出貨單並匯出 Excel，漫畫不要畫成已全面上線或大幅節省人力。
+- 標籤、出貨單、照片裡的客戶與單號都用灰色色條代替，不要出現真實客戶名稱或單據內容。
+- ChatGPT 容易讓辨識框裡出現文字，請提醒它只畫色塊、框線與圖示。
+- 案例沒有封面圖時，漫畫放在「執行成果、產生價值」後面，作為補充說明。

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """用 OpenAI 圖像 API 生成案例漫畫（圖中不含文字）。
-用法：python3 tools/comics_gen.py comics/case-075.json [--quality medium] [--only 1,3] [--redo-sheet]
+用法：python3 tools/comics_gen.py comics/case-073.json [--quality medium] [--only 1,3] [--redo-sheet]
 金鑰讀自專案根目錄 openai.key（已列入 .gitignore）或環境變數 OPENAI_API_KEY。
 輸出：comics/out/<id>/sheet.png、panel-N.png
 """

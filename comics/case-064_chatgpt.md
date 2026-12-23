@@ -1,4 +1,4 @@
-# case-064 廢料管理追蹤平台：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-064 宏全技術處專案管理平台：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a factory scrap yard area with bins of scrap material and a platform scale. Xiao Li, in a teal work uniform and white safety helmet, writes on a paper tag beside the scale. In the background are small desk vignettes of four other departments (a warehouse clerk, a general affairs person, an auditor, a finance person, each clearly a different person) each holding their own different-looking spreadsheet and paper stack, with question marks over their heads. Ping-zai is not in this panel. Mood: every department keeps its own version, messy and inconsistent.
+Scene: an engineering department office with a meeting-room wall behind. Lao Chen, grey hair, round glasses, dark blue jacket, stands surrounded by piles of progress sheets, approval documents, investment report folders and photos on a long table, looking for one project's status with a puzzled face. Xiao Li, in a teal work uniform and white safety helmet, holds two different-looking spreadsheets, unsure which is the latest version. All papers show only grey bars. Ping-zai is not in this panel. Mood: scattered data across years and plants, hard to trace changes.
 No text, letters, numbers or logos anywhere.
 
-## 第 2 格：想法
+## 第 2 格：首頁
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a meeting room table. Lao Chen, grey hair, round glasses, dark blue jacket, draws a simple flow diagram on a whiteboard with only arrows and icons: scale icon, label icon, warehouse icon, truck icon, linked to one shared database icon in the center. Xiao Li and two colleagues (clearly different people in light-blue shirts) watch. Ping-zai stands on the table pointing at the shared center icon. Mood: one label, one platform for everyone.
+Scene: Lao Chen sits at a large monitor showing a dashboard home page: a row of colored summary cards with simple icons (a clock for stale updates, a calendar for due soon, a flag for needs help, a bell for notices) and grey bars, no readable text. Xiao Li looks over his shoulder, interested. Ping-zai stands on the desk next to the monitor, pointing at the flag card. Mood: key management points visible at a glance.
 No text, letters, numbers or logos anywhere.
 
-## 第 3 格：做法
+## 第 3 格：總帳與時間軸
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: beside the platform scale, Xiao Li taps a tablet on a stand showing a few big colored category buttons and a get-number button, while a small label printer next to it prints a sticker label with only a QR-style square and grey bars. A scrap bin sits on the scale. Ping-zai stands on the table beside the printer, watching the label come out. Mood: weigh, get a number, print the label right there.
+Scene: a wide monitor split in two: on the left a project ledger as a table of grey bars with filter chips, and on the right one project page with a cover picture, a progress bar and a vertical lifecycle timeline whose nodes expand to show attached documents and photos as small icons. Xiao Li clicks one timeline node. Ping-zai sits on the monitor stand, watching. Mood: every progress update is a node with its documents, history is kept.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：共享庫存
+## 第 4 格：文件辨識
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a split scene: on the left the warehouse where a worker scans a labeled bin and a forklift moves it; on the right a general affairs office and a finance office where staff look at laptops showing the same dashboard of grey bars and inventory icons, all linked by dotted lines to one spreadsheet-style database icon in the middle. Ping-zai stands on the central desk pointing at the shared dashboard. Mood: everyone sees the same live inventory, no emails needed.
+Scene: a desk with a scanner. Xiao Li feeds a document and a spreadsheet into an upload area on the monitor; a preview table appears where several cells are highlighted yellow, next to each is a small original-document thumbnail and a confidence meter drawn as a half-filled bar. Ping-zai stands on the keyboard pointing at the highlighted cells. Lao Chen watches from the side. Mood: AI suggests field values, shown side by side with the original.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: at the scale, Xiao Li reads the weight from the scale display (an abstract dial, no numbers) and types it into the tablet by hand, while an auditor (clearly a different person, in a grey suit with a clipboard) checks the scrap bin against the list. A warning icon floats beside a stack of old paper forms that are crossed out, meaning do not go back to offline records. Ping-zai sits on the scale platform edge pointing at the tablet. Mood: weight still keyed by humans, accuracy depends on the input, follow the platform.
+Scene: Lao Chen and Xiao Li sit together, ticking chosen fields with checkboxes in the preview table and comparing them with the original paper in hand using a magnifying glass; a small orange caution icon marks one blurry scanned page. A small server-with-key icon on the side reminds that AI needs server-side setup. Ping-zai sits on the table holding a tiny stamp prop. Mood: confidence is not a guarantee, humans confirm before anything is saved.
 No text, letters, numbers or logos anywhere.
 
-## 第 6 格：成果
+## 第 6 格：現況
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright scrap-storage area where bins carry neat labels (QR-style squares only). Xiao Li, the warehouse clerk and the auditor (clearly different people) walk through checking bins with tablets, giving thumbs-up. Lao Chen watches from the side. A wall board shows a simple calendar-style timeline with one marker for trial and one marker for planned launch (icons only, no dates). Ping-zai stands in front holding a small flag. Mood: in trial, calm progress; no numbers shown.
+Scene: a meeting room where Lao Chen presents the dashboard on a wall display to Xiao Li and two managers (clearly different people, one in a grey suit, one in a light-blue shirt). A progress path on the wall shows a few finished steps with check marks and one open step with a question-mark icon for company-environment rollout. Ping-zai stands on the table holding a small flag. Mood: functions built and tested locally, company rollout and user acceptance still to confirm; no numbers.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 廢料橫跨五個單位，各自用紙本和 Excel 記錄，同一批廢料出現好幾個版本。 |
-| 2 | 統一標籤、同一平台：廢料一產生就拿到唯一編號，所有異動都記在同一處。 |
-| 3 | 秤重後在網站選廢料類別取號，標籤直接列印，貼在廢料上。 |
-| 4 | 庫存即時共享，出售或粉碎直接在網站辦出庫，廠務不用再寄信通知。 |
-| 5 | 重量仍要人工秤重、輸入，資料正確與否看輸入端；各部門也得照平台流程做。 |
-| 6 | 目前各部門在試用，預計正式上線後再補充量化成效。 |
+| 1 | 技術處的專案跨年度、跨工廠，資料散在進度表、簽呈和照片裡，難追查變化。 |
+| 2 | 首頁直接把久未更新、即將到期、需協助的專案挑出來。 |
+| 3 | 專案總帳可篩選，進去後用時間軸看歷次進度，附件跟著當次更新。 |
+| 4 | 上傳文件後，AI 提出欄位建議，並排顯示原件、辨識值與來源，供逐欄核對。 |
+| 5 | 信心分數不是保證，圖片或掃描件可能讀錯，勾選確認後才會建立或更新專案。 |
+| 6 | 主要功能已完成並通過本機測試；公司環境的部署與使用者驗收仍待確認。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個平台運作時沒有用 AI（Claude 只用在協助開發），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。
-- 案例狀態是測試中，成果沒有量化效益；漫畫的結尾只畫試用與規劃上線，不要暗示已省下多少時間或成本。
-- 廢料重量需人工秤重輸入、各部門要依平台流程操作，第 5 格刻意畫出，避免像是全自動。
-- 標籤與看板只用 QR 色塊、灰色色條與圖示，不要出現可讀文字、數字或廠名。
-- ChatGPT 容易把磅秤、標籤畫得很複雜，請維持簡單的工廠廢料區場景。
+- 這個平台設計上有 AI 文件分析，所以說明文字可以寫 AI，但案例強調 AI 只提建議、人工勾選確認後才寫入。
+- 案例限制：公司環境部署、真實資料與使用者驗收狀態尚待確認，第 6 格刻意畫出未完成步驟，不要畫成已全面上線。
+- 儀表板、總帳、文件都只畫色塊與灰色色條，不要出現專案名稱、金額、日期或真實姓名。
+- 案例沒有實際成效數據，不要暗示節省多少時間。
+- ChatGPT 容易把儀表板畫得太複雜，請維持簡單的卡片與時間軸。

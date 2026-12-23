@@ -1,4 +1,4 @@
-# case-007 宏全半年報提醒系統：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-007 LINEBOT 應用 : 推播功能與資料即時查詢：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a large meeting room during a presentation: a presenter, Xiao Li, stands at a projector screen showing abstract chart shapes, glancing nervously at his wrist watch. Around the table sit managers; Lao Chen at the head of the table taps his fingers while another clearly different person, a manager in a dark suit with a tie, looks at the clock on the wall. Ping-zai is not in this panel. Mood: tense, easy to run over time.
+Scene: a quality assurance office where Xiao Li sits at a desk with a smartphone showing a busy group chat full of speech bubble shapes (no readable text), while typing reminders manually on a keyboard. Several phones on the desk blink with notification dots. Lao Chen is out of focus in the background, looking at a wall calendar. Ping-zai is not in this panel. Mood: overwhelmed by manual reminders and repeated questions.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a small office desk where Xiao Li and Lao Chen look at a laptop showing a big flip-clock style countdown made of abstract rounded cards. Ping-zai stands on the desk next to the laptop, pointing at the clock. Lao Chen smiles and nods. Mood: a bright idea, a big countdown clock for the meeting.
+Scene: an office where Xiao Li and Lao Chen look at a whiteboard sketch: a chat bubble icon on the left, linking to two branches, a clock-and-bell icon and a database cylinder icon. Ping-zai stands on the desk pointing at the whiteboard. Mood: an idea, one bot with two paths, push reminders and instant lookup.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a close view of a laptop screen: on the left a list of agenda bars with small clock icons, on the right a large flip clock. Xiao Li clicks one agenda bar and the flip clock jumps to the matching time. Ping-zai sits on the desk next to the keyboard, watching the clock flip. Mood: easy to use, one click to start.
+Scene: a close view of a phone held by a person in a group chat: bubbles with small bell and calendar icons arrive on schedule, one with a document attachment icon. Behind the phone, a monitor shows a workflow canvas of connected nodes with a clock node. Xiao Li smiles. Ping-zai sits beside the monitor, pointing at the clock node. Mood: automatic, on time.
 No text, letters, numbers or logos anywhere.
 
 ## 第 4 格：功能亮點
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the meeting room: the flip clock is shown on the large projector screen in fullscreen, a small bell icon with a sound wave appears beside it, and the presenter hears it and smiles. Lao Chen nods on the side of the table. Ping-zai sits on the table near the projector remote, with one hand raised like reminding. Mood: gentle reminder, the clock turns red and counts upward when overtime.
+Scene: a factory floor: a clearly different person, a line operator in a grey uniform and cap, holds a phone showing a menu of four product-type icons (plastic cap, aluminium cap, claw cap, PET bottle) as tiles; below, a reply card with a picture thumbnail, a few grey bars and a lightbulb icon. Xiao Li stands beside him pointing. Ping-zai stands on a nearby machine base, watching. Mood: quick help on site.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a meeting room preparation scene: Xiao Li and Lao Chen test the countdown before the meeting, with a laptop connected to a projector cable and a speaker on the table. Lao Chen holds a paper agenda with grey bars and compares it with the agenda on the laptop. Ping-zai sits on the table next to the speaker, looking thoughtful. Mood: careful, check agenda and sound before the meeting begins.
+Scene: a meeting corner where Lao Chen and a clearly different person, a quality engineer in a white lab coat with glasses, review a checklist board with empty tick boxes and icons of a database cylinder, a clock and a wrench next to a phone showing a reply card. Xiao Li updates data on a laptop. Ping-zai sits on the table next to the checklist board, looking thoughtful. Mood: serious, bot suggestions are not the final answer.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the meeting room: the presentation proceeds calmly, a presenter finishes just as the clock shows the end, managers nod. Xiao Li smiles at the back of the room holding a laptop, Lao Chen applauds. Ping-zai stands on the table beside the projector, giving a thumbs-up. Mood: orderly and smooth meeting.
+Scene: the QA office: Xiao Li relaxes with a cup of tea while the group chat on a monitor shows tidy bubbles with bell icons arriving by themselves, and a coworker in a green shirt, clearly a different person, smiles at his phone. Lao Chen gives a thumbs-up. Ping-zai sits on the desk, happily waving. Mood: calm, information reachable anytime.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 半年報會議的報告人很多，每個人時間有限，講著講著就容易忘了時間、超時。 |
-| 2 | 做一個倒數計時網站，用翻頁鐘的樣式顯示，讓大家一眼就看到剩多少時間。 |
-| 3 | 議程表內建好，點一個項目就自動帶入時間，議程內容也能自己編輯。 |
-| 4 | 快到時間會提醒，時間到再提醒一次，超時後改成正計時，全螢幕投影大家都看得到。 |
-| 5 | 會議前要先確認議程時間與音效、投影都正常，避免現場出狀況。 |
-| 6 | 會議進行更守時，報告人和主持人都更容易掌握節奏。 |
+| 1 | 品保單位要在 LINE 群組手動發提醒、回報，還要隨時回答班表、分機和異常排除的詢問。 |
+| 2 | 規劃兩個做法：LINE Bot 搭配 n8n 主動推播，另一個搭配雲端資料庫即時查詢。 |
+| 3 | n8n 依排程推播待辦、會議提醒與每日回報，輸入指定關鍵字也能查班表與分機。 |
+| 4 | 現場人員用選單點產品類別，bot 結合 AI 查雲端資料庫，回覆可能原因、對策和參考圖片。 |
+| 5 | 資料庫要持續更新，規則要調整避免誤發，實際的異常排除仍要專業人員確認。 |
+| 6 | 目前已在品保群組實際使用，減少手動發訊息和逐一回覆，同仁隨時用 LINE 就能查到。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 本案例資料只有摘要、功能與工具，沒有問題背景與量化成果，所以第 1 格痛點與第 6 格成果只做保守的情境推演，成果不放數字。
-- 本工具運作時沒有使用 AI，Claude 只用於協助開發，caption 不提 AI。
-- 案例沒有寫明「限制與注意事項」，第 5 格以會前測試議程、音效與投影作為合理的人工確認，請依需要調整。
-- 時鐘與議程只用圖形表示，請避免 ChatGPT 畫出可讀數字或文字。
-- 部署於 Vercel 與案例細節沒有畫入圖中。
+- 案例方案二整合 LLM 語言模型，運作時有使用 AI，因此 ai_in_operation 為 true。方案一的 n8n 推播則沒有用 AI。
+- 第 5 格呈現案例限制：資料庫要持續維護、觸發規則需調整、異常排除仍須專業人員確認。
+- 案例目前是雛型，已在品保群組使用，成果沒有量化數字，caption 不放數字。
+- 聊天畫面與選單請只用圖示和色塊，不要出現可讀文字或真實人名。
+- 現場作業員與品保工程師是不同於主要角色的人物，請維持穿著區別。

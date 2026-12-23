@@ -1,4 +1,4 @@
-# case-061 外籍員工薪資清冊離線比對工具：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-061 紙本單據線上取號系統：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a finance office desk covered with printed paper payroll lists and a laptop showing a spreadsheet of grey rows and columns. Xiao Li, wearing a teal work uniform and white safety helmet as usual, sits at the desk running a finger down the paper list while comparing it with the spreadsheet, rubbing his tired eyes. A blurry scanned page lies beside the keyboard with smudged marks (no readable writing). A second person, clearly a different person (a finance colleague in a beige cardigan with a ponytail), looks over with a worried frown. Ping-zai is not in this panel. Mood: tedious line-by-line checking, worried about misreads.
+Scene: a general affairs office with a whiteboard on the wall covered in scribbled number-like marks and tally strokes (no readable writing). Xiao Li, in a teal work uniform and white safety helmet, stands in front of the whiteboard holding a paper payment form, scratching his head, while two other staff (clearly different people: one in a grey suit holding a suitcase, one in a navy polo) queue behind him looking puzzled. A few paper forms with crossed-out marks lie on a desk. Ping-zai is not in this panel. Mood: confusing, easy to duplicate or skip numbers, nothing recorded.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the same finance office. Lao Chen, grey hair, round glasses, dark blue jacket, points at a desktop computer where an electronic filing window is open (abstract icons and grey bars only) and a printer-selection list with a PDF-document icon highlighted. Xiao Li leans in, nodding. Ping-zai stands on the desk beside the monitor, pointing at the highlighted icon like a guide. Mood: a spark of an idea, save a text-based PDF instead of an image.
+Scene: an office desk. Lao Chen, grey hair, round glasses, dark blue jacket, sits at a laptop and points at a clean web page showing four big colored buttons, each with a different simple document icon (payment, advance, expense proof, purchase request) and no readable text. Xiao Li stands beside him, interested. Ping-zai stands on the desk next to the laptop, pointing at the buttons. Mood: a simple idea, one website issues the numbers.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a Windows laptop on a desk showing a simple friendly window with three big buttons: a PDF-document icon, a spreadsheet icon and a folder icon, with a green progress bar underneath. Xiao Li clicks the folder icon with the mouse. A small padlock-and-laptop badge floats near the laptop to suggest everything stays on this machine, with no cloud or arrow leaving the computer. Ping-zai sits next to the laptop holding a tiny checklist prop. Mood: simple, offline, no command typing.
+Scene: Xiao Li at his desk, away from the general affairs office, clicks one of the big document-type buttons on his laptop; a big round get-number button glows and a single ticket-like card slides out with grey bars and a small icon. A paper form with a blank number box sits beside the keyboard. Ping-zai sits on the desk pointing at the ticket card. Mood: one click, unique number, no walking over.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：配對比對
+## 第 4 格：記錄
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a split view on one monitor: on the left a document page icon with rows, on the right a spreadsheet icon with rows; thin glowing lines connect matching rows between them, using an ID-card icon as the matching key. A few connected rows glow green, one pair glows orange for a difference, one row on the left has no partner and is marked with a grey question-mark icon. Xiao Li watches, pointing at the orange pair. Ping-zai stands on the keyboard holding a magnifying glass prop. Mood: precise matching by a unique ID, differences highlighted.
+Scene: a cloud icon above the laptop with a counter/key-box icon inside, and a dotted line leading down to a database page icon with rows of grey bars, a small person icon and a calendar icon on each row, plus a little circular-arrow retry icon. Xiao Li fills the number into a paper form with a pen. Ping-zai stands on the desk next to the laptop holding a tiny notebook prop. Mood: every number is recorded with who and when, automatically backed up.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li holds a printed image-only PDF page (blurry, scribbled lines only) and a warning dialog on the monitor with a yellow triangle icon and a stop-hand icon, telling him to get the text version. Next to it, a result list has a few items flagged with a small person-with-magnifier icon meaning needs human check. The finance colleague in a beige cardigan opens a binder of original files to check them manually. Ping-zai sits on the desk pointing at the warning icon. Mood: careful, honest limits, human checking of flagged items.
+Scene: Xiao Li at his desk holds the paper form with a pen, signing it by hand, while a small hourglass icon floats above the laptop showing the number takes a few seconds to arrive. Lao Chen stands behind pointing at an empty lock-shaped placeholder icon by the website window, meaning login is not set up yet. A paper approval folder sits at the corner of the desk. Ping-zai sits on the desk, tapping the hourglass. Mood: honest limits, forms still filled by hand, a few seconds wait, no login yet.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright finance office. Xiao Li and the finance colleague in a beige cardigan look together at a laptop showing a tidy report with a pie icon and a short list of flagged rows (grey bars, a few orange marks), and a CSV/spreadsheet file icon beside it. Lao Chen stands behind them, nodding. A small package-box icon on the desk stands for the Windows release folder. Ping-zai stands in front holding a small flag. Mood: calm, satisfied, still being verified; no numbers shown.
+Scene: a bright office during the day. Several staff (clearly different people: Xiao Li, a woman in a navy polo, a man in a grey suit with a suitcase) each use laptops or phones to get numbers, while the whiteboard in the background is empty and clean. Lao Chen smiles near the door giving a thumbs-up. Ping-zai stands on the front desk holding a small flag. Mood: calm and satisfied, in use since launch, no numbers shown.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 每月兩批外籍員工薪資，要逐筆核對清冊與 Excel，圖片版 PDF 又常讀錯字。 |
-| 2 | 改從電子申報系統用 Microsoft Print to PDF 另存，就能得到可讀取文字的 PDF。 |
-| 3 | 在本機選好 PDF、Excel 和結果資料夾，介面是繁體中文，不用輸入任何指令。 |
-| 4 | 依居留證號一對一配對，再比對姓名、代號與金額，差異和缺漏一目了然。 |
-| 5 | 圖片版 PDF 會先提示並停止；待確認項目仍要回查原始檔，人工確認。 |
-| 6 | 七月清冊已測試比對成功，可匯出報表供回查；實際節省工時仍待量測。 |
+| 1 | 紙本單據的編號要跑去總務部白板登記，出差或新進同仁常搞混，還會自己亂編。 |
+| 2 | 財務主管想到：做一個線上取號網站，由系統統一發號。 |
+| 3 | 選好單據類型、點一下，就拿到不重複的號碼，不必再跑到總務部。 |
+| 4 | 系統自動記下是誰、哪天取的號，並同步到雲端資料庫備份，出錯時能追查。 |
+| 5 | 系統只負責發號，表單仍要人工填寫與簽核；取號要等幾秒，也還沒有登入驗證。 |
+| 6 | 2026 年 5 月上線至今，同仁點一下就能取號，每個號碼都能追溯到人和日期。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個工具運作時沒有用 AI，AI（Codex）只用在協助開發與整理規則，所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。
-- 案例的重點限制是需要文字版 PDF、待確認項目要人工回查原件；第 5 格刻意畫出警示與人工核對，不要畫成按一下全部搞定。
-- 所得清冊、薪資、證號、姓名都屬敏感資料，圖中一律只用灰色色條，不要出現真實姓名、證號或金額。
-- 案例寫明尚未量測節省工時與錯誤率，且無 Python 電腦的實際驗證仍待完成，所以成果格不放任何效益數字。
-- ChatGPT 容易在螢幕與紙張上亂寫文字，請提醒它只畫色塊與圖示，不要出現可讀文字。
+- 這個網站運作時沒有用 AI（Claude 只用在協助開發與部署），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。
+- 案例限制：取號要等數秒、系統只發號不處理簽核、尚未設登入驗證。這些要在第 5 格表現出來，不要畫成完美無缺。
+- 白板、單據、號碼一律不要畫出可讀的文字或數字，只用色塊與灰色色條。
+- 成果只寫到「各部門反饋大致良好」與可追溯，沒有量化效益，所以不畫節省時間的數字。
+- 案例若已有封面圖或截圖，漫畫放在「執行成果、產生價值」後面，不取代它們。

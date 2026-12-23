@@ -1,4 +1,4 @@
-# case-044 AI 輔助建廠專案資料庫與工程總帳系統開發：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-044 生成式 AI 輔助飲料廠噪音作業危害預防教育訓練：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,54 +15,54 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a plant construction project office. A big table is covered with scattered site photos (abstract), meeting notes, folders, contract papers, and change-order sheets, with sticky notes everywhere. Xiao Li searches through the pile with a confused look while Lao Chen stands holding a phone and looking worried. Floor-plan blueprints hang on the wall. Ping-zai is not in this panel. Mood: scattered information, hard to find and track.
+Scene: a training room in a beverage factory. A projected slide shows a static page with dense text lines and a few small icons (grey bars only). Several trainees (clearly different people in factory uniforms) sit with glazed, sleepy faces; one yawns. Xiao Li stands at the front as the instructor with a pointer, looking a bit helpless. Ping-zai is not in this panel. Mood: abstract noise rules are hard to connect with real work.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li sits at a laptop and describes a need by typing into a chat window, shown as a chat-bubble icon, while a rough sketch of a web page with boxes and tabs (grey bars only) is shown on the monitor next to him. Ping-zai stands on the table pointing at the sketch. Lao Chen nods. Mood: describe the need, adjust the page together.
+Scene: a safety officer's desk. Xiao Li sits at a laptop where a chat window and an image-generation panel are open, showing cute chibi-style factory characters, a conveyor, a forklift and filling machines as small thumbnails. Ping-zai sits on the desk next to the laptop looking at the thumbnails with excitement. Lao Chen stands behind, nodding. Mood: why not turn noise topics into familiar factory scenes.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a large monitor shows a web app with a left menu for different plant sites (small building icons) and tabs for checklist, specs, meeting notes and ledger, drawn as simple icons and grey bars. Xiao Li clicks a tab. Ping-zai stands on the desk beside the monitor holding a pointer stick. Lao Chen watches. Mood: one place for each site's data.
+Scene: Xiao Li places a row of storyboard cards on a table, each card a tiny chibi scene (a conveyor with sound-wave arcs, a motor, a forklift, a packer). A tablet beside him shows a short animation preview with a play-button triangle. Ping-zai stands on the table holding a clapperboard prop. Mood: scripting and storyboarding scenes one by one.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：工程總帳
+## 第 4 格：情境教材
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: close view of a ledger page on a monitor: three cards of construction types (a building icon, a plug-and-bolt icon, a paint-roller icon), a bar chart with grey bars, and small stacked cards for contract entries and design changes with photo thumbnails. A plus and minus icon sit on the cards. Xiao Li adds a card; the bar chart updates. Ping-zai sits at the edge of the desk holding a calculator prop. Mood: totals follow the cards automatically.
+Scene: a lively chibi-style illustration on a large screen in the training room: a bottling line with machines, motors and a conveyor; curved sound-wave arcs radiate from the machines and grow toward a worker figure wearing earplugs. Beside it, small icons of an earmuff and a sound-barrier panel. Xiao Li explains while Ping-zai stands on the lecture table pointing at the screen. Mood: visual, easy to understand.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li and Lao Chen look at the ledger; a card with an empty-zero icon shows a missing amount, a backup disk icon with a calendar sits at the side, and a currency-exchange icon with a small question mark sits near the rate setting. A colleague from another department (clearly a different person, in a gray suit and glasses) points at the exchange icon to confirm. Ping-zai sits on the table holding a checklist prop. Mood: careful verification and backups.
+Scene: Xiao Li and a safety-and-health officer (clearly a different person, in a navy vest with glasses) review slides on a monitor, checking earplug placement and machine details with a magnifying glass icon and a checklist, with a tiny warning triangle on a slide where a detail looks wrong. Lao Chen holds a regulation binder. Ping-zai sits on the desk holding a checklist prop. Mood: professional content must be verified by humans.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the project office looks tidy now: Xiao Li, Lao Chen and the colleague from another department (clearly a different person, in a gray suit and glasses) gather around one monitor showing the web system, with a tidy shelf of folders behind them. A small server box with a house icon on the desk suggests it runs locally on the company's own computer. Ping-zai stands in front holding a small flag. Mood: organized, ready to extend to other sites.
+Scene: the training room again, now lively: trainees (clearly different people in factory uniforms) watch the animated screen attentively, a few nodding and one raising a hand. Xiao Li teaches with a smile, Lao Chen stands at the back with a satisfied look. Ping-zai sits on the front desk holding a small flag. Mood: engaged learning, a reusable approach.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 建廠的規格、會議紀錄、發包與設計變更散在各種文件裡，查找和追蹤都很費力。 |
-| 2 | 專案團隊用文字和畫面截圖說明需求，邊看邊調整出一套依廠區整理的網頁系統。 |
-| 3 | 每個廠區都有查核表、需求規格、會議紀錄、資料管理和工程總帳，集中在同一個地方。 |
-| 4 | 土建、機電、室修分開管理，金額摘要依有效的發包與設計變更卡片自動加總。 |
-| 5 | 原發包金額要先建卡片、匯率由使用者設定須再核對，附件和資料庫也要定期備份。 |
-| 6 | 目前在本機運作並持續改進，資料集中、好查找，也可以延伸到其他廠區。 |
+| 1 | 傳統噪音教育訓練多是文字、法規和靜態簡報，員工很難和自己的工作連結起來。 |
+| 2 | 職安人員決定用生成式 AI 把抽象的噪音知識，變成飲料工廠裡熟悉的 Q 版情境。 |
+| 3 | 他先規劃課程架構，再設計腳本與分鏡，用 AI 生成 Q 版人物、設備和噪音情境動畫。 |
+| 4 | 動畫呈現噪音怎麼產生、傳到人身上，也說明耳塞耳罩和工程改善。 |
+| 5 | 法規與專業內容要由職安人員確認，設備、PPE 和動作都要逐頁檢查，動畫不能取代風險評估。 |
+| 6 | 完成噪音教育訓練教材與情境動畫，並建立可延伸到其他職安主題的 AI 教材製作模式。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這套系統運作時沒有用 AI；AI（Codex）只用在協助開發程式與排查問題，所以說明文字不寫「AI」。
-- 案例限制：目前只有本機版本、沒有公開網址，所以第 6 格用本機伺服器圖示表示，不要畫成雲端或對外網站。
-- 金額、匯率、廠區名稱與合約資訊不放進圖裡，畫面只用圖示與灰色色條。
-- 若案例有封面圖或截圖，漫畫放在「執行成果、產生價值」後面，不取代它們。
+- 這個案例的 AI 用在製作教材（課程整理、Q 版圖像、動畫），不是某個軟體系統運作時用 AI；因為 AI 是案例的核心做法，caption 有提到 AI，所以 ai_in_operation 設為 true。
+- 案例限制：AI 生成的法規、設備、PPE 與動作都需人工確認，第 5 格已呈現；不要畫成「AI 做完就能直接用」。
+- ChatGPT 容易畫錯耳塞耳罩的佩戴方式與機台外觀，請檢查；投影片與標示只用圖示，不要出現文字。
+- 案例已有的教材與動畫成果不被取代，漫畫放在「執行成果、產生價值」後面。

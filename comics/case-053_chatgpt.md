@@ -1,4 +1,4 @@
-# case-053 SOP制度標準化：建立一致、可追溯的作業管理機制：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-053 異常工作負荷管理辦法修訂：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a busy office with several desks. Xiao Li holds three different paper documents with different layouts and asks a colleague (clearly a different person, yellow cardigan) who points at a fourth different version on a screen. Files are scattered in piles, some folders marked with mismatched colors. Lao Chen stands with a puzzled look, scratching his head. Ping-zai is not in this panel. Mood: everyone does the same job differently, versions are mixed up.
+Scene: a nurse's office with shelves of binders and a desk. A nurse (clearly a different person, light blue uniform) flips through a thick management document on one side and a pile of regulation papers on the other, comparing them with a ruler, looking overwhelmed. Xiao Li brings another stack of papers. Lao Chen stands by with a worried face. Ping-zai is not in this panel. Mood: too many clauses to compare by hand, easy to miss something.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a meeting room whiteboard sketch of a circular lifecycle diagram with simple icons (pen, magnifier, stamp, book, check). Lao Chen draws on the whiteboard with a marker, Xiao Li takes notes, Ping-zai sits on the table pointing at the circle. Mood: a clear idea, manage SOPs through their whole lifecycle.
+Scene: the same office. The nurse (clearly a different person, light blue uniform) places documents next to a laptop that shows a chat-style assistant with two document columns side by side and small link lines between them. Xiao Li points at the screen. Ping-zai sits beside the laptop looking at the link lines. Lao Chen smiles. Mood: let AI read both side by side.
 No text, letters, numbers or logos anywhere.
 
-## 第 3 格：做法一
+## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a work floor interview. Xiao Li, holding a tablet, interviews an operator (clearly a different person, in a teal uniform) at a workstation while the operator demonstrates the real steps. A laptop on a cart shows a unified document template made of grey bars and a flow-chart sketch with handover nodes. Ping-zai stands on the cart watching. Mood: write down what is really done, not just what is assumed.
+Scene: a laptop screen with a split view: left column of grey bars for the current document, right column for the regulation, and colored link lines connecting matching clauses, a few highlighted in yellow. Xiao Li and the nurse (clearly a different person) lean in together. Ping-zai stands on the desk with a small magnifying glass prop. Mood: AI points out where the document needs adjusting, with reasons.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：做法二
+## 第 4 格：追蹤修訂
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a review room. A document with a stamp-like check icon is placed on a central tablet-style document platform that shows version blocks, a lock icon and a small history list made of grey bars. Xiao Li and a colleague (clearly a different person, in a blue shirt) review a printed draft with a pen and role-play a scenario. Ping-zai holds a small stamp. Lao Chen approves. Mood: review, test in practice, publish only the valid version.
+Scene: a document on the screen showing tracked changes, drawn as red-and-blue strike-through bars and insert bars in the margins, with small bubble icons for reasons. The existing structure of chapters stays intact in a left sidebar. Xiao Li studies it with a pen while the nurse (clearly a different person) nods. Ping-zai stands on the desk giving a thumbs-up. Lao Chen watches. Mood: keep the company structure, show every change clearly.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a training room. Xiao Li demonstrates a task for trainees (clearly different people, mixed outfits) following a printed SOP card, while Lao Chen watches with a checklist and an old crossed-out version of a document sits in an archive box. A small AI assistant window on a laptop shows a draft with a question mark and Ping-zai holds a clipboard with a check box, reviewing it. Mood: AI drafts only help, people confirm, practice it for real.
+Scene: the nurse (clearly a different person, light blue uniform) checks the regulation original on paper against the screen, with a large magnifying glass over a clause, while a stamp-like approval icon on a document-control folder waits unchecked. Lao Chen points at the folder, reminding about formal approval. A small privacy lock icon sits on a health-interview sheet. Ping-zai holds a clipboard with a check box. Mood: verify the originals, confirm item by item, formal approval still needed.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright office wall with a simple progress board of colored sticky notes moving toward a finished column, no numbers. Xiao Li pins a note. Lao Chen and a colleague (clearly a different person) look at it. Ping-zai stands on the desk with a small flag. Mood: planned, a pilot is moving forward, expected gains still to be measured.
+Scene: a bright office. The nurse (clearly a different person) hands a finished revised document to Lao Chen who smiles, while Xiao Li puts a copy on a shelf. On the wall a simple icon sequence shows a doctor interview and a privacy lock. Ping-zai stands on the desk holding a small flag. Mood: a revised version with clear marks, ready for review. No numbers.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 同一件工作每個人做法不同，文件格式和版本也不一致。 |
-| 2 | 想法是把 SOP 從編寫、審查、發布到修訂，都放進同一套管理制度。 |
-| 3 | 先到現場訪談實際作業，再用統一範本寫下步驟、權責和異常處理。 |
-| 4 | 文件經審查和情境演練後核准發布，集中管理有效版本。 |
-| 5 | AI 只是輔助草稿，仍須人工審查、實際演練，不能只有文件沒有落實。 |
-| 6 | 目前是導入規劃，先試行高頻流程，成效要之後量測才能確認。 |
+| 1 | 辦法條文要和法規、指引一條一條比對，內容多又費時，也容易漏看。 |
+| 2 | 想法是把辦法、法規和官方指引都交給 AI，請它逐條對照。 |
+| 3 | AI 逐條比對後，列出需要調整的條文和理由。 |
+| 4 | 在保留公司既有架構的前提下，產出修改處清楚標示的追蹤修訂版。 |
+| 5 | AI 引用的條文要回原文核對，職護逐項確認，並經文件管制程序才生效。 |
+| 6 | 完成修訂版，修改處一目了然，可直接進入審核。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 本案例是「導入規劃中」，提案草案，實際進度待確認，所以第 6 格只畫試行進度板，不暗示成效已達成。
-- AI 只用來整理草稿、檢查一致性與製作教材，且都要人工審查；第 5 格用來呈現這個限制。
-- 文件、看板、範本一律用灰色色條與圖示，不要出現文字或編號；ChatGPT 容易自己寫字。
-- 漫畫不要畫出「機密資料輸入未核准工具」的情境；AI 視窗只畫成抽象草稿。
-- 案例若已有封面圖，漫畫放在「執行成果、產生價值」後面，不取代它。
+- 案例是 AI 協助對照法規與擬修訂文字，AI 的建議是否採用由職護決定；第 5 格刻意畫回原文核對與正式核准。
+- 不要畫出文件編號與條文內容，文件只用灰色色條；ChatGPT 容易自己寫字。
+- 職護是與主角明顯不同的人，請維持淺藍制服。
+- 員工健康與隱私資料只用鎖頭圖示，不要畫出個別員工的健康畫面。
+- 案例沒有量測數字，漫畫與說明文字都不放數字；漫畫放在「執行成果、產生價值」後面。

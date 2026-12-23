@@ -1,4 +1,4 @@
-# case-050 生成式 AI 輔助 CPR／AED 緊急救護教育訓練：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-050 鄰氯苯酚樣品送驗鋁箔防逸散包裝指引：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,54 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a training room in a factory. A projected slide shows a static diagram with arrows and a stick-figure CPR sequence (grey lines only). Trainees (clearly different people in factory uniforms) look confused, some tilting heads. Xiao Li stands at the front as instructor with a pointer, trying to explain the timing and teamwork. Ping-zai is not in this panel. Mood: sequence and teamwork are hard to show with still pictures.
+Scene: a chemistry lab bench near a loading dock. A small glass sample bottle sits on the bench with faint wavy smell lines rising from it (abstract wavy lines only). Xiao Li, wearing safety glasses and gloves over his teal work clothes, wrinkles his nose and holds a loose zip bag and a roll of tape, unsure how to pack it. A courier (clearly a different person, brown uniform and cap) waits at the door with a parcel cart. Ping-zai is not in this panel. Mood: smell leakage worry, no clear packing method.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li at a laptop in the safety office with a storyboard of chibi 3D scenes in small thumbnails: finding a person, calling for help, pressing the chest, using the AED, ambulance crew arriving. Ping-zai sits on the desk pointing at the storyboard happily. Lao Chen stands behind, giving an approving nod. A lightbulb icon floats above. Mood: turn the whole rescue flow into a continuous animation.
+Scene: a lab corner with a fume hood. Lao Chen, Xiao Li and Ping-zai stand around a table with a laptop showing a chat window, a small checklist of tick boxes made of grey bars and a sketch of nested layers (bottle, bag, foil, bag, box). Xiao Li points at the layered sketch. Ping-zai stands on the table next to the laptop looking at the sketch. Lao Chen nods. Mood: an idea, protect the sample in layers and explain it with picture cards.
 No text, letters, numbers or logos anywhere.
 
-## 第 3 格：做法
+## 第 3 格：做法一
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a desk with a storyboard of chibi scenes pinned on a board and a laptop beside it, where a generated animation shows a chibi factory worker kneeling by a person lying on the floor. Xiao Li adjusts positions with a stylus on a tablet; a character reference sheet lies beside him so the characters stay the same across scenes. Ping-zai stands on the desk holding a clapperboard prop. Mood: scene-by-scene control of characters and actions.
+Scene: inside a ventilated hood, Xiao Li in safety glasses, gloves and lab coat tightens a screw-cap glass sample bottle with a gasket ring visible, then slides it into a first chemical-resistant zip bag and seals it. Wavy smell lines are contained. Ping-zai stands on the bench edge giving a thumbs-up. A small exhaust airflow arrow icon shows ventilation. Mood: careful, protected, step by step.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：AED 情境
+## 第 4 格：做法二
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a chibi factory scene on a big screen: a collapsed worker on the floor, a coworker pressing on the chest with straight arms, another coworker bringing an AED box with a heart-and-lightning icon and placing the pads on the chest. A phone icon with a siren icon suggests a call for help. Xiao Li watches the screen, Ping-zai stands beside it pointing at the pad placement. Mood: clear, orderly teamwork.
+Scene: a packing table. Xiao Li wraps the sealed bag completely in aluminum foil, folding the seams inward, then slides it into a second zip bag and places it in a rigid shipping box padded with cushioning material. A series of five abstract picture cards in a row on the wall shows the nesting order with simple icons. Ping-zai stands next to the box holding up a cushioning piece. Lao Chen watches. Mood: layered wrapping, tidy and protected.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li and a safety-and-health officer (clearly a different person, navy vest, glasses) pause the animation and compare the chibi hand position and pad placement with a reference diagram, with a magnifying glass and a checklist. A CPR training dummy lies on a mat in the background for real hands-on practice. Ping-zai sits on the table holding a checklist prop. Mood: AI-made motion needs frame-by-frame checking, animation cannot replace practice.
+Scene: a lab desk. Xiao Li sniffs cautiously near a finished package while a red question-mark icon floats up; he looks at the bottle cap and gasket instead of adding more foil. On the desk are an SDS-style document icon with a stack of pages, a shipping rules folder and a phone call to the courier. Lao Chen points at the folder, reminding to check regulations. Ping-zai stands beside the folder. Mood: foil is only an extra layer, check the bottle and shipping rules first.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a training room: trainees (clearly different people in factory uniforms) watch the animation on a big screen, then a group practices on dummies on the floor with an instructor guiding. Xiao Li smiles, Lao Chen applauds. Ping-zai stands in front holding a small flag. Mood: animation and hands-on practice working together.
+Scene: a shipping area. A neat finished package with a hazard-icon sticker (abstract diamond shape, no text) sits on a cart, ready for the courier (clearly a different person, brown uniform) who nods. On the wall hangs a set of picture cards showing the packing order. Xiao Li gives a thumbs-up. Lao Chen smiles and Ping-zai stands on the cart beside the package holding a small flag. Mood: a standard method everyone can follow, calm and safe. No numbers.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | CPR 和 AED 是連續動作又要多人分工，只看文字和靜態圖片，很難想像真正的救援流程。 |
-| 2 | 把完整急救流程拆成連續場景，用 3D Q 版動畫在工廠情境裡演一遍。 |
-| 3 | 逐幕控制人物、位置和動作，維持固定角色與工廠場景，再加上旁白和繁體中文字幕。 |
-| 4 | 動畫呈現從發現患者、求援、胸外按壓到使用 AED，再到 119 救護人員接手的完整過程。 |
-| 5 | AI 生成的人體動作要逐幕檢查，按壓和貼片位置須校正；動畫不能取代 CPR 實作訓練。 |
-| 6 | 完成工廠情境的 CPR／AED 動畫教材，搭配實作訓練，也累積了可持續更新的應變影音素材。 |
+| 1 | 要送驗的樣品有氣味，包裝方式不統一，現場不知道怎麼包才安心。 |
+| 2 | 想法是用多層包裝防護，並用圖卡把步驟講清楚，讓大家一看就懂。 |
+| 3 | 在通風處穿好防護具，旋緊玻璃樣品瓶，再放進第一層密封袋。 |
+| 4 | 鋁箔完整包覆、接縫向內折，再套第二層密封袋，放進硬質外盒並固定。 |
+| 5 | 鋁箔只是輔助阻隔；仍聞到氣味要先檢查瓶蓋和墊片，並確認運輸規定。 |
+| 6 | 完成標準包裝流程與圖卡，現場人員可以照圖示一致執行。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個案例的 AI 用在製作教材（腳本、動畫、AI 旁白），不是某個軟體系統運作時用 AI；因為 AI 是核心做法，caption 有提到 AI，所以 ai_in_operation 設為 true。
-- 案例限制：AI 動畫只是教育輔助，不能取代 CPR 實作，人體動作與 AED 貼片位置須逐幕檢查，第 5 格已呈現。
-- ChatGPT 很容易畫錯按壓姿勢、手的位置與 AED 貼片位置，請特別檢查；人物與場景不放文字或真實公司標誌。
-- 案例已有動畫成果，漫畫放在「執行成果、產生價值」後面，不取代它們。
+- 案例重點是「不使用吸附材料」的多層包裝；漫畫第 3、4 格依序畫瓶、袋、鋁箔、外袋、硬質外盒，請 ChatGPT 不要多畫吸附材料。
+- 第 5 格刻意呈現限制：鋁箔不能取代瓶子本身的密封，並要確認 SDS 與運輸規定。
+- 瓶身、標示、圖卡一律用抽象圖樣，不要出現化學品名稱或危害文字；ChatGPT 容易自己加字，請提醒。
+- 現場人員必須穿戴護目鏡與手套並在通風處作業，容易被畫漏。
+- 案例有宣導圖卡，漫畫放在「執行成果、產生價值」後面，不取代它。

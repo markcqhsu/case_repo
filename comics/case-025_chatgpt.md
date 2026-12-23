@@ -1,4 +1,4 @@
-# case-025 季度總表歷史處理方式自動彙整工具：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-025 宏全國際集團 THC 尾牙抽獎系統前台美化與流程優化：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: an office desk with two big spreadsheet windows side by side on a monitor and a pile of printed old tables beside it; Xiao Li copies cells one by one from the old table to the new, with a stack of tired sticky notes on the monitor edge. Lao Chen glances at the clock on the wall. Only grid lines and grey bars, no readable text. Ping-zai is not in this panel. Mood: repetitive quarterly lookup, tiring and error prone.
+Scene: a company year-end party venue backstage where Xiao Li operates a laptop showing a crowded control-panel style screen full of small buttons, switches and grey bars; he looks confused about what to click next. Lao Chen, the event organizer, stands nearby with a worried look. Through a gap in the curtain, a dim stage with a projector screen shows the same plain crowded screen and the audience looks bored. Ping-zai is not in this panel. Mood: the draw screen looks like a back-office tool, not suitable for the stage.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li and Lao Chen at a desk looking at a spreadsheet window with a small macro button highlighted; a thought cloud above shows a magnifying glass automatically matching rows between two sheets. Ping-zai sits on the keyboard desk pointing at the macro button. Mood: an idea, let a macro do the repetitive lookup.
+Scene: Xiao Li and Lao Chen at a table with a laptop; a thought cloud above shows a wall of colorful prize cards, a glass lottery machine with glowing balls and a stage spotlight. Ping-zai sits on the table, excitedly pointing at the cloud. Mood: an idea, polish the front screen and keep the existing draw rules untouched.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a monitor showing a file-open dialog drawn as abstract icons: a new-quarter workbook and an older history workbook being selected; arrows then lead to department tabs shown as four colored sheet tabs. Xiao Li clicks the select buttons. Ping-zai stands next to the monitor with a small checklist, pointing at the tabs. Mood: choose the files and the tool finds the right sheets.
+Scene: a screen showing a prize wall made of many colored prize cards in a grid, some with a small green check badge for already drawn and others empty; a big start button glows at the top. Xiao Li taps one prize card. Ping-zai stands on the table beside the laptop pointing at a green check badge. Lao Chen watches. Mood: pick a prize from the wall, clear to see which are done.
 No text, letters, numbers or logos anywhere.
 
 ## 第 4 格：功能亮點
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a monitor showing two tables linked by glowing lines between matching rows, a small key icon at the left of each row, and new columns being added beside a plant column for follow-up and mailing check. A duplicated row is highlighted in a different color. Xiao Li watches and nods, Ping-zai stands on the desk pointing at the new columns. Mood: matching, filling and checking columns automatically.
+Scene: a large stage screen showing a glass-dome lottery machine on a base with a perfectly round glowing ball, light beams from above and gold coins spraying out; then a winners popup with several winner cards at once, shown as person icons and grey bars. Xiao Li and Lao Chen watch from the side with delight. Ping-zai stands on the table holding a tiny pair of confetti props. Mood: an exciting stage effect.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li and Lao Chen stand at a desk with a result window showing three small colored counters (success, not found, duplicates, icons only). Lao Chen points at a calendar icon on the source file to show the period must be checked, while Xiao Li double-checks the file version. Ping-zai holds a small magnifying glass over the not-found counter. Mood: results reported, humans still confirm the right period and version.
+Scene: a table with a laptop showing a theme selector with five colored theme swatches (dark gold, neon, ice blue, candy, mint white) and a small warning icon beside a single-computer icon to show data is stored in only one browser. Lao Chen holds a printed rule sheet with a check icon to show the draw rules are unchanged, while Xiao Li tests a light theme to check that text is readable. Ping-zai holds a small magnifying glass over the laptop. Mood: animations are just visuals, rules and data still need care.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright office where Xiao Li and a colleague from another department (a clearly different person with a ponytail and a blue cardigan) smile at the finished quarterly table on a monitor with neatly filled columns and green check icons. Lao Chen gives a thumbs-up. Ping-zai stands on the desk holding a small flag. Mood: quarterly work done in one run, still in trial use.
+Scene: a bright banquet hall in the evening with a big stage; a large projected screen shows a glowing lottery machine and a winners popup. Employees in party clothes cheer at tables, one clearly different person in a red dress holding a prize ticket jumps with joy, and Lao Chen applauds. Xiao Li operates the laptop at the side table. Ping-zai stands on the stage edge holding a small flag. Mood: festive, a test version ready for the real event.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 每季都要逐筆查前期處理方式、複製貼到新總表，耗時又怕貼錯。 |
-| 2 | 想到用 Excel VBA 做一個按鈕，讓電腦自己比對歷史資料。 |
-| 3 | 選好最新總表和歷史來源檔，工具會自動找出各部門的工作表。 |
-| 4 | 依物料號碼比對，把前期處理方式帶進來，缺的追蹤欄位也會補上。 |
-| 5 | 完成後會回報成功、找不到與重複筆數，來源檔的期間與版本仍要人工確認。 |
-| 6 | 一次執行就完成歷史處理方式回填，每季的重複作業省下不少力氣。 |
+| 1 | 抽獎畫面像後台操作介面，不好判斷下一步，投影出來觀眾也看得無聊。 |
+| 2 | 想法是只美化前台畫面和現場流程，原本的抽獎規則不動。 |
+| 3 | 改成獎項牆，選一個獎項就開始抽，已抽完的會打上完成標記。 |
+| 4 | 玻璃罩抽獎機、光束和金幣動畫上場，得獎結果一次跳出多位得獎者。 |
+| 5 | 動畫與主題只是視覺效果，不影響公平；資料只存在同一台瀏覽器，要留意。 |
+| 6 | 抽獎網站更有舞台感，現場觀眾看得清楚，操作人員也更順手。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個工具運作時是 Excel VBA，沒有用 AI；ChatGPT 只是協助寫程式與除錯，所以 ai_in_operation 為 false，說明文字不寫「AI」。
-- 案例目前狀態是「測試使用中」，漫畫成果格不要畫成已全面導入；效益也沒有量測數字，說明文字不放具體時間。
-- 物料號碼、年月、表格內容一律用灰色色條，不要畫出可讀文字。
-- 限制：檔名要能辨識年月、工作表需有必要欄位、部門名稱依關鍵字辨識，第 5 格強調人工確認期間與版本。
-- 案例若有封面圖或截圖，漫畫放在「執行成果、產生價值」後面。
+- 這個網站是前端抽獎系統，運作時沒有用 AI（AI／Codex 只協助改程式、整理規格與案例文件），所以 ai_in_operation 為 false，說明文字不寫「AI」。
+- 畫面要表現的是美化與流程，不是改變抽獎規則；案例特別說明動畫不代表真實抽選順序，第 5 格已畫出，請不要畫成「動畫決定誰中獎」。
+- 得獎者名單、獎項名稱、金額一律用灰色色條與圖示，不要出現真實姓名或獎品品牌。
+- 五套主題的顏色要畫得明顯不同；ChatGPT 容易畫出文字，請提醒只用圖示。
+- 案例狀態是已完成測試版本，成果格不要畫成已正式辦完活動。

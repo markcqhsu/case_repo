@@ -1,45 +1,45 @@
 {
   "number": 17,
   "id": "case-017",
-  "title": "最美發言人小工具（每日市場報告自動彙整）",
+  "title": "宏全集團 AI 授權需求評估計算機",
   "ai_in_operation": false,
   "panels": [
     {
       "role": "痛點",
-      "scene": "a company spokesperson office in the late afternoon. Xiao Li, acting as the spokesperson's assistant, has several browser windows open on two monitors, each showing different chart-like pages made of colored lines and grey bars, and copies figures by hand onto a paper form, looking rushed. A wall clock icon shows time pressure. Lao Chen stands at the door tapping his wrist. Ping-zai is not in this panel. Mood: many sites to check, easy to miss or mis-copy a figure.",
-      "caption": "每天要開好幾個網站查大盤、股價、匯率、原油與美股，再手動抄寫排版，很容易抄錯或漏掉。"
+      "scene": "a management meeting room. Several department heads, clearly different people in business wear, each hold a request form with a different size of stack, while one points at a big headcount board made of colored blocks. Xiao Li sits with a laptop at the end, looking unsure how to judge them. Lao Chen frowns with arms crossed. Ping-zai is not in this panel. Mood: requests based on headcount or feeling, hard to explain and compare.",
+      "caption": "工具授權常依部門人數或主觀感覺申請，缺少一致標準，也很難說明理由。"
     },
     {
       "role": "想法",
-      "scene": "a desk with a laptop showing a single clean page with a text box filled with grey lines and a big copy button icon. Xiao Li looks at it with relief. Ping-zai sits next to the laptop holding a small clipboard prop like a guide. Lao Chen leans in with interest. Mood: a spark of an idea, one page with a ready-made report.",
-      "caption": "打開一個頁面，就有當天預先組好的固定格式報告文字，可以直接複製。"
+      "scene": "a laptop showing a simple calculator page: a few question cards each with a slider icon and a set of option buttons, and a result card with a meter icon, all with grey bars. Xiao Li smiles at it. Ping-zai stands on the table next to the laptop pointing at the question cards like a guide. Lao Chen leans in with interest. Mood: a spark of an idea, answer a few questions to get a suggestion.",
+      "caption": "用簡單問答，把工作頻率、節省時間、適用程度等需求轉成可說明的授權建議。"
     },
     {
       "role": "做法",
-      "scene": "a stylized scene of a calendar and a clock with two time markers, a smaller afternoon marker for a currency snapshot and a later evening marker for the other data, connected by arrows to a small gear icon and a file icon storing the text. Xiao Li points at the clock while Lao Chen watches. Ping-zai stands on the desk holding a small stopwatch prop. Mood: scheduled, automatic, orderly.",
-      "caption": "排程在每個交易日固定時間自動抓取各項資料，組成報告文字並存檔。"
+      "scene": "a close view of a department head, clearly a different person, answering on a laptop, with input boxes for team size and potential users drawn as grey bars, and a small warning icon where the user count would exceed the team total. Ping-zai sits on the desk beside the laptop pointing at the warning icon. Xiao Li looks on. Mood: easy input, mistakes caught.",
+      "caption": "填單位人數和潛在使用人數，再回答工作需求與使用模式，輸入不合理時會提醒。"
     },
     {
       "role": "做法（續）",
-      "scene": "a laptop where Xiao Li presses a refresh button, and the screen shows six small data cards in a row, five with green tick marks and one with a yellow warning triangle and grey bars, the others still showing normally. Ping-zai points at the yellow card with one arm. Lao Chen nods. Mood: refresh anytime, one failure doesn't break the others.",
-      "caption": "需要最新資料時按『重新讀取』；某個資料源失敗，其他項目照常顯示，並標出失敗的是哪一項。"
+      "scene": "the laptop shows a result area with a gauge, a seat count icon and a bundle of key icons for license groups, and a rule panel opened with weights drawn as bars of different lengths. Xiao Li clicks a copy icon. Ping-zai stands on the desk holding a small tape measure prop. Lao Chen nods. Mood: transparent rules, result updates instantly.",
+      "caption": "選項一改，需求指數、使用人數與授權組數立即更新，計算規則也公開。"
     },
     {
       "role": "核對與限制",
-      "scene": "a desk where Xiao Li compares the report on the laptop with a printed number slip from a manual check, using a small magnifying glass, the two lists matching closely but not exactly drawn with slightly different bar lengths. A small calendar icon beside shows an oil can icon with a once-a-day sun icon. Ping-zai sits beside with a tick-shaped sign. Lao Chen reminds with a raised finger. Mood: careful, reference figures may differ slightly.",
-      "caption": "成交量與人工查詢可能有些許落差，原油價為每日更新的參考價，資料源調整格式時也要跟著改。"
+      "scene": "a meeting table where Lao Chen and a budget officer, clearly a different person with a calculator and a folder, discuss the printed result together with icons of a money bag, a policy book and a shield. Xiao Li listens. Ping-zai sits on the table pointing at the three icons. Mood: the result is a reference, budget and policy still apply.",
+      "caption": "計算結果只是配置參考，還要搭配預算、政策與資安規範，填答也要以多數實際使用者為準。"
     },
     {
       "role": "成果",
-      "scene": "a spokesperson's office where the spokesperson, clearly a different person in a formal suit, pastes the finished report text into a message window on a tablet to send to the chairman, shown only as a window with grey bars and a send icon. Xiao Li stands relaxed with a cup of tea. Ping-zai stands on the desk cheering. Lao Chen smiles at the door. Mood: relaxed, report ready, no more manual copying.",
-      "caption": "發言人不用再逐一開網站抄數字，開頁面就能拿到當日現成的報告文字。"
+      "scene": "a meeting room where a department head, a different person, shows the copied summary on a tablet to the management reviewers, and a comparison board of several units uses colored bars. Xiao Li and Lao Chen nod. Ping-zai stands on the table cheering with raised arms. Mood: clear basis, easy to compare, fair allocation.",
+      "caption": "申請單位有了一致的依據，管理單位也能用同一標準比較各單位需求。"
     }
   ],
   "notes": [
-    "這個小工具運作時是排程與資料抓取，沒有用 AI（AI 只用在探查資料來源、開發與除錯），所以說明文字不寫『AI』。",
-    "案例的限制：成交量口徑可能與人工查詢有落差、原油為每日參考價、部分資料源非官方 API，第 5 格已呈現。",
-    "不要在畫面上出現具體股價、指數或匯率數字，一律用色條與圖示表示。",
-    "漫畫裡的『總裁』不畫出真人，只用一個簡單的訊息視窗表示，避免出現真實人物。",
+    "這個計算機運作時只是加權計分的公式，沒有用 AI（AI 只用在協助開發與畫面裝飾），所以說明文字不寫『AI』，改用『工具授權』。",
+    "案例的限制：結果只是資源配置參考，仍須配合預算、政策與資安規範，第 5 格已呈現，不要畫成計算機決定一切。",
+    "案例寫到 2～3 分鐘可取得建議，但這是單位自述的使用感受，說明文字刻意不放具體數字。",
+    "畫面只用滑桿、卡片與灰色色條，不要出現數字或單位名稱；PET 包材品牌線稿只是畫面裝飾，漫畫不必畫。",
     "案例若已有封面圖或截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。"
   ]
 }

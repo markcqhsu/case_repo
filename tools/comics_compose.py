@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """把 comics/out/<id>/panel-N.png 與 spec 內的說明文字合成一張含文字的漫畫頁（預覽用）。
-用法：python3 tools/comics_compose.py comics/case-075.json [--lang zh] [--title 標題]"""
+用法：python3 tools/comics_compose.py comics/case-073.json [--lang zh] [--title 標題]"""
 import argparse, json, os
 from PIL import Image, ImageDraw, ImageFont
 

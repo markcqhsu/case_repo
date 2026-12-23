@@ -1,4 +1,4 @@
-# case-042 國內COA 自動建立：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-042 AI 輔助建廠專案資料庫與工程總帳系統開發：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,54 +15,54 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a warehouse next to a beverage factory with stacked pallets of bottle cartons. Xiao Li holds a phone to photograph a pallet, and a paper shipping form on a clipboard in his other hand is covered in scribbles only. In the foreground of the same panel a second Xiao Li-sized inset shows him at a computer typing entries one by one, with a clock icon and a tired, sweating face. Ping-zai is not in this panel. Mood: repeated hand-writing and typing, a busy peak season.
+Scene: a plant construction project office. A big table is covered with scattered site photos (abstract), meeting notes, folders, contract papers, and change-order sheets, with sticky notes everywhere. Xiao Li searches through the pile with a confused look while Lao Chen stands holding a phone and looking worried. Floor-plan blueprints hang on the wall. Ping-zai is not in this panel. Mood: scattered information, hard to find and track.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: an office desk. Xiao Li looks at a familiar spreadsheet shipping table on his monitor with columns of grey bars and date and quantity icons. Ping-zai stands on the desk beside the monitor, pointing at the table as if saying just fill this one in. Lao Chen leans in with an interested expression. A lightbulb icon floats above. Mood: just use the familiar table and let a program do the rest.
+Scene: Xiao Li sits at a laptop and describes a need by typing into a chat window, shown as a chat-bubble icon, while a rough sketch of a web page with boxes and tabs (grey bars only) is shown on the monitor next to him. Ping-zai stands on the table pointing at the sketch. Lao Chen nods. Mood: describe the need, adjust the page together.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li types the manufacturing date and quantity into the spreadsheet shipping table, then clicks a run button on a small Python tool window (icons only, a play-button triangle). Ping-zai sits on the keyboard side of the desk watching with a thumbs-up. Lao Chen stands behind with a coffee cup, impressed. Mood: easy input, no new system to learn.
+Scene: a large monitor shows a web app with a left menu for different plant sites (small building icons) and tabs for checklist, specs, meeting notes and ledger, drawn as simple icons and grey bars. Xiao Li clicks a tab. Ping-zai stands on the desk beside the monitor holding a pointer stick. Lao Chen watches. Mood: one place for each site's data.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：自動建立
+## 第 4 格：工程總帳
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a split-view scene: on the left a database icon marked only by a magnifying glass, representing daily audit data, with data cards flowing along a dotted line; on the right an internal company web system where a form fills itself in and a PDF document icon pops out. Xiao Li watches with a satisfied smile; Ping-zai stands beside the monitor holding a stopwatch prop. Mood: data matched automatically, document produced in minutes.
+Scene: close view of a ledger page on a monitor: three cards of construction types (a building icon, a plug-and-bolt icon, a paint-roller icon), a bar chart with grey bars, and small stacked cards for contract entries and design changes with photo thumbnails. A plus and minus icon sit on the cards. Xiao Li adds a card; the bar chart updates. Ping-zai sits at the edge of the desk holding a calculator prop. Mood: totals follow the cards automatically.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li holds a printed document sheet (only grey bars and a seal-shaped icon) and checks it against the shipping table with a pen. Small warning icons nearby: a table with misaligned columns, an hourglass for audit data not yet filled in. Lao Chen stands next to him and reviews too. Ping-zai sits on the desk holding a checklist prop. Mood: careful verification before shipping.
+Scene: Xiao Li and Lao Chen look at the ledger; a card with an empty-zero icon shows a missing amount, a backup disk icon with a calendar sits at the side, and a currency-exchange icon with a small question mark sits near the rate setting. A colleague from another department (clearly a different person, in a gray suit and glasses) points at the exchange icon to confirm. Ping-zai sits on the table holding a checklist prop. Mood: careful verification and backups.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a dispatch dock: a truck loads pallets of cartons, a staff member (clearly a different person, in a teal uniform with a green cap) hands a PDF document sheet to a driver. Xiao Li gives a thumbs-up with a relaxed face; Lao Chen smiles. Ping-zai stands in front holding a small flag. A small clock icon with a short arc suggests saved time (no numbers). Mood: peak-season shipments handled calmly.
+Scene: the project office looks tidy now: Xiao Li, Lao Chen and the colleague from another department (clearly a different person, in a gray suit and glasses) gather around one monitor showing the web system, with a tidy shelf of folders behind them. A small server box with a house icon on the desk suggests it runs locally on the company's own computer. Ping-zai stands in front holding a small flag. Mood: organized, ready to extend to other sites.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 出貨要先拍照、手寫出貨表，再到 EIP 逐筆登打 COA，旺季尤其辛苦，也曾打錯日期和數量。 |
-| 2 | 想法很簡單：同仁只在熟悉的 Excel 出貨表輸入資料，其餘交給程式。 |
-| 3 | 出貨資訊輸入出貨表後執行程式，不需要學新系統。 |
-| 4 | 程式比對 IRP 的每日稽核數據，自動登入 EIP 建立 COA 並產生 PDF。 |
-| 5 | 出貨表格式要固定、當日稽核數據要先填好，產出的 COA 仍要同仁確認後才能隨貨出貨。 |
-| 6 | 一廠與二廠國內出貨已上線，登打時間大幅縮短、錯字減少，旺季也能穩定出 COA。 |
+| 1 | 建廠的規格、會議紀錄、發包與設計變更散在各種文件裡，查找和追蹤都很費力。 |
+| 2 | 專案團隊用文字和畫面截圖說明需求，邊看邊調整出一套依廠區整理的網頁系統。 |
+| 3 | 每個廠區都有查核表、需求規格、會議紀錄、資料管理和工程總帳，集中在同一個地方。 |
+| 4 | 土建、機電、室修分開管理，金額摘要依有效的發包與設計變更卡片自動加總。 |
+| 5 | 原發包金額要先建卡片、匯率由使用者設定須再核對，附件和資料庫也要定期備份。 |
+| 6 | 目前在本機運作並持續改進，資料集中、好查找，也可以延伸到其他廠區。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個工具是 Python 自動化程式，運作時沒有用 AI（Claude 只用在協助寫程式與除錯），說明文字不寫「AI」。
-- 案例寫到每日約 45 分鐘縮短為約 3～5 分鐘，caption 只用「大幅縮短」，不放具體數字，避免與實測不一致。
-- 第 5 格呈現限制：出貨表格式固定、IRP 數據要先填、COA 仍需人工確認。不要畫成「按一下就直接出貨」。
-- 畫面上的 COA、出貨表、系統畫面請只用灰色色條與圖示，ChatGPT 容易自己生出亂碼文字；不要出現客戶名、料號或真實數字。第 1 格若 ChatGPT 畫不好「兩個動作」，可改成單一動作。
+- 這套系統運作時沒有用 AI；AI（Codex）只用在協助開發程式與排查問題，所以說明文字不寫「AI」。
+- 案例限制：目前只有本機版本、沒有公開網址，所以第 6 格用本機伺服器圖示表示，不要畫成雲端或對外網站。
+- 金額、匯率、廠區名稱與合約資訊不放進圖裡，畫面只用圖示與灰色色條。
+- 若案例有封面圖或截圖，漫畫放在「執行成果、產生價值」後面，不取代它們。

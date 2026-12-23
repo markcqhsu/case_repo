@@ -1,4 +1,4 @@
-# case-051 運用 AI 製作環安衛與心理諮詢宣導資料：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-051 SOP制度標準化：建立一致、可追溯的作業管理機制：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a beverage factory break room and safety notice board next to a bottling line with forklifts parked in the background. Xiao Li stands in front of a cluttered notice board with old, faded and overlapping paper notices (only grey bars and scribbles, no readable text), holding a stack of mismatched posters, looking tired. Lao Chen frowns at the messy board with arms crossed. A worker in a different uniform (clearly a different person, orange vest and cap) squints at a notice, confused. Ping-zai is not in this panel. Mood: slow to make, hard to update, hard for everyone to understand.
+Scene: a busy office with several desks. Xiao Li holds three different paper documents with different layouts and asks a colleague (clearly a different person, yellow cardigan) who points at a fourth different version on a screen. Files are scattered in piles, some folders marked with mismatched colors. Lao Chen stands with a puzzled look, scratching his head. Ping-zai is not in this panel. Mood: everyone does the same job differently, versions are mixed up.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: an office meeting table with a laptop, a cup of tea and a folder of approved documents with a stamp-like check icon. Xiao Li sits at the laptop where a chat-style assistant window shows a friendly draft with grey text bars and a small picture thumbnail. Lao Chen points at the folder of approved documents, indicating that only approved material goes in. Ping-zai sits on the table next to the laptop like a guide, giving a thumbs-up. Mood: a good idea, start from approved materials and let the AI draft.
+Scene: a meeting room whiteboard sketch of a circular lifecycle diagram with simple icons (pen, magnifier, stamp, book, check). Lao Chen draws on the whiteboard with a marker, Xiao Li takes notes, Ping-zai sits on the table pointing at the circle. Mood: a clear idea, manage SOPs through their whole lifecycle.
 No text, letters, numbers or logos anywhere.
 
-## 第 3 格：做法
+## 第 3 格：做法一
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the same office, a large monitor splits into several output cards side by side: a short briefing note, a picture card, a poster layout and a translated version marked with small color blocks (no real flags, no text). Xiao Li drags one theme into the cards with a mouse and looks delighted. Ping-zai stands on the desk pointing at the row of cards. Lao Chen watches with a smile. Mood: one topic becomes many formats quickly.
+Scene: a work floor interview. Xiao Li, holding a tablet, interviews an operator (clearly a different person, in a teal uniform) at a workstation while the operator demonstrates the real steps. A laptop on a cart shows a unified document template made of grey bars and a flow-chart sketch with handover nodes. Ping-zai stands on the cart watching. Mood: write down what is really done, not just what is assumed.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：審核
+## 第 4 格：做法二
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a review room with a long table. A safety officer (clearly a different person, white shirt and a hard hat on the table), a nurse (clearly a different person, light blue uniform) and an HR staff member (clearly a different person, beige cardigan) each hold a printed draft card and a pen, ticking small check boxes drawn as abstract squares. Xiao Li stands by and notes down their comments. Ping-zai sits at the table edge holding a tiny clipboard. Lao Chen nods. Mood: careful professional review before anything is published.
+Scene: a review room. A document with a stamp-like check icon is placed on a central tablet-style document platform that shows version blocks, a lock icon and a small history list made of grey bars. Xiao Li and a colleague (clearly a different person, in a blue shirt) review a printed draft with a pen and role-play a scenario. Ping-zai holds a small stamp. Lao Chen approves. Mood: review, test in practice, publish only the valid version.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: Xiao Li holds a smartphone toward a printed poster that has a plain square QR-style pattern and grey bars; a small green check mark appears above the phone after a test. Next to him a locked folder icon on a computer stands for private data kept out, and a small crossed-out icon of a person file shows that personal data is never fed into the tool. Lao Chen watches the test carefully. Ping-zai stands next to the phone holding a small check mark sign. Mood: test the QR link and protect privacy, careful not hasty.
+Scene: a training room. Xiao Li demonstrates a task for trainees (clearly different people, mixed outfits) following a printed SOP card, while Lao Chen watches with a checklist and an old crossed-out version of a document sits in an archive box. A small AI assistant window on a laptop shows a draft with a question mark and Ping-zai holds a clipboard with a check box, reviewing it. Mood: AI drafts only help, people confirm, practice it for real.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright break room with a freshly updated notice board: neat posters with colorful picture cards and a calm support-service corner with a QR-style square, no readable text. Several employees of different appearance (clearly different people, one in a teal uniform, one in an orange vest) look at the board and seem relaxed. Xiao Li pins the last card. Lao Chen and Ping-zai stand together and watch. Mood: clear, friendly information, still a plan awaiting real results; no numbers.
+Scene: a bright office wall with a simple progress board of colored sticky notes moving toward a finished column, no numbers. Xiao Li pins a note. Lao Chen and a colleague (clearly a different person) look at it. Ping-zai stands on the desk with a small flag. Mood: planned, a pilot is moving forward, expected gains still to be measured.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 宣導海報一做就要來回協調很久，內容更新慢，現場員工也不一定看得懂。 |
-| 2 | 想法是只拿公司核准的資料交給 AI，先產出文案和圖像的初稿。 |
-| 3 | 同一個主題，可以轉成班前會短文、圖卡、海報和多語版本。 |
-| 4 | 環安衛、職護與人資逐項審核內容，多語版本也要由合格人員複核。 |
-| 5 | QR Code 發布前要實際測試，並且不輸入個人健康或諮詢資料。 |
-| 6 | 宣導資料更清楚好懂，但目前是應用規劃，實際成效還要導入後驗證。 |
+| 1 | 同一件工作每個人做法不同，文件格式和版本也不一致。 |
+| 2 | 想法是把 SOP 從編寫、審查、發布到修訂，都放進同一套管理制度。 |
+| 3 | 先到現場訪談實際作業，再用統一範本寫下步驟、權責和異常處理。 |
+| 4 | 文件經審查和情境演練後核准發布，集中管理有效版本。 |
+| 5 | AI 只是輔助草稿，仍須人工審查、實際演練，不能只有文件沒有落實。 |
+| 6 | 目前是導入規劃，先試行高頻流程，成效要之後量測才能確認。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個案例是「應用規劃」，導入與成效待驗證，所以漫畫第 6 格只畫宣導環境變清楚，不暗示成效數字。
-- 案例的 AI 用在草稿與初稿圖像，重點是審核與隱私：第 4、5 格刻意畫審核與 QR 測試，不要畫成 AI 一鍵發布。
-- 海報、板子、QR Code 一律用抽象圖樣與灰色色條，ChatGPT 容易自己加文字，請提醒它不要出現任何文字。
-- 不畫任何個人健康紀錄或諮詢內容；心理支持角落只畫成溫和的空間，不要畫出員工求助的情緒畫面。
-- 漫畫會放在「執行成果、產生價值」後面，不取代案例原有的圖片。
+- 本案例是「導入規劃中」，提案草案，實際進度待確認，所以第 6 格只畫試行進度板，不暗示成效已達成。
+- AI 只用來整理草稿、檢查一致性與製作教材，且都要人工審查；第 5 格用來呈現這個限制。
+- 文件、看板、範本一律用灰色色條與圖示，不要出現文字或編號；ChatGPT 容易自己寫字。
+- 漫畫不要畫出「機密資料輸入未核准工具」的情境；AI 視窗只畫成抽象草稿。
+- 案例若已有封面圖，漫畫放在「執行成果、產生價值」後面，不取代它。

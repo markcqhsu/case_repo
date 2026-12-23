@@ -1,4 +1,4 @@
-# case-055 異常工作負荷管理辦法修訂：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-055 呼吸防護計畫生理評估：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a nurse's office with shelves of binders and a desk. A nurse (clearly a different person, light blue uniform) flips through a thick management document on one side and a pile of regulation papers on the other, comparing them with a ruler, looking overwhelmed. Xiao Li brings another stack of papers. Lao Chen stands by with a worried face. Ping-zai is not in this panel. Mood: too many clauses to compare by hand, easy to miss something.
+Scene: an occupational health office. A nurse (clearly a different person, light blue uniform) sits at a desk piled with many assessment forms, a thick regulation binder and a company procedure folder, going through each form with a pen, looking tired. Xiao Li carries another stack of forms. In the background a worker in a respirator mask (clearly a different person, grey coveralls) waits on a bench. Lao Chen frowns. Ping-zai is not in this panel. Mood: scattered criteria, slow case by case, hard to keep one standard.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the same office. The nurse (clearly a different person, light blue uniform) places documents next to a laptop that shows a chat-style assistant with two document columns side by side and small link lines between them. Xiao Li points at the screen. Ping-zai sits beside the laptop looking at the link lines. Lao Chen smiles. Mood: let AI read both side by side.
+Scene: the same office. Xiao Li opens a chat-style assistant window on a laptop with a document icon flowing into three stacked step boxes. The nurse (clearly a different person) points at the plan binder. Ping-zai sits next to the laptop, looking at the three steps. Lao Chen nods. Mood: let AI turn the scattered conditions into simple steps.
 No text, letters, numbers or logos anywhere.
 
-## 第 3 格：做法
+## 第 3 格：做法一
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a laptop screen with a split view: left column of grey bars for the current document, right column for the regulation, and colored link lines connecting matching clauses, a few highlighted in yellow. Xiao Li and the nurse (clearly a different person) lean in together. Ping-zai stands on the desk with a small magnifying glass prop. Mood: AI points out where the document needs adjusting, with reasons.
+Scene: a large poster-like flowchart on the wall: three connected steps drawn as boxes with icons only: a locked gate icon (mandatory), a small branching icon for health history categories (heart, lungs, brain, bone, mind) and a load gauge. Colors mark mandatory steps in red and discretionary steps in blue. Xiao Li points at the chart. Ping-zai stands on the table holding a small pointer. The nurse (clearly a different person) nods. Mood: clear steps, rules separated from discretion.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：追蹤修訂
+## 第 4 格：做法二
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a document on the screen showing tracked changes, drawn as red-and-blue strike-through bars and insert bars in the margins, with small bubble icons for reasons. The existing structure of chapters stays intact in a left sidebar. Xiao Li studies it with a pen while the nurse (clearly a different person) nods. Ping-zai stands on the desk giving a thumbs-up. Lao Chen watches. Mood: keep the company structure, show every change clearly.
+Scene: a screen showing one summary table of a group of people, drawn as rows of tiny silhouettes without faces, with colored cells in green, yellow and red and small respirator icons. Beside it a document of per-case reasons made of grey bars. Xiao Li and the nurse (clearly a different person) review it together. Ping-zai stands on the desk with a magnifying glass prop. Mood: one table, reasons recorded.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the nurse (clearly a different person, light blue uniform) checks the regulation original on paper against the screen, with a large magnifying glass over a clause, while a stamp-like approval icon on a document-control folder waits unchecked. Lao Chen points at the folder, reminding about formal approval. A small privacy lock icon sits on a health-interview sheet. Ping-zai holds a clipboard with a check box. Mood: verify the originals, confirm item by item, formal approval still needed.
+Scene: a three-person discussion: the nurse (clearly a different person, light blue uniform), a doctor (clearly a different person, white coat) and a safety officer (clearly a different person, white shirt). They review the table with a small flag on a row marked as an extension judgement. A lock icon shows sensitive health data. Xiao Li listens. Ping-zai holds a clipboard. Mood: the tool only helps, doctors and nurses make the final call.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright office. The nurse (clearly a different person) hands a finished revised document to Lao Chen who smiles, while Xiao Li puts a copy on a shelf. On the wall a simple icon sequence shows a doctor interview and a privacy lock. Ping-zai stands on the desk holding a small flag. Mood: a revised version with clear marks, ready for review. No numbers.
+Scene: a bright office. The summary table is pinned on a board, the nurse (clearly a different person) hands a folder to the doctor (clearly a different person) who nods. A worker (clearly a different person, grey coveralls) puts on a respirator mask with confidence in the background. Xiao Li gives a thumbs-up, Lao Chen smiles and Ping-zai holds a small flag. Mood: consistent standard, nobody who needs a doctor is missed. No numbers.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 辦法條文要和法規、指引一條一條比對，內容多又費時，也容易漏看。 |
-| 2 | 想法是把辦法、法規和官方指引都交給 AI，請它逐條對照。 |
-| 3 | AI 逐條比對後，列出需要調整的條文和理由。 |
-| 4 | 在保留公司既有架構的前提下，產出修改處清楚標示的追蹤修訂版。 |
-| 5 | AI 引用的條文要回原文核對，職護逐項確認，並經文件管制程序才生效。 |
-| 6 | 完成修訂版，修改處一目了然，可直接進入審核。 |
+| 1 | 轉介判斷的條件分散在法規與辦法裡，逐人檢視費時，也不易用同一標準判斷。 |
+| 2 | 想法是請 AI 讀懂計畫，把轉介判斷整理成簡單的三個步驟。 |
+| 3 | 三步驟依序判斷，並標明哪一步是法規強制、哪一步是公司裁量。 |
+| 4 | 評估結果彙整成一張總表，用顏色區分，並逐案寫下判定理由。 |
+| 5 | 三步驟只協助初步判斷，是否適合配戴由醫師與職護決定。 |
+| 6 | 每位配戴人員用同一套標準評估，判定都有紀錄可查。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 案例是 AI 協助對照法規與擬修訂文字，AI 的建議是否採用由職護決定；第 5 格刻意畫回原文核對與正式核准。
-- 不要畫出文件編號與條文內容，文件只用灰色色條；ChatGPT 容易自己寫字。
-- 職護是與主角明顯不同的人，請維持淺藍制服。
-- 員工健康與隱私資料只用鎖頭圖示，不要畫出個別員工的健康畫面。
-- 案例沒有量測數字，漫畫與說明文字都不放數字；漫畫放在「執行成果、產生價值」後面。
+- 案例是 AI 整理判斷步驟與彙整，不是由 AI 決定能否配戴，第 5 格要畫出醫師與職護做最後判斷。
+- 健康資料屬敏感個資，漫畫只畫無臉剪影的表格，不要出現姓名、病名或工號。
+- 總表與流程圖只用顏色與圖示，不放數字；案例的 28 位人數不放進圖和說明。
+- 配戴呼吸防護具的員工要畫得明顯與主角不同；防護具外觀請貼近一般半面罩，ChatGPT 容易畫錯。
+- 漫畫放在「執行成果、產生價值」後面，不取代案例原有的圖片。

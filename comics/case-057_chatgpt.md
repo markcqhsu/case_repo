@@ -1,4 +1,4 @@
-# case-057 呼吸防護計畫生理評估：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-057 風險地圖熱力圖分析：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: an occupational health office. A nurse (clearly a different person, light blue uniform) sits at a desk piled with many assessment forms, a thick regulation binder and a company procedure folder, going through each form with a pen, looking tired. Xiao Li carries another stack of forms. In the background a worker in a respirator mask (clearly a different person, grey coveralls) waits on a bench. Lao Chen frowns. Ping-zai is not in this panel. Mood: scattered criteria, slow case by case, hard to keep one standard.
+Scene: a factory manager's office. Lao Chen sits in front of a long stack of paper audit records and a table full of small text-like grey rows on a screen, rubbing his forehead, trying to guess where findings gather. A wall plan of the factory floor hangs behind him with no markings. Xiao Li brings another folder. Ping-zai is not in this panel. Mood: records everywhere, no way to see where problems are concentrated.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the same office. Xiao Li opens a chat-style assistant window on a laptop with a document icon flowing into three stacked step boxes. The nurse (clearly a different person) points at the plan binder. Ping-zai sits next to the laptop, looking at the three steps. Lao Chen nods. Mood: let AI turn the scattered conditions into simple steps.
+Scene: the same office. A floor plan of the factory is on the desk and Xiao Li puts a small colored sticker on it, then a laptop beside him shows a simple plan view with a soft glow spot. Ping-zai sits on the desk pointing at the glow. Lao Chen looks up with interest. Mood: spark of an idea, show findings on the factory map.
 No text, letters, numbers or logos anywhere.
 
-## 第 3 格：做法一
+## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a large poster-like flowchart on the wall: three connected steps drawn as boxes with icons only: a locked gate icon (mandatory), a small branching icon for health history categories (heart, lungs, brain, bone, mind) and a load gauge. Colors mark mandatory steps in red and discretionary steps in blue. Xiao Li points at the chart. Ping-zai stands on the table holding a small pointer. The nurse (clearly a different person) nods. Mood: clear steps, rules separated from discretion.
+Scene: a laptop screen with a simple tool: a spreadsheet icon with an arrow loading into a page that shows a factory floor plan, and small dots appearing on spots on the plan. Xiao Li operates the laptop. Ping-zai stands next to it holding a small spreadsheet icon card. Lao Chen watches. Mood: load the exported file and the dots land on the map.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：做法二
+## 第 4 格：熱力圖
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a screen showing one summary table of a group of people, drawn as rows of tiny silhouettes without faces, with colored cells in green, yellow and red and small respirator icons. Beside it a document of per-case reasons made of grey bars. Xiao Li and the nurse (clearly a different person) review it together. Ping-zai stands on the desk with a magnifying glass prop. Mood: one table, reasons recorded.
+Scene: a large screen showing the factory plan with a heat map: a few spots glow from light yellow to deep red, with the deepest color near one machine area and two lighter spots, drawn as soft color blobs, no numbers or text. Lao Chen points at the deepest area, smiling. Xiao Li nods beside him. Ping-zai stands on the table pointing at the red spot. Mood: hot spots seen at a glance.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a three-person discussion: the nurse (clearly a different person, light blue uniform), a doctor (clearly a different person, white coat) and a safety officer (clearly a different person, white shirt). They review the table with a small flag on a row marked as an extension judgement. A lock icon shows sensitive health data. Xiao Li listens. Ping-zai holds a clipboard. Mood: the tool only helps, doctors and nurses make the final call.
+Scene: Xiao Li compares the heat map on a laptop with an actual floor plan on paper; a few dots sit in the wrong place with small question-mark icons because the location records do not match. A small icon of a moved machine and a rolled-up updated plan sits nearby. Lao Chen points at the dots. Ping-zai holds a magnifying glass over the dots. Mood: check that the locations really match the map, and heat shows counts not severity.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright office. The summary table is pinned on a board, the nurse (clearly a different person) hands a folder to the doctor (clearly a different person) who nods. A worker (clearly a different person, grey coveralls) puts on a respirator mask with confidence in the background. Xiao Li gives a thumbs-up, Lao Chen smiles and Ping-zai holds a small flag. Mood: consistent standard, nobody who needs a doctor is missed. No numbers.
+Scene: a bright meeting room. The heat map is shown on a wall screen, Lao Chen and a colleague (clearly a different person, in a teal uniform) discuss which area to focus on, with Lao Chen pointing at the deepest spot. Xiao Li gives a thumbs-up. Ping-zai holds a small flag. A small test-tube-like icon on the corner of the screen shows a test version. Mood: promising test version, impact not yet verified. No numbers.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 轉介判斷的條件分散在法規與辦法裡，逐人檢視費時，也不易用同一標準判斷。 |
-| 2 | 想法是請 AI 讀懂計畫，把轉介判斷整理成簡單的三個步驟。 |
-| 3 | 三步驟依序判斷，並標明哪一步是法規強制、哪一步是公司裁量。 |
-| 4 | 評估結果彙整成一張總表，用顏色區分，並逐案寫下判定理由。 |
-| 5 | 三步驟只協助初步判斷，是否適合配戴由醫師與職護決定。 |
-| 6 | 每位配戴人員用同一套標準評估，判定都有紀錄可查。 |
+| 1 | 稽核缺失只是一筆筆紀錄，主管很難一眼看出缺失集中在廠區的哪裡。 |
+| 2 | 想法是把缺失畫在廠區平面圖上，用顏色讓熱點自己浮現。 |
+| 3 | 把稽核資料的 Excel 載入工具，缺失就依位置標示到廠區圖上。 |
+| 4 | 一段期間的缺失累積疊加，次數越多顏色越深，熱點一眼就看出來。 |
+| 5 | 位置記錄要對得上廠區圖，熱力圖只看次數，嚴重程度仍要搭配內容判斷。 |
+| 6 | 已完成測試版，主管能直接看出缺失集中處；實際改善成效還沒驗證。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 案例是 AI 整理判斷步驟與彙整，不是由 AI 決定能否配戴，第 5 格要畫出醫師與職護做最後判斷。
-- 健康資料屬敏感個資，漫畫只畫無臉剪影的表格，不要出現姓名、病名或工號。
-- 總表與流程圖只用顏色與圖示，不放數字；案例的 28 位人數不放進圖和說明。
-- 配戴呼吸防護具的員工要畫得明顯與主角不同；防護具外觀請貼近一般半面罩，ChatGPT 容易畫錯。
+- 這個工具運作時沒有 AI（AI 只協助開發程式），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。
+- 案例目前是測試版本，尚無實際改善案例，所以第 6 格只畫主管討論重點區域，不暗示已經改善。
+- 熱力圖只用顏色色塊，不要出現數字、圖例文字或真實廠區機台編號；ChatGPT 容易自己加字。
+- 限制要畫出：位置記錄要對得上平面圖、廠區異動要更新圖、熱度代表次數不代表嚴重程度。
 - 漫畫放在「執行成果、產生價值」後面，不取代案例原有的圖片。

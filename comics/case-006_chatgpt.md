@@ -1,4 +1,4 @@
-# case-006 COA 製作與寄送自動化流程：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-006 宏全半年報提醒系統：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a quality assurance office: Xiao Li sits at a desk with a monitor showing a spreadsheet and a stack of document pages, with a mail window half open and a list of recipient names as grey bars. His shoulders sag as he sends emails one by one; a pile of finished folders in different colours sits in front of him. Ping-zai is not in this panel. Mood: repetitive, error-prone, many customers.
+Scene: a large meeting room during a presentation: a presenter, Xiao Li, stands at a projector screen showing abstract chart shapes, glancing nervously at his wrist watch. Around the table sit managers; Lao Chen at the head of the table taps his fingers while another clearly different person, a manager in a dark suit with a tie, looks at the clock on the wall. Ping-zai is not in this panel. Mood: tense, easy to run over time.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the same office. Lao Chen points at a whiteboard sketch where icons flow in sequence: a delivery truck, a document, a folder, an envelope. Xiao Li nods with a lightbulb above his head. Ping-zai stands on the desk like a guide, pointing at the first icon. Mood: an idea, standardise the whole flow.
+Scene: a small office desk where Xiao Li and Lao Chen look at a laptop showing a big flip-clock style countdown made of abstract rounded cards. Ping-zai stands on the desk next to the laptop, pointing at the clock. Lao Chen smiles and nods. Mood: a bright idea, a big countdown clock for the meeting.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a computer screen with a simple flow diagram: a spreadsheet icon becomes a document icon through a gear. Xiao Li confirms the shipping figures on a clipboard with a pen while checking a warehouse sheet with abstract numbers as grey bars. Ping-zai sits on the desk beside the monitor, watching the documents pile up. Mood: careful preparation.
+Scene: a close view of a laptop screen: on the left a list of agenda bars with small clock icons, on the right a large flip clock. Xiao Li clicks one agenda bar and the flip clock jumps to the matching time. Ping-zai sits on the desk next to the keyboard, watching the clock flip. Mood: easy to use, one click to start.
 No text, letters, numbers or logos anywhere.
 
 ## 第 4 格：功能亮點
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a monitor showing a workflow canvas of connected nodes: a folder, a list, an envelope and a send arrow. Xiao Li places COA files into customer-named folders and clicks a run button. Letters with attachment clips fly out toward different small person icons, some marked as copy recipients. Ping-zai stands on the desk with one hand raised toward the run button. Mood: smooth batch sending.
+Scene: the meeting room: the flip clock is shown on the large projector screen in fullscreen, a small bell icon with a sound wave appears beside it, and the presenter hears it and smiles. Lao Chen nods on the side of the table. Ping-zai sits on the table near the projector remote, with one hand raised like reminding. Mood: gentle reminder, the clock turns red and counts upward when overtime.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a meeting corner where Xiao Li and Lao Chen review a checklist board with empty tick boxes and icons of a calendar, an inbox, a folder and an envelope. A clearly different person, a quality manager in a white lab coat with glasses, holds a COA document and points at it. Ping-zai sits on the table next to the checklist board, looking thoughtful. Mood: serious, double checking before running.
+Scene: a meeting room preparation scene: Xiao Li and Lao Chen test the countdown before the meeting, with a laptop connected to a projector cable and a speaker on the table. Lao Chen holds a paper agenda with grey bars and compares it with the agenda on the laptop. Ping-zai sits on the table next to the speaker, looking thoughtful. Mood: careful, check agenda and sound before the meeting begins.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the quality office afterwards: Xiao Li relaxes with tea, a short list of finished tasks on the wall, while a clearly different person, a customer service colleague in a red cardigan, holds a phone and smiles because the customer replied happily. Lao Chen gives a thumbs-up. Ping-zai stands on the desk next to the monitor, happily waving. Mood: efficient, reliable, easy to hand over.
+Scene: the meeting room: the presentation proceeds calmly, a presenter finishes just as the clock shows the end, managers nod. Xiao Li smiles at the back of the room holding a laptop, Lao Chen applauds. Ping-zai stands on the table beside the projector, giving a thumbs-up. Mood: orderly and smooth meeting.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 品保人員要整理出貨資料、製作 COA，再一封一封查收件人、寄給客戶，重複又容易出錯。 |
-| 2 | 把製作和寄送整理成標準流程，用程式產生 COA，再用 n8n 負責寄信。 |
-| 3 | 確認出貨日期與數量後，程式把出貨單整理成資料，再自動產生對應的 COA。 |
-| 4 | COA 依客戶放進資料夾，n8n 讀取收件人清單，自動附上檔案並寄給主要與副本收件人。 |
-| 5 | 執行前要確認出貨資料、COA 內容、資料夾名稱和收件人清單都是對的，流程不取代專業確認。 |
-| 6 | COA 寄送更有效率、也較不容易出錯，清單建好後可重複使用，交接起來更容易。 |
+| 1 | 半年報會議的報告人很多，每個人時間有限，講著講著就容易忘了時間、超時。 |
+| 2 | 做一個倒數計時網站，用翻頁鐘的樣式顯示，讓大家一眼就看到剩多少時間。 |
+| 3 | 議程表內建好，點一個項目就自動帶入時間，議程內容也能自己編輯。 |
+| 4 | 快到時間會提醒，時間到再提醒一次，超時後改成正計時，全螢幕投影大家都看得到。 |
+| 5 | 會議前要先確認議程時間與音效、投影都正常，避免現場出狀況。 |
+| 6 | 會議進行更守時，報告人和主持人都更容易掌握節奏。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 本流程使用 Python 與 n8n 自動化，運作時沒有使用 AI，因此 caption 不提 AI。
-- 第 5 格呈現案例最重要的限制：出貨資料、COA 內容、收件人清單等仍需人工確認，且新增客戶要同步更新清單。
-- 案例沒有量測具體省了多少時間，因此 caption 不放數字。
-- 信件與 COA 文件請只用灰色線條與圖示，避免畫出可讀文字或真實客戶名稱。
-- 品保主管與客服同事是不同於主要角色的人物，請維持穿著區別。
+- 本案例資料只有摘要、功能與工具，沒有問題背景與量化成果，所以第 1 格痛點與第 6 格成果只做保守的情境推演，成果不放數字。
+- 本工具運作時沒有使用 AI，Claude 只用於協助開發，caption 不提 AI。
+- 案例沒有寫明「限制與注意事項」，第 5 格以會前測試議程、音效與投影作為合理的人工確認，請依需要調整。
+- 時鐘與議程只用圖形表示，請避免 ChatGPT 畫出可讀數字或文字。
+- 部署於 Vercel 與案例細節沒有畫入圖中。

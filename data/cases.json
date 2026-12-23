@@ -1782,8 +1782,8 @@
     ]
   },
   {
-    "id": "case-007",
-    "number": 7,
+    "id": "case-006",
+    "number": 6,
     "updated": "2026.07",
     "screenshot": "assets/thc-annual-report-demo.png",
     "url": "https://thc-annual-report.vercel.app/",
@@ -2024,12 +2024,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-007-1.webp",
-      "assets/comics/case-007-2.webp",
-      "assets/comics/case-007-3.webp",
-      "assets/comics/case-007-4.webp",
-      "assets/comics/case-007-5.webp",
-      "assets/comics/case-007-6.webp"
+      "assets/comics/case-006-1.webp",
+      "assets/comics/case-006-2.webp",
+      "assets/comics/case-006-3.webp",
+      "assets/comics/case-006-4.webp",
+      "assets/comics/case-006-5.webp",
+      "assets/comics/case-006-6.webp"
     ],
     "comic_sizes": [
       [
@@ -2060,7 +2060,7 @@
   },
   {
     "id": "linebot-push-query",
-    "number": 8,
+    "number": 7,
     "updated": "2026.07",
     "screenshot": "assets/linebot-push-query-demo.png",
     "url": "https://n8n.honchuan.com.tw:5678/signin",
@@ -2433,12 +2433,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-008-1.webp",
-      "assets/comics/case-008-2.webp",
-      "assets/comics/case-008-3.webp",
-      "assets/comics/case-008-4.webp",
-      "assets/comics/case-008-5.webp",
-      "assets/comics/case-008-6.webp"
+      "assets/comics/case-007-1.webp",
+      "assets/comics/case-007-2.webp",
+      "assets/comics/case-007-3.webp",
+      "assets/comics/case-007-4.webp",
+      "assets/comics/case-007-5.webp",
+      "assets/comics/case-007-6.webp"
     ],
     "comic_sizes": [
       [
@@ -2469,7 +2469,7 @@
   },
   {
     "id": "ai-video-production",
-    "number": 9,
+    "number": 8,
     "screenshot": "assets/ai-video-production-demo.png",
     "url": "",
     "video": [
@@ -2774,12 +2774,12 @@
     },
     "updated": "2026.07",
     "comic": [
-      "assets/comics/case-009-1.webp",
-      "assets/comics/case-009-2.webp",
-      "assets/comics/case-009-3.webp",
-      "assets/comics/case-009-4.webp",
-      "assets/comics/case-009-5.webp",
-      "assets/comics/case-009-6.webp"
+      "assets/comics/case-008-1.webp",
+      "assets/comics/case-008-2.webp",
+      "assets/comics/case-008-3.webp",
+      "assets/comics/case-008-4.webp",
+      "assets/comics/case-008-5.webp",
+      "assets/comics/case-008-6.webp"
     ],
     "comic_sizes": [
       [
@@ -2810,7 +2810,7 @@
   },
   {
     "id": "workload-risk-analysis",
-    "number": 10,
+    "number": 9,
     "url": "",
     "updated": "2026.10",
     "i18n": {
@@ -3190,12 +3190,12 @@
       "assets/workload-risk-analysis-demo.png"
     ],
     "comic": [
-      "assets/comics/case-010-1.webp",
-      "assets/comics/case-010-2.webp",
-      "assets/comics/case-010-3.webp",
-      "assets/comics/case-010-4.webp",
-      "assets/comics/case-010-5.webp",
-      "assets/comics/case-010-6.webp"
+      "assets/comics/case-009-1.webp",
+      "assets/comics/case-009-2.webp",
+      "assets/comics/case-009-3.webp",
+      "assets/comics/case-009-4.webp",
+      "assets/comics/case-009-5.webp",
+      "assets/comics/case-009-6.webp"
     ],
     "comic_sizes": [
       [
@@ -3226,7 +3226,7 @@
   },
   {
     "id": "ehs-training-materials",
-    "number": 11,
+    "number": 10,
     "screenshots": [
       "assets/ehs-training-materials-01.jpg",
       "assets/ehs-training-materials-02.jpg",
@@ -3473,12 +3473,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-011-1.webp",
-      "assets/comics/case-011-2.webp",
-      "assets/comics/case-011-3.webp",
-      "assets/comics/case-011-4.webp",
-      "assets/comics/case-011-5.webp",
-      "assets/comics/case-011-6.webp"
+      "assets/comics/case-010-1.webp",
+      "assets/comics/case-010-2.webp",
+      "assets/comics/case-010-3.webp",
+      "assets/comics/case-010-4.webp",
+      "assets/comics/case-010-5.webp",
+      "assets/comics/case-010-6.webp"
     ],
     "comic_sizes": [
       [
@@ -3508,8 +3508,8 @@
     ]
   },
   {
-    "id": "case-012",
-    "number": 12,
+    "id": "case-011",
+    "number": 11,
     "screenshot": "assets/thc-ai-dashboard-demo.png",
     "video": [],
     "url": "https://thcai.vercel.app/",
@@ -3913,12 +3913,12 @@
     },
     "updated": "2026.07",
     "comic": [
-      "assets/comics/case-012-1.webp",
-      "assets/comics/case-012-2.webp",
-      "assets/comics/case-012-3.webp",
-      "assets/comics/case-012-4.webp",
-      "assets/comics/case-012-5.webp",
-      "assets/comics/case-012-6.webp"
+      "assets/comics/case-011-1.webp",
+      "assets/comics/case-011-2.webp",
+      "assets/comics/case-011-3.webp",
+      "assets/comics/case-011-4.webp",
+      "assets/comics/case-011-5.webp",
+      "assets/comics/case-011-6.webp"
     ],
     "comic_sizes": [
       [
@@ -3948,8 +3948,8 @@
     ]
   },
   {
-    "id": "case-014",
-    "number": 14,
+    "id": "case-012",
+    "number": 12,
     "updated": "2026.08",
     "screenshot": "assets/indoor-acceptance-demo.png",
     "url": "https://cias-indoor-acceptance.vercel.app",
@@ -4308,12 +4308,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-014-1.webp",
-      "assets/comics/case-014-2.webp",
-      "assets/comics/case-014-3.webp",
-      "assets/comics/case-014-4.webp",
-      "assets/comics/case-014-5.webp",
-      "assets/comics/case-014-6.webp"
+      "assets/comics/case-012-1.webp",
+      "assets/comics/case-012-2.webp",
+      "assets/comics/case-012-3.webp",
+      "assets/comics/case-012-4.webp",
+      "assets/comics/case-012-5.webp",
+      "assets/comics/case-012-6.webp"
     ],
     "comic_sizes": [
       [
@@ -4343,8 +4343,8 @@
     ]
   },
   {
-    "id": "case-015",
-    "number": 15,
+    "id": "case-013",
+    "number": 13,
     "updated": "2026.08",
     "url": "https://ceo-report.kkboytest.workers.dev",
     "video": [],
@@ -4778,12 +4778,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-015-1.webp",
-      "assets/comics/case-015-2.webp",
-      "assets/comics/case-015-3.webp",
-      "assets/comics/case-015-4.webp",
-      "assets/comics/case-015-5.webp",
-      "assets/comics/case-015-6.webp"
+      "assets/comics/case-013-1.webp",
+      "assets/comics/case-013-2.webp",
+      "assets/comics/case-013-3.webp",
+      "assets/comics/case-013-4.webp",
+      "assets/comics/case-013-5.webp",
+      "assets/comics/case-013-6.webp"
     ],
     "comic_sizes": [
       [
@@ -4813,8 +4813,8 @@
     ]
   },
   {
-    "id": "case-016",
-    "number": 16,
+    "id": "case-014",
+    "number": 14,
     "updated": "2026.08",
     "video": [],
     "url": "https://markcqhsu.github.io/packaging-carbon-calculator/",
@@ -5089,12 +5089,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-016-1.webp",
-      "assets/comics/case-016-2.webp",
-      "assets/comics/case-016-3.webp",
-      "assets/comics/case-016-4.webp",
-      "assets/comics/case-016-5.webp",
-      "assets/comics/case-016-6.webp"
+      "assets/comics/case-014-1.webp",
+      "assets/comics/case-014-2.webp",
+      "assets/comics/case-014-3.webp",
+      "assets/comics/case-014-4.webp",
+      "assets/comics/case-014-5.webp",
+      "assets/comics/case-014-6.webp"
     ],
     "comic_sizes": [
       [
@@ -5124,8 +5124,8 @@
     ]
   },
   {
-    "id": "case-017",
-    "number": 17,
+    "id": "case-015",
+    "number": 15,
     "updated": "2026.08",
     "url": "https://markcqhsu.github.io/spokesperson_toolkit/",
     "screenshot": "assets/spokesperson-toolkit-demo.jpg",
@@ -5439,12 +5439,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-017-1.webp",
-      "assets/comics/case-017-2.webp",
-      "assets/comics/case-017-3.webp",
-      "assets/comics/case-017-4.webp",
-      "assets/comics/case-017-5.webp",
-      "assets/comics/case-017-6.webp"
+      "assets/comics/case-015-1.webp",
+      "assets/comics/case-015-2.webp",
+      "assets/comics/case-015-3.webp",
+      "assets/comics/case-015-4.webp",
+      "assets/comics/case-015-5.webp",
+      "assets/comics/case-015-6.webp"
     ],
     "comic_sizes": [
       [
@@ -5474,8 +5474,8 @@
     ]
   },
   {
-    "id": "case-018",
-    "number": 18,
+    "id": "case-016",
+    "number": 16,
     "updated": "2026.08",
     "screenshots": [
       "assets/sds-declaration-usage-demo.png",
@@ -5816,12 +5816,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-018-1.webp",
-      "assets/comics/case-018-2.webp",
-      "assets/comics/case-018-3.webp",
-      "assets/comics/case-018-4.webp",
-      "assets/comics/case-018-5.webp",
-      "assets/comics/case-018-6.webp"
+      "assets/comics/case-016-1.webp",
+      "assets/comics/case-016-2.webp",
+      "assets/comics/case-016-3.webp",
+      "assets/comics/case-016-4.webp",
+      "assets/comics/case-016-5.webp",
+      "assets/comics/case-016-6.webp"
     ],
     "comic_sizes": [
       [
@@ -5851,8 +5851,8 @@
     ]
   },
   {
-    "id": "case-019",
-    "number": 19,
+    "id": "case-017",
+    "number": 17,
     "updated": "2026.08",
     "screenshots": [
       "assets/ai-license-calculator-overview.png",
@@ -6176,12 +6176,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-019-1.webp",
-      "assets/comics/case-019-2.webp",
-      "assets/comics/case-019-3.webp",
-      "assets/comics/case-019-4.webp",
-      "assets/comics/case-019-5.webp",
-      "assets/comics/case-019-6.webp"
+      "assets/comics/case-017-1.webp",
+      "assets/comics/case-017-2.webp",
+      "assets/comics/case-017-3.webp",
+      "assets/comics/case-017-4.webp",
+      "assets/comics/case-017-5.webp",
+      "assets/comics/case-017-6.webp"
     ],
     "comic_sizes": [
       [
@@ -6211,8 +6211,8 @@
     ]
   },
   {
-    "id": "case-020",
-    "number": 20,
+    "id": "case-018",
+    "number": 18,
     "updated": "2026.08",
     "screenshot": "assets/beverage-intelligence-demo.png",
     "url": "https://ais-pre-6fj346jevlwnlvgnp5qdhe-286983073987.asia-northeast1.run.app",
@@ -6511,12 +6511,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-020-1.webp",
-      "assets/comics/case-020-2.webp",
-      "assets/comics/case-020-3.webp",
-      "assets/comics/case-020-4.webp",
-      "assets/comics/case-020-5.webp",
-      "assets/comics/case-020-6.webp"
+      "assets/comics/case-018-1.webp",
+      "assets/comics/case-018-2.webp",
+      "assets/comics/case-018-3.webp",
+      "assets/comics/case-018-4.webp",
+      "assets/comics/case-018-5.webp",
+      "assets/comics/case-018-6.webp"
     ],
     "comic_sizes": [
       [
@@ -6546,8 +6546,8 @@
     ]
   },
   {
-    "id": "case-021",
-    "number": 21,
+    "id": "case-019",
+    "number": 19,
     "updated": "2026.08",
     "video": [],
     "url": "https://kiicguide-lkhromyd.manus.space",
@@ -6894,12 +6894,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-021-1.webp",
-      "assets/comics/case-021-2.webp",
-      "assets/comics/case-021-3.webp",
-      "assets/comics/case-021-4.webp",
-      "assets/comics/case-021-5.webp",
-      "assets/comics/case-021-6.webp"
+      "assets/comics/case-019-1.webp",
+      "assets/comics/case-019-2.webp",
+      "assets/comics/case-019-3.webp",
+      "assets/comics/case-019-4.webp",
+      "assets/comics/case-019-5.webp",
+      "assets/comics/case-019-6.webp"
     ],
     "comic_sizes": [
       [
@@ -6929,8 +6929,8 @@
     ]
   },
   {
-    "id": "case-022",
-    "number": 22,
+    "id": "case-020",
+    "number": 20,
     "updated": "2026.10",
     "screenshots": [
       "assets/scaffolding-video-cover.jpg",
@@ -7247,12 +7247,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-022-1.webp",
-      "assets/comics/case-022-2.webp",
-      "assets/comics/case-022-3.webp",
-      "assets/comics/case-022-4.webp",
-      "assets/comics/case-022-5.webp",
-      "assets/comics/case-022-6.webp"
+      "assets/comics/case-020-1.webp",
+      "assets/comics/case-020-2.webp",
+      "assets/comics/case-020-3.webp",
+      "assets/comics/case-020-4.webp",
+      "assets/comics/case-020-5.webp",
+      "assets/comics/case-020-6.webp"
     ],
     "comic_sizes": [
       [
@@ -7282,8 +7282,8 @@
     ]
   },
   {
-    "id": "case-023",
-    "number": 23,
+    "id": "case-021",
+    "number": 21,
     "updated": "2026.08",
     "screenshot": "assets/exploration-lifecycle-demo.jpg",
     "video": [],
@@ -7639,12 +7639,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-023-1.webp",
-      "assets/comics/case-023-2.webp",
-      "assets/comics/case-023-3.webp",
-      "assets/comics/case-023-4.webp",
-      "assets/comics/case-023-5.webp",
-      "assets/comics/case-023-6.webp"
+      "assets/comics/case-021-1.webp",
+      "assets/comics/case-021-2.webp",
+      "assets/comics/case-021-3.webp",
+      "assets/comics/case-021-4.webp",
+      "assets/comics/case-021-5.webp",
+      "assets/comics/case-021-6.webp"
     ],
     "comic_sizes": [
       [
@@ -7674,8 +7674,8 @@
     ]
   },
   {
-    "id": "case-024",
-    "number": 24,
+    "id": "case-022",
+    "number": 22,
     "updated": "2026.09",
     "url": "https://waste-analysis-report.vercel.app",
     "screenshot": "assets/waste-analysis-report-demo.jpg",
@@ -8037,12 +8037,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-024-1.webp",
-      "assets/comics/case-024-2.webp",
-      "assets/comics/case-024-3.webp",
-      "assets/comics/case-024-4.webp",
-      "assets/comics/case-024-5.webp",
-      "assets/comics/case-024-6.webp"
+      "assets/comics/case-022-1.webp",
+      "assets/comics/case-022-2.webp",
+      "assets/comics/case-022-3.webp",
+      "assets/comics/case-022-4.webp",
+      "assets/comics/case-022-5.webp",
+      "assets/comics/case-022-6.webp"
     ],
     "comic_sizes": [
       [
@@ -8072,8 +8072,8 @@
     ]
   },
   {
-    "id": "case-025",
-    "number": 25,
+    "id": "case-023",
+    "number": 23,
     "updated": "2026.09",
     "url": "",
     "screenshot": "assets/quarterly-history-lookup-demo.jpg",
@@ -8420,12 +8420,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-025-1.webp",
-      "assets/comics/case-025-2.webp",
-      "assets/comics/case-025-3.webp",
-      "assets/comics/case-025-4.webp",
-      "assets/comics/case-025-5.webp",
-      "assets/comics/case-025-6.webp"
+      "assets/comics/case-023-1.webp",
+      "assets/comics/case-023-2.webp",
+      "assets/comics/case-023-3.webp",
+      "assets/comics/case-023-4.webp",
+      "assets/comics/case-023-5.webp",
+      "assets/comics/case-023-6.webp"
     ],
     "comic_sizes": [
       [
@@ -8455,8 +8455,8 @@
     ]
   },
   {
-    "id": "case-026",
-    "number": 26,
+    "id": "case-024",
+    "number": 24,
     "updated": "2026.09",
     "video": [],
     "screenshots": [
@@ -8836,12 +8836,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-026-1.webp",
-      "assets/comics/case-026-2.webp",
-      "assets/comics/case-026-3.webp",
-      "assets/comics/case-026-4.webp",
-      "assets/comics/case-026-5.webp",
-      "assets/comics/case-026-6.webp"
+      "assets/comics/case-024-1.webp",
+      "assets/comics/case-024-2.webp",
+      "assets/comics/case-024-3.webp",
+      "assets/comics/case-024-4.webp",
+      "assets/comics/case-024-5.webp",
+      "assets/comics/case-024-6.webp"
     ],
     "comic_sizes": [
       [
@@ -8871,8 +8871,8 @@
     ]
   },
   {
-    "id": "case-027",
-    "number": 27,
+    "id": "case-025",
+    "number": 25,
     "updated": "2026.09",
     "screenshots": [
       "assets/thc-lottery-prize-wall.jpg",
@@ -9401,12 +9401,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-027-1.webp",
-      "assets/comics/case-027-2.webp",
-      "assets/comics/case-027-3.webp",
-      "assets/comics/case-027-4.webp",
-      "assets/comics/case-027-5.webp",
-      "assets/comics/case-027-6.webp"
+      "assets/comics/case-025-1.webp",
+      "assets/comics/case-025-2.webp",
+      "assets/comics/case-025-3.webp",
+      "assets/comics/case-025-4.webp",
+      "assets/comics/case-025-5.webp",
+      "assets/comics/case-025-6.webp"
     ],
     "comic_sizes": [
       [
@@ -9436,8 +9436,8 @@
     ]
   },
   {
-    "id": "case-028",
-    "number": 28,
+    "id": "case-026",
+    "number": 26,
     "updated": "2026.09",
     "screenshots": [
       "assets/quality-waste-dashboard-demo.jpg"
@@ -9780,12 +9780,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-028-1.webp",
-      "assets/comics/case-028-2.webp",
-      "assets/comics/case-028-3.webp",
-      "assets/comics/case-028-4.webp",
-      "assets/comics/case-028-5.webp",
-      "assets/comics/case-028-6.webp"
+      "assets/comics/case-026-1.webp",
+      "assets/comics/case-026-2.webp",
+      "assets/comics/case-026-3.webp",
+      "assets/comics/case-026-4.webp",
+      "assets/comics/case-026-5.webp",
+      "assets/comics/case-026-6.webp"
     ],
     "comic_sizes": [
       [
@@ -9815,8 +9815,8 @@
     ]
   },
   {
-    "id": "case-029",
-    "number": 29,
+    "id": "case-027",
+    "number": 27,
     "updated": "2026.09",
     "url": "",
     "screenshots": [
@@ -10180,12 +10180,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-029-1.webp",
-      "assets/comics/case-029-2.webp",
-      "assets/comics/case-029-3.webp",
-      "assets/comics/case-029-4.webp",
-      "assets/comics/case-029-5.webp",
-      "assets/comics/case-029-6.webp"
+      "assets/comics/case-027-1.webp",
+      "assets/comics/case-027-2.webp",
+      "assets/comics/case-027-3.webp",
+      "assets/comics/case-027-4.webp",
+      "assets/comics/case-027-5.webp",
+      "assets/comics/case-027-6.webp"
     ],
     "comic_sizes": [
       [
@@ -10215,8 +10215,8 @@
     ]
   },
   {
-    "id": "case-030",
-    "number": 30,
+    "id": "case-028",
+    "number": 28,
     "updated": "2026.09",
     "url": "",
     "video": [],
@@ -10546,12 +10546,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-030-1.webp",
-      "assets/comics/case-030-2.webp",
-      "assets/comics/case-030-3.webp",
-      "assets/comics/case-030-4.webp",
-      "assets/comics/case-030-5.webp",
-      "assets/comics/case-030-6.webp"
+      "assets/comics/case-028-1.webp",
+      "assets/comics/case-028-2.webp",
+      "assets/comics/case-028-3.webp",
+      "assets/comics/case-028-4.webp",
+      "assets/comics/case-028-5.webp",
+      "assets/comics/case-028-6.webp"
     ],
     "comic_sizes": [
       [
@@ -10581,8 +10581,8 @@
     ]
   },
   {
-    "id": "case-031",
-    "number": 31,
+    "id": "case-029",
+    "number": 29,
     "updated": "2026.09",
     "url": "",
     "screenshots": [
@@ -10914,12 +10914,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-031-1.webp",
-      "assets/comics/case-031-2.webp",
-      "assets/comics/case-031-3.webp",
-      "assets/comics/case-031-4.webp",
-      "assets/comics/case-031-5.webp",
-      "assets/comics/case-031-6.webp"
+      "assets/comics/case-029-1.webp",
+      "assets/comics/case-029-2.webp",
+      "assets/comics/case-029-3.webp",
+      "assets/comics/case-029-4.webp",
+      "assets/comics/case-029-5.webp",
+      "assets/comics/case-029-6.webp"
     ],
     "comic_sizes": [
       [
@@ -10949,8 +10949,8 @@
     ]
   },
   {
-    "id": "case-032",
-    "number": 32,
+    "id": "case-030",
+    "number": 30,
     "updated": "2026.09",
     "url": "",
     "screenshots": [
@@ -11260,12 +11260,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-032-1.webp",
-      "assets/comics/case-032-2.webp",
-      "assets/comics/case-032-3.webp",
-      "assets/comics/case-032-4.webp",
-      "assets/comics/case-032-5.webp",
-      "assets/comics/case-032-6.webp"
+      "assets/comics/case-030-1.webp",
+      "assets/comics/case-030-2.webp",
+      "assets/comics/case-030-3.webp",
+      "assets/comics/case-030-4.webp",
+      "assets/comics/case-030-5.webp",
+      "assets/comics/case-030-6.webp"
     ],
     "comic_sizes": [
       [
@@ -11295,8 +11295,8 @@
     ]
   },
   {
-    "id": "case-033",
-    "number": 33,
+    "id": "case-031",
+    "number": 31,
     "updated": "2026.09",
     "screenshots": [
       "assets/planning-team-tasks-calendar.jpg"
@@ -11603,12 +11603,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-033-1.webp",
-      "assets/comics/case-033-2.webp",
-      "assets/comics/case-033-3.webp",
-      "assets/comics/case-033-4.webp",
-      "assets/comics/case-033-5.webp",
-      "assets/comics/case-033-6.webp"
+      "assets/comics/case-031-1.webp",
+      "assets/comics/case-031-2.webp",
+      "assets/comics/case-031-3.webp",
+      "assets/comics/case-031-4.webp",
+      "assets/comics/case-031-5.webp",
+      "assets/comics/case-031-6.webp"
     ],
     "comic_sizes": [
       [
@@ -11638,8 +11638,8 @@
     ]
   },
   {
-    "id": "case-034",
-    "number": 34,
+    "id": "case-032",
+    "number": 32,
     "updated": "2026.09",
     "screenshots": [
       "assets/asepticone-schedule-editor-demo.png"
@@ -11942,12 +11942,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-034-1.webp",
-      "assets/comics/case-034-2.webp",
-      "assets/comics/case-034-3.webp",
-      "assets/comics/case-034-4.webp",
-      "assets/comics/case-034-5.webp",
-      "assets/comics/case-034-6.webp"
+      "assets/comics/case-032-1.webp",
+      "assets/comics/case-032-2.webp",
+      "assets/comics/case-032-3.webp",
+      "assets/comics/case-032-4.webp",
+      "assets/comics/case-032-5.webp",
+      "assets/comics/case-032-6.webp"
     ],
     "comic_sizes": [
       [
@@ -11977,8 +11977,8 @@
     ]
   },
   {
-    "id": "case-035",
-    "number": 35,
+    "id": "case-033",
+    "number": 33,
     "updated": "2026.09",
     "video": [],
     "screenshot": "assets/sea-hr-kpi-self-evaluation-demo.jpg",
@@ -12544,12 +12544,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-035-1.webp",
-      "assets/comics/case-035-2.webp",
-      "assets/comics/case-035-3.webp",
-      "assets/comics/case-035-4.webp",
-      "assets/comics/case-035-5.webp",
-      "assets/comics/case-035-6.webp"
+      "assets/comics/case-033-1.webp",
+      "assets/comics/case-033-2.webp",
+      "assets/comics/case-033-3.webp",
+      "assets/comics/case-033-4.webp",
+      "assets/comics/case-033-5.webp",
+      "assets/comics/case-033-6.webp"
     ],
     "comic_sizes": [
       [
@@ -12579,8 +12579,8 @@
     ]
   },
   {
-    "id": "case-036",
-    "number": 36,
+    "id": "case-034",
+    "number": 34,
     "updated": "2026.09",
     "screenshot": "assets/qingxin-attendance-automation-demo.jpg",
     "url": "",
@@ -13029,12 +13029,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-036-1.webp",
-      "assets/comics/case-036-2.webp",
-      "assets/comics/case-036-3.webp",
-      "assets/comics/case-036-4.webp",
-      "assets/comics/case-036-5.webp",
-      "assets/comics/case-036-6.webp"
+      "assets/comics/case-034-1.webp",
+      "assets/comics/case-034-2.webp",
+      "assets/comics/case-034-3.webp",
+      "assets/comics/case-034-4.webp",
+      "assets/comics/case-034-5.webp",
+      "assets/comics/case-034-6.webp"
     ],
     "comic_sizes": [
       [
@@ -13064,8 +13064,8 @@
     ]
   },
   {
-    "id": "case-037",
-    "number": 37,
+    "id": "case-035",
+    "number": 35,
     "updated": "2026.09",
     "screenshot": "assets/sea-sodnwo-demo.png",
     "url": "https://sea-sodnwo.kkboytest.workers.dev",
@@ -13574,12 +13574,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-037-1.webp",
-      "assets/comics/case-037-2.webp",
-      "assets/comics/case-037-3.webp",
-      "assets/comics/case-037-4.webp",
-      "assets/comics/case-037-5.webp",
-      "assets/comics/case-037-6.webp"
+      "assets/comics/case-035-1.webp",
+      "assets/comics/case-035-2.webp",
+      "assets/comics/case-035-3.webp",
+      "assets/comics/case-035-4.webp",
+      "assets/comics/case-035-5.webp",
+      "assets/comics/case-035-6.webp"
     ],
     "comic_sizes": [
       [
@@ -13609,8 +13609,8 @@
     ]
   },
   {
-    "id": "case-038",
-    "number": 38,
+    "id": "case-036",
+    "number": 36,
     "updated": "2026.09",
     "video": [],
     "screenshot": "assets/line-insight-demo.jpg",
@@ -14143,12 +14143,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-038-1.webp",
-      "assets/comics/case-038-2.webp",
-      "assets/comics/case-038-3.webp",
-      "assets/comics/case-038-4.webp",
-      "assets/comics/case-038-5.webp",
-      "assets/comics/case-038-6.webp"
+      "assets/comics/case-036-1.webp",
+      "assets/comics/case-036-2.webp",
+      "assets/comics/case-036-3.webp",
+      "assets/comics/case-036-4.webp",
+      "assets/comics/case-036-5.webp",
+      "assets/comics/case-036-6.webp"
     ],
     "comic_sizes": [
       [
@@ -14178,8 +14178,8 @@
     ]
   },
   {
-    "id": "case-039",
-    "number": 39,
+    "id": "case-037",
+    "number": 37,
     "updated": "2026.09",
     "video": [],
     "screenshots": [
@@ -14586,12 +14586,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-039-1.webp",
-      "assets/comics/case-039-2.webp",
-      "assets/comics/case-039-3.webp",
-      "assets/comics/case-039-4.webp",
-      "assets/comics/case-039-5.webp",
-      "assets/comics/case-039-6.webp"
+      "assets/comics/case-037-1.webp",
+      "assets/comics/case-037-2.webp",
+      "assets/comics/case-037-3.webp",
+      "assets/comics/case-037-4.webp",
+      "assets/comics/case-037-5.webp",
+      "assets/comics/case-037-6.webp"
     ],
     "comic_sizes": [
       [
@@ -14621,8 +14621,8 @@
     ]
   },
   {
-    "id": "case-040",
-    "number": 40,
+    "id": "case-038",
+    "number": 38,
     "updated": "2026.09",
     "video": [],
     "screenshot": "assets/group-product-finder-demo.jpg",
@@ -15011,12 +15011,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-040-1.webp",
-      "assets/comics/case-040-2.webp",
-      "assets/comics/case-040-3.webp",
-      "assets/comics/case-040-4.webp",
-      "assets/comics/case-040-5.webp",
-      "assets/comics/case-040-6.webp"
+      "assets/comics/case-038-1.webp",
+      "assets/comics/case-038-2.webp",
+      "assets/comics/case-038-3.webp",
+      "assets/comics/case-038-4.webp",
+      "assets/comics/case-038-5.webp",
+      "assets/comics/case-038-6.webp"
     ],
     "comic_sizes": [
       [
@@ -15046,8 +15046,8 @@
     ]
   },
   {
-    "id": "case-041",
-    "number": 41,
+    "id": "case-039",
+    "number": 39,
     "updated": "2026.10",
     "video": [],
     "screenshots": [
@@ -15381,12 +15381,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-041-1.webp",
-      "assets/comics/case-041-2.webp",
-      "assets/comics/case-041-3.webp",
-      "assets/comics/case-041-4.webp",
-      "assets/comics/case-041-5.webp",
-      "assets/comics/case-041-6.webp"
+      "assets/comics/case-039-1.webp",
+      "assets/comics/case-039-2.webp",
+      "assets/comics/case-039-3.webp",
+      "assets/comics/case-039-4.webp",
+      "assets/comics/case-039-5.webp",
+      "assets/comics/case-039-6.webp"
     ],
     "comic_sizes": [
       [
@@ -15416,8 +15416,8 @@
     ]
   },
   {
-    "id": "case-042",
-    "number": 42,
+    "id": "case-040",
+    "number": 40,
     "updated": "2026.10",
     "video": [],
     "screenshots": [
@@ -15766,12 +15766,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-042-1.webp",
-      "assets/comics/case-042-2.webp",
-      "assets/comics/case-042-3.webp",
-      "assets/comics/case-042-4.webp",
-      "assets/comics/case-042-5.webp",
-      "assets/comics/case-042-6.webp"
+      "assets/comics/case-040-1.webp",
+      "assets/comics/case-040-2.webp",
+      "assets/comics/case-040-3.webp",
+      "assets/comics/case-040-4.webp",
+      "assets/comics/case-040-5.webp",
+      "assets/comics/case-040-6.webp"
     ],
     "comic_sizes": [
       [
@@ -15801,8 +15801,8 @@
     ]
   },
   {
-    "id": "case-043",
-    "number": 43,
+    "id": "case-041",
+    "number": 41,
     "updated": "2026.10",
     "video": [],
     "screenshots": [
@@ -16136,12 +16136,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-043-1.webp",
-      "assets/comics/case-043-2.webp",
-      "assets/comics/case-043-3.webp",
-      "assets/comics/case-043-4.webp",
-      "assets/comics/case-043-5.webp",
-      "assets/comics/case-043-6.webp"
+      "assets/comics/case-041-1.webp",
+      "assets/comics/case-041-2.webp",
+      "assets/comics/case-041-3.webp",
+      "assets/comics/case-041-4.webp",
+      "assets/comics/case-041-5.webp",
+      "assets/comics/case-041-6.webp"
     ],
     "comic_sizes": [
       [
@@ -16171,8 +16171,8 @@
     ]
   },
   {
-    "id": "case-044",
-    "number": 44,
+    "id": "case-042",
+    "number": 42,
     "updated": "2026.10",
     "url": "",
     "screenshots": [
@@ -16546,12 +16546,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-044-1.webp",
-      "assets/comics/case-044-2.webp",
-      "assets/comics/case-044-3.webp",
-      "assets/comics/case-044-4.webp",
-      "assets/comics/case-044-5.webp",
-      "assets/comics/case-044-6.webp"
+      "assets/comics/case-042-1.webp",
+      "assets/comics/case-042-2.webp",
+      "assets/comics/case-042-3.webp",
+      "assets/comics/case-042-4.webp",
+      "assets/comics/case-042-5.webp",
+      "assets/comics/case-042-6.webp"
     ],
     "comic_sizes": [
       [
@@ -16581,8 +16581,8 @@
     ]
   },
   {
-    "id": "case-045",
-    "number": 45,
+    "id": "case-043",
+    "number": 43,
     "updated": "2026.10",
     "video": [],
     "screenshots": [
@@ -16994,12 +16994,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-045-1.webp",
-      "assets/comics/case-045-2.webp",
-      "assets/comics/case-045-3.webp",
-      "assets/comics/case-045-4.webp",
-      "assets/comics/case-045-5.webp",
-      "assets/comics/case-045-6.webp"
+      "assets/comics/case-043-1.webp",
+      "assets/comics/case-043-2.webp",
+      "assets/comics/case-043-3.webp",
+      "assets/comics/case-043-4.webp",
+      "assets/comics/case-043-5.webp",
+      "assets/comics/case-043-6.webp"
     ],
     "comic_sizes": [
       [
@@ -17029,8 +17029,8 @@
     ]
   },
   {
-    "id": "case-046",
-    "number": 46,
+    "id": "case-044",
+    "number": 44,
     "updated": "2026.10",
     "video": [
       "https://youtu.be/Jbt7bUY2g30",
@@ -17458,12 +17458,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-046-1.webp",
-      "assets/comics/case-046-2.webp",
-      "assets/comics/case-046-3.webp",
-      "assets/comics/case-046-4.webp",
-      "assets/comics/case-046-5.webp",
-      "assets/comics/case-046-6.webp"
+      "assets/comics/case-044-1.webp",
+      "assets/comics/case-044-2.webp",
+      "assets/comics/case-044-3.webp",
+      "assets/comics/case-044-4.webp",
+      "assets/comics/case-044-5.webp",
+      "assets/comics/case-044-6.webp"
     ],
     "comic_sizes": [
       [
@@ -17493,8 +17493,8 @@
     ]
   },
   {
-    "id": "case-047",
-    "number": 47,
+    "id": "case-045",
+    "number": 45,
     "updated": "2026.10",
     "url": "",
     "screenshots": [
@@ -17888,12 +17888,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-047-1.webp",
-      "assets/comics/case-047-2.webp",
-      "assets/comics/case-047-3.webp",
-      "assets/comics/case-047-4.webp",
-      "assets/comics/case-047-5.webp",
-      "assets/comics/case-047-6.webp"
+      "assets/comics/case-045-1.webp",
+      "assets/comics/case-045-2.webp",
+      "assets/comics/case-045-3.webp",
+      "assets/comics/case-045-4.webp",
+      "assets/comics/case-045-5.webp",
+      "assets/comics/case-045-6.webp"
     ],
     "comic_sizes": [
       [
@@ -17923,8 +17923,8 @@
     ]
   },
   {
-    "id": "case-048",
-    "number": 48,
+    "id": "case-046",
+    "number": 46,
     "updated": "2026.10",
     "url": "",
     "video": [
@@ -18385,12 +18385,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-048-1.webp",
-      "assets/comics/case-048-2.webp",
-      "assets/comics/case-048-3.webp",
-      "assets/comics/case-048-4.webp",
-      "assets/comics/case-048-5.webp",
-      "assets/comics/case-048-6.webp"
+      "assets/comics/case-046-1.webp",
+      "assets/comics/case-046-2.webp",
+      "assets/comics/case-046-3.webp",
+      "assets/comics/case-046-4.webp",
+      "assets/comics/case-046-5.webp",
+      "assets/comics/case-046-6.webp"
     ],
     "comic_sizes": [
       [
@@ -18420,8 +18420,8 @@
     ]
   },
   {
-    "id": "case-049",
-    "number": 49,
+    "id": "case-047",
+    "number": 47,
     "updated": "2026.10",
     "url": "",
     "screenshots": [
@@ -18822,12 +18822,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-049-1.webp",
-      "assets/comics/case-049-2.webp",
-      "assets/comics/case-049-3.webp",
-      "assets/comics/case-049-4.webp",
-      "assets/comics/case-049-5.webp",
-      "assets/comics/case-049-6.webp"
+      "assets/comics/case-047-1.webp",
+      "assets/comics/case-047-2.webp",
+      "assets/comics/case-047-3.webp",
+      "assets/comics/case-047-4.webp",
+      "assets/comics/case-047-5.webp",
+      "assets/comics/case-047-6.webp"
     ],
     "comic_sizes": [
       [
@@ -18857,8 +18857,8 @@
     ]
   },
   {
-    "id": "case-050",
-    "number": 50,
+    "id": "case-048",
+    "number": 48,
     "updated": "2026.10",
     "screenshots": [
       "assets/cpr-aed-training-cover.jpg",
@@ -19304,12 +19304,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-050-1.webp",
-      "assets/comics/case-050-2.webp",
-      "assets/comics/case-050-3.webp",
-      "assets/comics/case-050-4.webp",
-      "assets/comics/case-050-5.webp",
-      "assets/comics/case-050-6.webp"
+      "assets/comics/case-048-1.webp",
+      "assets/comics/case-048-2.webp",
+      "assets/comics/case-048-3.webp",
+      "assets/comics/case-048-4.webp",
+      "assets/comics/case-048-5.webp",
+      "assets/comics/case-048-6.webp"
     ],
     "comic_sizes": [
       [
@@ -19339,8 +19339,8 @@
     ]
   },
   {
-    "id": "case-051",
-    "number": 51,
+    "id": "case-049",
+    "number": 49,
     "updated": "2026.10",
     "url": "",
     "video": [],
@@ -19708,12 +19708,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-051-1.webp",
-      "assets/comics/case-051-2.webp",
-      "assets/comics/case-051-3.webp",
-      "assets/comics/case-051-4.webp",
-      "assets/comics/case-051-5.webp",
-      "assets/comics/case-051-6.webp"
+      "assets/comics/case-049-1.webp",
+      "assets/comics/case-049-2.webp",
+      "assets/comics/case-049-3.webp",
+      "assets/comics/case-049-4.webp",
+      "assets/comics/case-049-5.webp",
+      "assets/comics/case-049-6.webp"
     ],
     "comic_sizes": [
       [
@@ -19743,8 +19743,8 @@
     ]
   },
   {
-    "id": "case-052",
-    "number": 52,
+    "id": "case-050",
+    "number": 50,
     "updated": "2026.10",
     "url": "",
     "video": [],
@@ -20126,12 +20126,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-052-1.webp",
-      "assets/comics/case-052-2.webp",
-      "assets/comics/case-052-3.webp",
-      "assets/comics/case-052-4.webp",
-      "assets/comics/case-052-5.webp",
-      "assets/comics/case-052-6.webp"
+      "assets/comics/case-050-1.webp",
+      "assets/comics/case-050-2.webp",
+      "assets/comics/case-050-3.webp",
+      "assets/comics/case-050-4.webp",
+      "assets/comics/case-050-5.webp",
+      "assets/comics/case-050-6.webp"
     ],
     "comic_sizes": [
       [
@@ -20161,8 +20161,8 @@
     ]
   },
   {
-    "id": "case-053",
-    "number": 53,
+    "id": "case-051",
+    "number": 51,
     "updated": "2026.10",
     "video": [],
     "screenshots": [
@@ -20577,12 +20577,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-053-1.webp",
-      "assets/comics/case-053-2.webp",
-      "assets/comics/case-053-3.webp",
-      "assets/comics/case-053-4.webp",
-      "assets/comics/case-053-5.webp",
-      "assets/comics/case-053-6.webp"
+      "assets/comics/case-051-1.webp",
+      "assets/comics/case-051-2.webp",
+      "assets/comics/case-051-3.webp",
+      "assets/comics/case-051-4.webp",
+      "assets/comics/case-051-5.webp",
+      "assets/comics/case-051-6.webp"
     ],
     "comic_sizes": [
       [
@@ -20612,8 +20612,8 @@
     ]
   },
   {
-    "id": "case-054",
-    "number": 54,
+    "id": "case-052",
+    "number": 52,
     "updated": "2026.10",
     "screenshots": [
       "assets/work-permit-form-spec-cover.jpg",
@@ -20936,12 +20936,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-054-1.webp",
-      "assets/comics/case-054-2.webp",
-      "assets/comics/case-054-3.webp",
-      "assets/comics/case-054-4.webp",
-      "assets/comics/case-054-5.webp",
-      "assets/comics/case-054-6.webp"
+      "assets/comics/case-052-1.webp",
+      "assets/comics/case-052-2.webp",
+      "assets/comics/case-052-3.webp",
+      "assets/comics/case-052-4.webp",
+      "assets/comics/case-052-5.webp",
+      "assets/comics/case-052-6.webp"
     ],
     "comic_sizes": [
       [
@@ -20971,8 +20971,8 @@
     ]
   },
   {
-    "id": "case-055",
-    "number": 55,
+    "id": "case-053",
+    "number": 53,
     "updated": "2026.10",
     "url": "",
     "screenshots": [
@@ -21298,12 +21298,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-055-1.webp",
-      "assets/comics/case-055-2.webp",
-      "assets/comics/case-055-3.webp",
-      "assets/comics/case-055-4.webp",
-      "assets/comics/case-055-5.webp",
-      "assets/comics/case-055-6.webp"
+      "assets/comics/case-053-1.webp",
+      "assets/comics/case-053-2.webp",
+      "assets/comics/case-053-3.webp",
+      "assets/comics/case-053-4.webp",
+      "assets/comics/case-053-5.webp",
+      "assets/comics/case-053-6.webp"
     ],
     "comic_sizes": [
       [
@@ -21333,8 +21333,8 @@
     ]
   },
   {
-    "id": "case-056",
-    "number": 56,
+    "id": "case-054",
+    "number": 54,
     "updated": "2026.10",
     "video": [],
     "screenshots": [
@@ -21704,12 +21704,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-056-1.webp",
-      "assets/comics/case-056-2.webp",
-      "assets/comics/case-056-3.webp",
-      "assets/comics/case-056-4.webp",
-      "assets/comics/case-056-5.webp",
-      "assets/comics/case-056-6.webp"
+      "assets/comics/case-054-1.webp",
+      "assets/comics/case-054-2.webp",
+      "assets/comics/case-054-3.webp",
+      "assets/comics/case-054-4.webp",
+      "assets/comics/case-054-5.webp",
+      "assets/comics/case-054-6.webp"
     ],
     "comic_sizes": [
       [
@@ -21739,8 +21739,8 @@
     ]
   },
   {
-    "id": "case-057",
-    "number": 57,
+    "id": "case-055",
+    "number": 55,
     "updated": "2026.10",
     "url": "",
     "video": [],
@@ -22094,12 +22094,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-057-1.webp",
-      "assets/comics/case-057-2.webp",
-      "assets/comics/case-057-3.webp",
-      "assets/comics/case-057-4.webp",
-      "assets/comics/case-057-5.webp",
-      "assets/comics/case-057-6.webp"
+      "assets/comics/case-055-1.webp",
+      "assets/comics/case-055-2.webp",
+      "assets/comics/case-055-3.webp",
+      "assets/comics/case-055-4.webp",
+      "assets/comics/case-055-5.webp",
+      "assets/comics/case-055-6.webp"
     ],
     "comic_sizes": [
       [
@@ -22129,8 +22129,8 @@
     ]
   },
   {
-    "id": "case-058",
-    "number": 58,
+    "id": "case-056",
+    "number": 56,
     "updated": "2026.10",
     "url": "",
     "screenshots": [
@@ -22497,12 +22497,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-058-1.webp",
-      "assets/comics/case-058-2.webp",
-      "assets/comics/case-058-3.webp",
-      "assets/comics/case-058-4.webp",
-      "assets/comics/case-058-5.webp",
-      "assets/comics/case-058-6.webp"
+      "assets/comics/case-056-1.webp",
+      "assets/comics/case-056-2.webp",
+      "assets/comics/case-056-3.webp",
+      "assets/comics/case-056-4.webp",
+      "assets/comics/case-056-5.webp",
+      "assets/comics/case-056-6.webp"
     ],
     "comic_sizes": [
       [
@@ -22532,8 +22532,8 @@
     ]
   },
   {
-    "id": "case-059",
-    "number": 59,
+    "id": "case-057",
+    "number": 57,
     "updated": "2026.10",
     "url": "",
     "screenshots": [
@@ -22883,12 +22883,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-059-1.webp",
-      "assets/comics/case-059-2.webp",
-      "assets/comics/case-059-3.webp",
-      "assets/comics/case-059-4.webp",
-      "assets/comics/case-059-5.webp",
-      "assets/comics/case-059-6.webp"
+      "assets/comics/case-057-1.webp",
+      "assets/comics/case-057-2.webp",
+      "assets/comics/case-057-3.webp",
+      "assets/comics/case-057-4.webp",
+      "assets/comics/case-057-5.webp",
+      "assets/comics/case-057-6.webp"
     ],
     "comic_sizes": [
       [
@@ -22918,8 +22918,8 @@
     ]
   },
   {
-    "id": "case-060",
-    "number": 60,
+    "id": "case-058",
+    "number": 58,
     "updated": "2026.10",
     "screenshots": [
       "assets/performance-appraisal-cover.jpg"
@@ -23436,12 +23436,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-060-1.webp",
-      "assets/comics/case-060-2.webp",
-      "assets/comics/case-060-3.webp",
-      "assets/comics/case-060-4.webp",
-      "assets/comics/case-060-5.webp",
-      "assets/comics/case-060-6.webp"
+      "assets/comics/case-058-1.webp",
+      "assets/comics/case-058-2.webp",
+      "assets/comics/case-058-3.webp",
+      "assets/comics/case-058-4.webp",
+      "assets/comics/case-058-5.webp",
+      "assets/comics/case-058-6.webp"
     ],
     "comic_sizes": [
       [
@@ -23471,8 +23471,8 @@
     ]
   },
   {
-    "id": "case-061",
-    "number": 61,
+    "id": "case-059",
+    "number": 59,
     "updated": "2026.10",
     "url": "",
     "screenshots": [
@@ -23921,12 +23921,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-061-1.webp",
-      "assets/comics/case-061-2.webp",
-      "assets/comics/case-061-3.webp",
-      "assets/comics/case-061-4.webp",
-      "assets/comics/case-061-5.webp",
-      "assets/comics/case-061-6.webp"
+      "assets/comics/case-059-1.webp",
+      "assets/comics/case-059-2.webp",
+      "assets/comics/case-059-3.webp",
+      "assets/comics/case-059-4.webp",
+      "assets/comics/case-059-5.webp",
+      "assets/comics/case-059-6.webp"
     ],
     "comic_sizes": [
       [
@@ -23956,8 +23956,8 @@
     ]
   },
   {
-    "id": "case-062",
-    "number": 62,
+    "id": "case-060",
+    "number": 60,
     "updated": "2026.10",
     "video": [
       "https://youtu.be/CVKwlUWUWwQ"
@@ -24275,12 +24275,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-062-1.webp",
-      "assets/comics/case-062-2.webp",
-      "assets/comics/case-062-3.webp",
-      "assets/comics/case-062-4.webp",
-      "assets/comics/case-062-5.webp",
-      "assets/comics/case-062-6.webp"
+      "assets/comics/case-060-1.webp",
+      "assets/comics/case-060-2.webp",
+      "assets/comics/case-060-3.webp",
+      "assets/comics/case-060-4.webp",
+      "assets/comics/case-060-5.webp",
+      "assets/comics/case-060-6.webp"
     ],
     "comic_sizes": [
       [
@@ -24310,8 +24310,8 @@
     ]
   },
   {
-    "id": "case-063",
-    "number": 63,
+    "id": "case-061",
+    "number": 61,
     "updated": "2026.10",
     "url": "https://form-numbering.e5868983.workers.dev/",
     "video": [],
@@ -24705,12 +24705,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-063-1.webp",
-      "assets/comics/case-063-2.webp",
-      "assets/comics/case-063-3.webp",
-      "assets/comics/case-063-4.webp",
-      "assets/comics/case-063-5.webp",
-      "assets/comics/case-063-6.webp"
+      "assets/comics/case-061-1.webp",
+      "assets/comics/case-061-2.webp",
+      "assets/comics/case-061-3.webp",
+      "assets/comics/case-061-4.webp",
+      "assets/comics/case-061-5.webp",
+      "assets/comics/case-061-6.webp"
     ],
     "comic_sizes": [
       [
@@ -24740,8 +24740,8 @@
     ]
   },
   {
-    "id": "case-064",
-    "number": 64,
+    "id": "case-062",
+    "number": 62,
     "updated": "2026.10",
     "url": "https://scrap-web-cc0.pages.dev/",
     "video": [],
@@ -25117,12 +25117,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-064-1.webp",
-      "assets/comics/case-064-2.webp",
-      "assets/comics/case-064-3.webp",
-      "assets/comics/case-064-4.webp",
-      "assets/comics/case-064-5.webp",
-      "assets/comics/case-064-6.webp"
+      "assets/comics/case-062-1.webp",
+      "assets/comics/case-062-2.webp",
+      "assets/comics/case-062-3.webp",
+      "assets/comics/case-062-4.webp",
+      "assets/comics/case-062-5.webp",
+      "assets/comics/case-062-6.webp"
     ],
     "comic_sizes": [
       [
@@ -25152,8 +25152,8 @@
     ]
   },
   {
-    "id": "case-065",
-    "number": 65,
+    "id": "case-063",
+    "number": 63,
     "updated": "2026.10",
     "url": "",
     "video": [],
@@ -25550,12 +25550,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-065-1.webp",
-      "assets/comics/case-065-2.webp",
-      "assets/comics/case-065-3.webp",
-      "assets/comics/case-065-4.webp",
-      "assets/comics/case-065-5.webp",
-      "assets/comics/case-065-6.webp"
+      "assets/comics/case-063-1.webp",
+      "assets/comics/case-063-2.webp",
+      "assets/comics/case-063-3.webp",
+      "assets/comics/case-063-4.webp",
+      "assets/comics/case-063-5.webp",
+      "assets/comics/case-063-6.webp"
     ],
     "comic_sizes": [
       [
@@ -25585,8 +25585,8 @@
     ]
   },
   {
-    "id": "case-066",
-    "number": 66,
+    "id": "case-064",
+    "number": 64,
     "updated": "2026.10",
     "screenshots": [
       "assets/thc-pmc-cover.jpg",
@@ -25989,12 +25989,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-066-1.webp",
-      "assets/comics/case-066-2.webp",
-      "assets/comics/case-066-3.webp",
-      "assets/comics/case-066-4.webp",
-      "assets/comics/case-066-5.webp",
-      "assets/comics/case-066-6.webp"
+      "assets/comics/case-064-1.webp",
+      "assets/comics/case-064-2.webp",
+      "assets/comics/case-064-3.webp",
+      "assets/comics/case-064-4.webp",
+      "assets/comics/case-064-5.webp",
+      "assets/comics/case-064-6.webp"
     ],
     "comic_sizes": [
       [
@@ -26024,8 +26024,8 @@
     ]
   },
   {
-    "id": "case-067",
-    "number": 67,
+    "id": "case-065",
+    "number": 65,
     "updated": "2026.10",
     "url": "https://docs.google.com/spreadsheets/d/15ahDe9TyxRI_i_Dbk1e1TGpCOJxZ3Ky0QGR78SZOiqQ/edit?resourcekey=&gid=1527028611#gid=1527028611",
     "screenshots": [
@@ -26329,12 +26329,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-067-1.webp",
-      "assets/comics/case-067-2.webp",
-      "assets/comics/case-067-3.webp",
-      "assets/comics/case-067-4.webp",
-      "assets/comics/case-067-5.webp",
-      "assets/comics/case-067-6.webp"
+      "assets/comics/case-065-1.webp",
+      "assets/comics/case-065-2.webp",
+      "assets/comics/case-065-3.webp",
+      "assets/comics/case-065-4.webp",
+      "assets/comics/case-065-5.webp",
+      "assets/comics/case-065-6.webp"
     ],
     "comic_sizes": [
       [
@@ -26364,8 +26364,8 @@
     ]
   },
   {
-    "id": "case-068",
-    "number": 68,
+    "id": "case-066",
+    "number": 66,
     "updated": "2026.11",
     "url": "https://oem-schedule.vercel.app",
     "video": [],
@@ -26806,12 +26806,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-068-1.webp",
-      "assets/comics/case-068-2.webp",
-      "assets/comics/case-068-3.webp",
-      "assets/comics/case-068-4.webp",
-      "assets/comics/case-068-5.webp",
-      "assets/comics/case-068-6.webp"
+      "assets/comics/case-066-1.webp",
+      "assets/comics/case-066-2.webp",
+      "assets/comics/case-066-3.webp",
+      "assets/comics/case-066-4.webp",
+      "assets/comics/case-066-5.webp",
+      "assets/comics/case-066-6.webp"
     ],
     "comic_sizes": [
       [
@@ -26841,8 +26841,8 @@
     ]
   },
   {
-    "id": "case-069",
-    "number": 69,
+    "id": "case-067",
+    "number": 67,
     "updated": "2026.11",
     "url": "https://thc-insight.vercel.app",
     "video": [],
@@ -27362,12 +27362,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-069-1.webp",
-      "assets/comics/case-069-2.webp",
-      "assets/comics/case-069-3.webp",
-      "assets/comics/case-069-4.webp",
-      "assets/comics/case-069-5.webp",
-      "assets/comics/case-069-6.webp"
+      "assets/comics/case-067-1.webp",
+      "assets/comics/case-067-2.webp",
+      "assets/comics/case-067-3.webp",
+      "assets/comics/case-067-4.webp",
+      "assets/comics/case-067-5.webp",
+      "assets/comics/case-067-6.webp"
     ],
     "comic_sizes": [
       [
@@ -27397,8 +27397,8 @@
     ]
   },
   {
-    "id": "case-070",
-    "number": 70,
+    "id": "case-068",
+    "number": 68,
     "updated": "2026.11",
     "url": "",
     "video": [],
@@ -27777,12 +27777,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-070-1.webp",
-      "assets/comics/case-070-2.webp",
-      "assets/comics/case-070-3.webp",
-      "assets/comics/case-070-4.webp",
-      "assets/comics/case-070-5.webp",
-      "assets/comics/case-070-6.webp"
+      "assets/comics/case-068-1.webp",
+      "assets/comics/case-068-2.webp",
+      "assets/comics/case-068-3.webp",
+      "assets/comics/case-068-4.webp",
+      "assets/comics/case-068-5.webp",
+      "assets/comics/case-068-6.webp"
     ],
     "comic_sizes": [
       [
@@ -27812,8 +27812,8 @@
     ]
   },
   {
-    "id": "case-071",
-    "number": 71,
+    "id": "case-069",
+    "number": 69,
     "updated": "2026.11",
     "url": "",
     "video": [],
@@ -28292,12 +28292,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-071-1.webp",
-      "assets/comics/case-071-2.webp",
-      "assets/comics/case-071-3.webp",
-      "assets/comics/case-071-4.webp",
-      "assets/comics/case-071-5.webp",
-      "assets/comics/case-071-6.webp"
+      "assets/comics/case-069-1.webp",
+      "assets/comics/case-069-2.webp",
+      "assets/comics/case-069-3.webp",
+      "assets/comics/case-069-4.webp",
+      "assets/comics/case-069-5.webp",
+      "assets/comics/case-069-6.webp"
     ],
     "comic_sizes": [
       [
@@ -28327,10 +28327,10 @@
     ]
   },
   {
-    "id": "case-072",
-    "number": 72,
+    "id": "case-070",
+    "number": 70,
     "updated": "2026.11",
-    "url": "https://sites.google.com/view/gvgas/full-page-embed",
+    "url": "https://sites.google.com/view/gvtest20261201/full-page-embed",
     "video": [],
     "screenshots": [
       "assets/gv-calculator-cover.jpg"
@@ -28659,12 +28659,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-072-1.webp",
-      "assets/comics/case-072-2.webp",
-      "assets/comics/case-072-3.webp",
-      "assets/comics/case-072-4.webp",
-      "assets/comics/case-072-5.webp",
-      "assets/comics/case-072-6.webp"
+      "assets/comics/case-070-1.webp",
+      "assets/comics/case-070-2.webp",
+      "assets/comics/case-070-3.webp",
+      "assets/comics/case-070-4.webp",
+      "assets/comics/case-070-5.webp",
+      "assets/comics/case-070-6.webp"
     ],
     "comic_sizes": [
       [
@@ -28694,8 +28694,8 @@
     ]
   },
   {
-    "id": "case-073",
-    "number": 73,
+    "id": "case-071",
+    "number": 71,
     "updated": "2026.11",
     "url": "https://script.google.com/macros/s/AKfycbzbNUMLfluzCzii0Z8gRUEAM85AmK0sUf6oj-j16Yih1Yk1ehWlYwRaGAp96lK3kbl6qQ/exec",
     "video": [],
@@ -29105,12 +29105,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-073-1.webp",
-      "assets/comics/case-073-2.webp",
-      "assets/comics/case-073-3.webp",
-      "assets/comics/case-073-4.webp",
-      "assets/comics/case-073-5.webp",
-      "assets/comics/case-073-6.webp"
+      "assets/comics/case-071-1.webp",
+      "assets/comics/case-071-2.webp",
+      "assets/comics/case-071-3.webp",
+      "assets/comics/case-071-4.webp",
+      "assets/comics/case-071-5.webp",
+      "assets/comics/case-071-6.webp"
     ],
     "comic_sizes": [
       [
@@ -29140,8 +29140,8 @@
     ]
   },
   {
-    "id": "case-074",
-    "number": 74,
+    "id": "case-072",
+    "number": 72,
     "updated": "2026.11",
     "url": "",
     "video": [],
@@ -29475,12 +29475,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-074-1.webp",
-      "assets/comics/case-074-2.webp",
-      "assets/comics/case-074-3.webp",
-      "assets/comics/case-074-4.webp",
-      "assets/comics/case-074-5.webp",
-      "assets/comics/case-074-6.webp"
+      "assets/comics/case-072-1.webp",
+      "assets/comics/case-072-2.webp",
+      "assets/comics/case-072-3.webp",
+      "assets/comics/case-072-4.webp",
+      "assets/comics/case-072-5.webp",
+      "assets/comics/case-072-6.webp"
     ],
     "comic_sizes": [
       [
@@ -29510,8 +29510,8 @@
     ]
   },
   {
-    "id": "case-075",
-    "number": 75,
+    "id": "case-073",
+    "number": 73,
     "updated": "2026.11",
     "url": "",
     "video": [],
@@ -29845,12 +29845,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-075-1.webp",
-      "assets/comics/case-075-2.webp",
-      "assets/comics/case-075-3.webp",
-      "assets/comics/case-075-4.webp",
-      "assets/comics/case-075-5.webp",
-      "assets/comics/case-075-6.webp"
+      "assets/comics/case-073-1.webp",
+      "assets/comics/case-073-2.webp",
+      "assets/comics/case-073-3.webp",
+      "assets/comics/case-073-4.webp",
+      "assets/comics/case-073-5.webp",
+      "assets/comics/case-073-6.webp"
     ],
     "comic_sizes": [
       [
@@ -29880,8 +29880,8 @@
     ]
   },
   {
-    "id": "case-076",
-    "number": 76,
+    "id": "case-074",
+    "number": 74,
     "updated": "2026.12",
     "url": "https://aiweb01.honchuan.com.tw/tsm/",
     "video": [],
@@ -30353,12 +30353,12 @@
       }
     },
     "comic": [
-      "assets/comics/case-076-1.webp",
-      "assets/comics/case-076-2.webp",
-      "assets/comics/case-076-3.webp",
-      "assets/comics/case-076-4.webp",
-      "assets/comics/case-076-5.webp",
-      "assets/comics/case-076-6.webp"
+      "assets/comics/case-074-1.webp",
+      "assets/comics/case-074-2.webp",
+      "assets/comics/case-074-3.webp",
+      "assets/comics/case-074-4.webp",
+      "assets/comics/case-074-5.webp",
+      "assets/comics/case-074-6.webp"
     ],
     "comic_sizes": [
       [
@@ -30388,8 +30388,8 @@
     ]
   },
   {
-    "id": "case-077",
-    "number": 77,
+    "id": "case-075",
+    "number": 75,
     "updated": "2026.12",
     "video": [],
     "url": "",
@@ -30858,12 +30858,12 @@
       "assets/migrant-worker-fee-check-cover.jpg"
     ],
     "comic": [
-      "assets/comics/case-077-1.webp",
-      "assets/comics/case-077-2.webp",
-      "assets/comics/case-077-3.webp",
-      "assets/comics/case-077-4.webp",
-      "assets/comics/case-077-5.webp",
-      "assets/comics/case-077-6.webp"
+      "assets/comics/case-075-1.webp",
+      "assets/comics/case-075-2.webp",
+      "assets/comics/case-075-3.webp",
+      "assets/comics/case-075-4.webp",
+      "assets/comics/case-075-5.webp",
+      "assets/comics/case-075-6.webp"
     ],
     "comic_sizes": [
       [
@@ -30893,8 +30893,8 @@
     ]
   },
   {
-    "id": "case-078",
-    "number": 78,
+    "id": "case-076",
+    "number": 76,
     "updated": "2026.12",
     "video": [],
     "url": "https://honchuan-tender-demo.vercel.app",
@@ -31342,12 +31342,12 @@
       "assets/honchuan-tender-cover.jpg"
     ],
     "comic": [
-      "assets/comics/case-078-1.webp",
-      "assets/comics/case-078-2.webp",
-      "assets/comics/case-078-3.webp",
-      "assets/comics/case-078-4.webp",
-      "assets/comics/case-078-5.webp",
-      "assets/comics/case-078-6.webp"
+      "assets/comics/case-076-1.webp",
+      "assets/comics/case-076-2.webp",
+      "assets/comics/case-076-3.webp",
+      "assets/comics/case-076-4.webp",
+      "assets/comics/case-076-5.webp",
+      "assets/comics/case-076-6.webp"
     ],
     "comic_sizes": [
       [
@@ -31377,8 +31377,8 @@
     ]
   },
   {
-    "id": "case-079",
-    "number": 79,
+    "id": "case-077",
+    "number": 77,
     "updated": "2026.12",
     "video": [],
     "url": "https://aiweb01.honchuan.com.tw/group-production-equipment/",
@@ -31878,12 +31878,12 @@
       "assets/group-equipment-platform-01.jpg"
     ],
     "comic": [
-      "assets/comics/case-079-1.webp",
-      "assets/comics/case-079-2.webp",
-      "assets/comics/case-079-3.webp",
-      "assets/comics/case-079-4.webp",
-      "assets/comics/case-079-5.webp",
-      "assets/comics/case-079-6.webp"
+      "assets/comics/case-077-1.webp",
+      "assets/comics/case-077-2.webp",
+      "assets/comics/case-077-3.webp",
+      "assets/comics/case-077-4.webp",
+      "assets/comics/case-077-5.webp",
+      "assets/comics/case-077-6.webp"
     ],
     "comic_sizes": [
       [
@@ -31913,8 +31913,8 @@
     ]
   },
   {
-    "id": "case-080",
-    "number": 80,
+    "id": "case-078",
+    "number": 78,
     "updated": "2026.12",
     "video": [],
     "url": "https://hitachi-chiller-control.vercel.app/",
@@ -32290,12 +32290,12 @@
       "assets/hitachi-chiller-control-cover.jpg"
     ],
     "comic": [
-      "assets/comics/case-080-1.webp",
-      "assets/comics/case-080-2.webp",
-      "assets/comics/case-080-3.webp",
-      "assets/comics/case-080-4.webp",
-      "assets/comics/case-080-5.webp",
-      "assets/comics/case-080-6.webp"
+      "assets/comics/case-078-1.webp",
+      "assets/comics/case-078-2.webp",
+      "assets/comics/case-078-3.webp",
+      "assets/comics/case-078-4.webp",
+      "assets/comics/case-078-5.webp",
+      "assets/comics/case-078-6.webp"
     ],
     "comic_sizes": [
       [
@@ -32325,8 +32325,8 @@
     ]
   },
   {
-    "id": "case-081",
-    "number": 81,
+    "id": "case-079",
+    "number": 79,
     "updated": "2026.12",
     "video": [],
     "url": "",
@@ -32729,12 +32729,12 @@
       "assets/aseptic-pipe-guide-06.jpg"
     ],
     "comic": [
-      "assets/comics/case-081-1.webp",
-      "assets/comics/case-081-2.webp",
-      "assets/comics/case-081-3.webp",
-      "assets/comics/case-081-4.webp",
-      "assets/comics/case-081-5.webp",
-      "assets/comics/case-081-6.webp"
+      "assets/comics/case-079-1.webp",
+      "assets/comics/case-079-2.webp",
+      "assets/comics/case-079-3.webp",
+      "assets/comics/case-079-4.webp",
+      "assets/comics/case-079-5.webp",
+      "assets/comics/case-079-6.webp"
     ],
     "comic_sizes": [
       [

@@ -1,4 +1,4 @@
-# case-038 THC LINE Insight：LINE 群組訊息 AI 分析平台：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-038 集團產品搜尋平台（Group Product Finder）：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a factory control room and a sales office split in two halves, both people looking at phones full of overlapping chat bubbles. Xiao Li scrolls through an endless chat on his phone looking for an earlier report about a machine breakdown, while Lao Chen at a desk with a stack of paper and a laptop spreadsheet tries to count how many times it happened. Small Thai-style and English speech-bubble icons mix in a corner (no readable text). Ping-zai is not in this panel. Mood: reports are buried in chat history, hard to search and count.
+Scene: a customer's lobby meeting area. Xiao Li, dressed as a salesperson, sits across from a customer (clearly a different person, a middle-aged man in a dark suit and glasses) holding a sample bottle. Xiao Li flips through a thick folder of scattered catalogs and a phone full of forms, unable to find a similar product, with a small sweat drop. Ping-zai is not in this panel. Mood: product info scattered across catalogs and personal memory, an awkward pause in front of the customer.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a factory floor corner: an operator (clearly different person, a man in a light blue work shirt and a cap) reports a machine problem on his phone in a group chat just like always. A small friendly robot-like account icon (a plain chat-bubble with a sparkle, not a character) joins the group on the phone. Xiao Li smiles. Ping-zai stands on a workbench pointing at the phone. Mood: nobody changes their habit, the account just listens in.
+Scene: a corridor outside the meeting room: Xiao Li on the phone-call-like gesture with Lao Chen, who points at a tablet showing a search bar icon and a grid of product thumbnails. Ping-zai stands on a nearby table, pointing at the tablet as if guiding. Mood: one entrance to search all group products.
 No text, letters, numbers or logos anywhere.
 
-## 第 3 格：AI 萃取
+## 第 3 格：搜尋
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a diagram-like illustration in a server and desk setting: chat bubbles float into a funnel; an AI icon (a sparkle brain-like chip) turns them into neat cards of different shapes: a warning triangle card for an event, a box card for a production batch, a project flag card. Xiao Li watches on a laptop. Ping-zai sits near the funnel holding a sorting tray. Mood: messy talk becomes structured records. No readable text.
+Scene: a tablet in Xiao Li's hands showing a clean category grid at the top, a search field with a magnifier, filter chips with small icons for size, origin and neck type, and a result list of product cards with bottle thumbnails (bottles, caps, containers drawn generically, no logos). The customer looks at the tablet with interest. Ping-zai stands on the table next to the tablet, pointing at a card. Mood: quick, mobile-friendly search by category and specification. No text.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：儀表板
+## 第 4 格：工廠關聯
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a big wall dashboard showing a bar chart of equipment breakdown ranking, a Pareto chart with a curve, a timeline strip with colored segments, and a translated message card with a language-swap icon from a foreign language to Chinese. Lao Chen taps a card that opens the original chat bubble beside it. Xiao Li gives a thumbs-up. Ping-zai stands on the table pointing at the chart. Mood: from scrolling chat to looking at a dashboard, traceable to original messages. No numbers.
+Scene: a close view of a product detail card on the tablet: a bottle illustration with a spec list of grey bars, and two separate factory sections: one with a solid green check mark and a factory icon (confirmed supply), another with a dashed outline and a wrench-and-gear icon (production capability only). Xiao Li points to the difference. Ping-zai sits at the edge holding a small magnifying glass. Mood: two kinds of factory links are clearly separated.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: an admin desk: Lao Chen reviews a review queue on a laptop where a few cards have an amber low-confidence badge and an edit pencil icon; he corrects one card. A lock icon with a group icon shows access by category, and a calendar with a dashed line before a start point shows that older messages before joining are not included. Ping-zai sits on the desk holding a small magnifying glass. Xiao Li watches. Mood: AI results with low confidence get human review, short vague reports can be misjudged, permissions are controlled.
+Scene: Xiao Li and Lao Chen at a desk: Xiao Li holds a phone call-like gesture to a factory contact while Lao Chen points at the dashed-outline factory marker on the tablet with a raised hand like a stop sign. A small padlock and an intranet cloud icon show access limited to company network. A half-empty product shelf icon suggests missing items in the database do not mean the group cannot make them. Ping-zai sits on the desk holding a checklist. Mood: confirm supply before promising the customer.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright office: several people from different units (Xiao Li, Lao Chen, and two colleagues, clearly different people: a woman in a green plant uniform and a man in a white shirt with a tie) each hold phones in a group chat as usual, while a dashboard on the wall shows accumulated colored charts. A daily summary notification icon pops on Lao Chen's phone. Ping-zai stands on the table holding a small flag. Mood: keep the same habit, data accumulates automatically. No numbers.
+Scene: a bright sales office: a maintainer (clearly different person, a woman in a navy cardigan) updates product data on a desktop with an edit pencil icon and a small log book icon next to it, while Xiao Li heads out with a tablet toward the customer with a confident smile. Lao Chen watches with a nod. Ping-zai stands on the desk holding a small flag. Mood: online on the intranet, maintained in a controlled way. No numbers.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 設備異常、生產批次和專案進度都在 LINE 群組裡回報，訊息一多就被洗掉，想統計只能往回翻。 |
-| 2 | 現場照舊在 LINE 群組回報，只要讓官方帳號加入群組，自動收下每一則訊息。 |
-| 3 | AI 依群組類型，把口語回報整理成異常事件、生產批次、專案進度等結構化資料。 |
-| 4 | 管理者改看儀表板，能看到排行、趨勢和時間軸；泰文、英文訊息也自動翻成中文，還能回看原始對話。 |
-| 5 | AI 沒把握的判斷會進入人工審核，回報太簡略也可能判錯；加入前的舊訊息不會被分析。 |
-| 6 | 同仁照原本方式回報，資料自動累積成可查詢的紀錄，管理者每天也會收到摘要推播。 |
+| 1 | 業務在客戶面前要找相近的產品，資料卻散在各種型錄和表單，一時查不到。 |
+| 2 | 想法是建一個集團內部的產品搜尋平台，用單一入口查所有產品。 |
+| 3 | 依分類、名稱、規格和產地搜尋，手機或平板上就能快速查到產品和詳細資料。 |
+| 4 | 產品頁把「已確認供應的工廠」和「只具備生產能力的工廠」分開標示，避免混淆。 |
+| 5 | 具備生產能力不等於已確認可供應，對客戶承諾前仍要確認；沒查到的產品也不代表做不到。 |
+| 6 | 平台已在內網上線，有登入帳號、分層權限和異動紀錄，業務查詢和資料維護都更有依據。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個平台**運作時有用 AI**（Claude 依模板萃取、翻譯、摘要），所以 caption 可以寫「AI」。
-- 限制：AI 判斷可能出錯、低信心要人工審核、只分析官方帳號加入後的訊息、群組訊息屬敏感資訊要控權限，第 5 格刻意畫出，不要畫成 AI 全自動且永遠正確。
-- LINE 群組畫面只用抽象聊天泡泡，不要出現可讀文字、真實姓名、機台編號或實際數字；不要畫出 LINE 的商標。
-- 官方帳號只用泡泡加星星的圖示表示，不要畫成另一個吉祥物，以免和瓶仔混淆。
+- 這個平台**運作時沒有用 AI**（AI 只協助開發程式、測試與 CI/CD 分析），所以 caption 不寫「AI」。
+- 限制是只限公司內網與授權帳號、「具備生產能力」不等於「已確認可供應」、搜尋結果取決於主檔完整度，第 4、5 格刻意畫出。
+- 產品用一般瓶罐示意，不要出現真實客戶名、品牌商標、產品編號或工廠名；畫面全用色塊與圖示。
+- 不要畫成對外公開的型錄網站；請保留內網與登入權限的暗示。
 - 案例若已有封面圖或截圖，漫畫放在「執行成果、產生價值」後面，不取代它們。

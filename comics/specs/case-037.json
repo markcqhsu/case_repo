@@ -1,45 +1,45 @@
 {
   "number": 37,
   "id": "case-037",
-  "title": "東南亞 SO/DN/WO 營運資料分析平台（SEA SODNWO）",
-  "ai_in_operation": false,
+  "title": "工作待辦事項及會議通知 (LINE BOT)",
+  "ai_in_operation": true,
   "panels": [
     {
       "role": "痛點",
-      "scene": "a regional headquarters office with a world-map wall and flag pins in several places. Xiao Li sits at a desk surrounded by many spreadsheet printouts and open spreadsheet windows from different subsidiaries, with coin icons of different shapes floating around to suggest different currencies. He looks overwhelmed while merging them by hand. Lao Chen stands by the map with a worried look. Ping-zai is not in this panel. Mood: scattered exports, mixed currencies, duplicates and nobody can trace a number back.",
-      "caption": "各國子公司的接單、出貨、報工資料都要各自匯出 Excel 再人工彙整，幣別不同、也容易重複計算。"
+      "scene": "a quality assurance office in a bottle and cap factory. Lao Chen stands in the middle of the room with a calendar on the wall behind him, trying to remind several people one by one: Xiao Li and two colleagues (clearly different people: a woman in a white lab coat, a man in a grey shirt) look at him with blank faces, one forgetting a sample test. Lao Chen has a sweat drop. A small speech bubble with an exclamation mark only. Ping-zai is not in this panel. Mood: verbal reminders every day, easy to forget or miss.",
+      "caption": "交辦事項、樣品測試和會議通知多靠主管口頭提醒，同仁容易忘記，主管也要天天重複說。"
     },
     {
       "role": "想法",
-      "scene": "same office. Lao Chen points at a laptop where many file icons flow like a funnel into one single web page icon. Xiao Li nods holding a spreadsheet file icon. Ping-zai sits on the desk, watching the funnel with wide eyes. Mood: a spark of an idea, upload everything to one place.",
-      "caption": "想法是讓各單位直接把 ERP 匯出的 Excel 傳到同一個網站，由平台統一整理。"
+      "scene": "same office. Lao Chen writes in a simple spreadsheet on a laptop: only rows with a calendar icon and a short bar. A cloud drive folder icon sits nearby with a small workflow icon. Xiao Li nods. Ping-zai sits on the desk pointing at the spreadsheet. Mood: just fill in the table once, no new system to learn.",
+      "caption": "主管只要在雲端 Excel 填好日期和事項，就算登錄完成，不用學新系統。"
     },
     {
-      "role": "匯入",
-      "scene": "a laptop showing a two-step import flow: first a preview panel with a grid of green check marks and one yellow warning icon, a duplicate-file icon, and a location-pin check; second a big confirm button. A progress bar fills at the bottom. Xiao Li uploads files while a locked gate icon shows that if any file has a problem nothing is written. Ping-zai stands next to the progress bar like a gatekeeper holding a small flag. Mood: validate first, import only when everything passes. No text or numbers.",
-      "caption": "上傳後先預覽驗證，全部通過才確認匯入；只要有一份檔案有問題，整批都不寫入。"
+      "role": "做法",
+      "scene": "a diagram-like scene: a clock icon at early morning on a wall; a workflow machine icon (small connected nodes) reads a spreadsheet from a cloud folder; an AI sparkle chip checks today's rows and writes a neat message card with a calendar icon and a bell. Xiao Li watches from a desk. Ping-zai stands next to the nodes, holding a small bell. Mood: every morning it checks automatically. No readable text.",
+      "caption": "每天固定時間，流程會讀取 Excel，由 AI 判斷今天有沒有要提醒的事項，並整理成易讀的通知。"
     },
     {
-      "role": "儀表板",
-      "scene": "a large dashboard on a wall monitor: KPI cards with small up-arrow badges, trend lines, a donut chart, and a breadcrumb of four nested levels shown as four stacked layers (group, country, company, site). Lao Chen drills down by tapping one layer; Xiao Li holds a tablet. Ping-zai sits on the table pointing at the layers. Mood: clear, drill down from group to a single site. No numbers.",
-      "caption": "儀表板可依集團、國家、公司、據點逐層查看，也能和去年同期比較。"
+      "role": "推播",
+      "scene": "early morning in a factory break room. A colleague (clearly different person, a woman in a white lab coat) holds a phone showing a group chat with a single neat reminder card with a bell and a calendar icon; two other colleagues check their phones too. A small clock on the wall shows early morning. Ping-zai sits on the table next to a coffee cup, pointing at the phone. Mood: a clear reminder arrives in the group. No readable text.",
+      "caption": "上午 08:00 提醒自動推播到各課的 LINE 群組；沒有事項的日子就不打擾，週五還會預告下週重點。"
     },
     {
-      "role": "追溯與限制",
-      "scene": "a close view where Xiao Li clicks one chart bar and a small panel opens showing the original spreadsheet row highlighted, with a version-history icon. Next to it, a calendar icon with a dashed upload arrow and a coin icon with an empty slot for exchange rates that people must maintain. Lao Chen holds a checklist. Ping-zai sits on the desk holding a small magnifying glass. Mood: every number traces back to its source row, but data depends on regular uploads and maintained exchange rates.",
-      "caption": "每個數字都能追溯到原始 Excel 的那一列；但資料靠定期上傳，匯率也要自己維護。"
+      "role": "核對與限制",
+      "scene": "Lao Chen at a laptop checks a spreadsheet with a few cells outlined in red and a warning triangle; beside it a quota gauge icon is nearly full with a message-count icon, and a cloud with a broken link icon suggests a service could be down. Xiao Li holds a checklist. Ping-zai sits on the desk, holding a small wrench. Mood: depends on correct filling, fixed format, push limits and service uptime.",
+      "caption": "提醒內容取決於 Excel 填得對不對，推播也有月用量上限，任一服務異常當天就可能沒推播。"
     },
     {
       "role": "成果",
-      "scene": "a bright regional meeting room: Lao Chen, Xiao Li and two colleagues (clearly different people: a woman in a red blazer, a man in a batik-style shirt) review a big dashboard with colored bars and trend lines, with small flag pins on the wall map in six places. Ping-zai stands on the table holding a small flag. Mood: one trusted source for regional operations, calm and satisfied. No numbers.",
-      "caption": "平台已上線，涵蓋東南亞各國與多個據點，總部能看到一致且可追溯的營運資料。"
+      "scene": "a bright office with three department groups represented as three small desks with different colored flags (bottle section, cap section, trade section) all with phones showing a reminder card. Lao Chen relaxes with a cup of tea and Xiao Li gives a thumbs-up. Ping-zai stands on a desk holding a small flag. Mood: fewer forgotten tasks, calmer manager, spread to several sections. No numbers.",
+      "caption": "已推廣到瓶品、蓋品、自貿三個課，主管不用天天重複提醒，漏辦的情況明顯減少。"
     }
   ],
   "notes": [
-    "這個平台運作時**沒有用 AI**：「本期重點」刻意用規則產生，AI 只用在開發（Claude Code），所以 caption 不寫「AI」。",
-    "限制：資料靠人工從 ERP 匯出再上傳、尚未直接串接；匯率由使用者維護，第 5 格刻意畫出，不要畫成自動連 ERP。",
-    "漫畫不要出現真實國名、公司名、金額或數字，旗子與地圖只用抽象色塊；不同幣別用抽象硬幣圖示。",
-    "儀表板的四層導覽請畫成抽象的堆疊層級，不要讓 ChatGPT 畫出可讀的文字。",
+    "這個流程**運作時有用 AI**（Gemini 判斷當天是否有事項並整理訊息），所以 caption 可以寫「AI」。",
+    "限制：靠 Excel 欄位格式正確、LINE 官方帳號免費方案有每月推播上限、依賴 n8n 與雲端服務，第 5 格刻意畫出，不要畫成永遠不出錯。",
+    "每月約 15 則推播是案例數字，caption 不放具體數字；LINE 畫面只畫抽象的通知卡片，不要出現可讀文字或 LINE 商標。",
+    "工作流程平台只用節點連線圖示表示，不要讓 ChatGPT 畫出真實軟體的商標。",
     "案例若已有封面圖或截圖，漫畫放在「執行成果、產生價值」後面，不取代它們。"
   ]
 }

@@ -1,4 +1,4 @@
-# case-013 訂單拆分工作台：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-013 訂單與財務智慧分析平台（THC Report）：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: an order processing office. Xiao Li sits at a desk covered with a thick stack of printed order pages in mixed colors, flipping through them one by one with a pen in hand, a sticky note pile at the side, looking tired. Several small piles on the desk are marked with only colored sticky tabs. In the background Lao Chen walks by looking at a clock icon on the wall with concern. Ping-zai is not in this panel. Mood: slow page-by-page sorting, easy to make mistakes.
+Scene: a group headquarters office. Xiao Li is surrounded by paper order sheets, folders and spreadsheet printouts in many colors and several envelopes marked by different colored coin icons, trying to combine them. A few sales staff, clearly different people in plain shirts, bring more reports. Lao Chen waits with an impatient look at a clock icon. Ping-zai is not in this panel. Mood: scattered reports, different currencies and formats, slow to combine.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a desk with a computer. Xiao Li drags a single PDF file icon into an upload area shown as a dashed box with a folder icon. Ping-zai stands on the desk next to the monitor, welcoming like a guide. Lao Chen leans in with curiosity. A small sketch beside the monitor shows only the top strip of a page highlighted in a color band. Mood: a spark of an idea, only read the header strip of each page.
+Scene: a desk with a scanner and a laptop. Xiao Li feeds a paper order into a scanner while a PDF icon and an Excel icon appear on the monitor, both flowing into one funnel icon. Ping-zai stands on the desk watching the funnel like a guide. Lao Chen leans in with curiosity. Mood: a spark of an idea, bring all sources into one platform.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a monitor showing a grid of page thumbnails grouped into several colored folders, each group having a small progress dot icon in green or yellow, with only grey bars for names. Xiao Li watches while the pages get grouped by themselves. Ping-zai sits on the desk, pointing at one of the yellow dots. Lao Chen nods. Mood: pages being sorted automatically, some need a second look.
+Scene: a monitor showing an order upload result: a scanned order thumbnail on the left with colored highlight boxes, and extracted fields in a list of grey bars on the right, one pair marked with a small duplicate warning icon. Xiao Li compares the thumbnail and the fields carefully. Ping-zai sits beside the monitor holding a small magnifying glass prop. Mood: recognized, but check suspected duplicates.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：核對
+## 第 4 格：做法（續）
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a monitor showing one company group opened, with thumbnails and a small edit pen icon next to the company field and a green approve checkmark button. Xiao Li carefully compares a thumbnail with the original paper order in his hand, then corrects one group by moving a page. Ping-zai stands on the desk holding a small magnifying glass prop. Lao Chen watches the correction closely. Mood: careful, the person stays in charge.
+Scene: a dashboard on a large monitor with a bubble chart in several greens, a ranked bar list, a regional split drawn as simple colored blocks, and a currency exchange icon with a small settings gear. Xiao Li adjusts the gear setting while Lao Chen watches the charts. Ping-zai stands on the desk pointing at the biggest bubble. Mood: many angles from one dataset, exchange rate set by an administrator.
 No text, letters, numbers or logos anywhere.
 
-## 第 5 格：限制
+## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a desk with two stacks of order pages: one stack in neat standard layout, another in unusual layout set aside with a question mark icon sticker. The monitor behind shows a group with a yellow warning dot. Xiao Li picks up the unusual page and examines it with a puzzled look. Ping-zai sits beside the stack with a small tick-shaped sign. Lao Chen points at the standard stack with a reminding gesture. Mood: works best on standard formats, still needs people.
+Scene: a meeting table with a laptop showing a chart where a few bars are patterned as incomplete with a small note icon, and a finance staff member, clearly a different person with glasses, checks a printed order against the screen. Ping-zai sits on the table beside a small hand icon showing that someone must set the exchange rate manually. Xiao Li and Lao Chen discuss. Mood: careful, some data still incomplete, humans confirm.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: an office where Xiao Li clicks a download button on the monitor, which shows a ZIP-like folder icon and several separate document icons, each marked by only grey bars. Several customer-specific folders on the desk look neat. Lao Chen smiles and gives a thumbs up. Ping-zai stands on the desk cheering with raised arms. Mood: tidy, relieved, work made easier.
+Scene: a conference room where managers in business wear, clearly different people, look at a wall display of the dashboard in green tones, one pointing at a bubble in the chart. Xiao Li presents, Lao Chen smiles. Ping-zai stands on the table cheering with raised arms. Mood: shared view, core customers visible, confident discussion.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 一份 PDF 混了好幾家客戶的訂單，只能逐頁翻、逐頁比對公司名稱再手動分開。 |
-| 2 | 把 PDF 上傳後，只擷取每頁頁首的公司名稱區域去辨識，不送整份文件。 |
-| 3 | 系統用 OCR 辨識頁首，把同一家公司的頁面自動分組，並顯示縮圖與信心狀態。 |
-| 4 | 使用者逐家確認或修正辨識結果，每家公司都要核可才能匯出。 |
-| 5 | 訂單格式要符合特定版型才容易辨識準確，辨識結果仍要人工確認，不是全自動。 |
-| 6 | 確認完成後可單獨下載各公司 PDF，或一次下載 ZIP，整理混合訂單輕鬆多了。 |
+| 1 | 訂單與財務資料散在各業務單位，格式、幣別都不同，管理層要彙整很費工。 |
+| 2 | 把紙本、PDF 訂單與 SAP 匯出的 Excel、財報檔，都匯入同一個平台。 |
+| 3 | OCR 辨識訂單內容並建立結構化資料，疑似重複的訂單會標示出來讓人確認。 |
+| 4 | 集團總覽、區域與客戶分析一次看，金額依公司匯率設定換算後再加總。 |
+| 5 | 部分成本還沒登入時毛利率會排除並提示，匯率要手動維護，OCR 結果也要人工確認。 |
+| 6 | 管理層可即時看到集團與各單位的銷售與毛利表現，也能找出核心客戶。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個工具用 Google Cloud Vision OCR 辨識頁首公司名稱，運作時有用 AI 類技術，所以 ai_in_operation 設為 true。
-- 案例強調只送頁首區域、不上傳完整 PDF，敏感訂單不需整份上傳，這點第 2 格有畫出，但不要畫出雲端大量資料流。
-- 案例狀態是開發中，且需特定格式與人工確認，第 4、5 格刻意畫出人工核對與格式限制。
-- 訂單上不要出現真實公司名稱、金額，只用色條與色標籤，ChatGPT 容易畫出亂碼文字，請提醒避免。
-- 案例未提供量化數字，不要畫出節省時間的數值。
+- 這個平台的訂單辨識有用 OCR／AI，開發也用了 Claude Code，ai_in_operation 設為 true。
+- 案例的限制很重要：成本未登入會排除毛利、匯率手動維護、OCR 需人工確認、僅限帳號權限內使用，第 5 格已呈現，不要畫成全自動。
+- 案例有列出訂單筆數、客戶數等數字，漫畫與說明刻意不放具體數字。
+- 畫面一律用色塊、泡泡與灰色色條，不要出現客戶名、金額或網址。
+- 案例若已有封面圖或截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。

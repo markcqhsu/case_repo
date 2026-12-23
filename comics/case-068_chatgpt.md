@@ -1,4 +1,4 @@
-# case-068 OEM 客戶生產排程與棧板分配系統：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-068 標籤廢料單位換算系統：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a sales office of a beverage contract manufacturer. A salesperson (clearly a different person, a woman with short black hair in a light-blue shirt) is surrounded by emails and printed production schedules with colored bars, a phone to her ear and a laptop with a spreadsheet open; sheets with crossed-out marks lie around. Xiao Li, in a teal work uniform and white safety helmet, passes her another sheet from the planning department. Ping-zai is not in this panel. Mood: back-and-forth emails and calls to confirm pallet-sheet allocations, easy to use an old version.
+Scene: a label slitting production area with a slitting machine and rolls of film. Xiao Li, in a teal work uniform and white safety helmet, sits at a small table with a calculator and a waste report form, tapping buttons with a frown, a scrap box and a roll of cut-off film beside him. A warehouse assistant (clearly a different person, in a navy polo) checks his work with a pencil and looks tired near a wall clock hinting at overtime. Ping-zai is not in this panel. Mood: slow hand calculation of kilograms, pieces and meters, easy to make mistakes.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a small meeting room. Lao Chen, grey hair, round glasses, dark blue jacket, points at a laptop showing a web page with three role icons (an administrator, a salesperson, a customer) connected by arrows in a loop. Xiao Li and the salesperson in a light-blue shirt watch. Ping-zai stands on the table next to the laptop, pointing at the loop. Mood: move the whole process online, each role sees only what it should.
+Scene: near the machine. Lao Chen, grey hair, round glasses, dark blue jacket, holds up a printed QR-style square and sticks it onto the machine's side panel, while Xiao Li watches with a spark of interest. A small spreadsheet icon with grey rows floats above, linked to the QR square by a dotted line to suggest one shared data file. Ping-zai stands on the machine's work table pointing at the QR square. Mood: a QR code on every machine, one shared data source.
 No text, letters, numbers or logos anywhere.
 
-## 第 3 格：排程匯入
+## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the salesperson in a light-blue shirt at a laptop: on one side a planning-department spreadsheet icon with rows in several colors (rows from other customers faded grey), an arrow leads to a Gantt-chart view of production lines with colored batch bars and a few grey downtime blocks, and a preview panel with green, yellow and red change marks. Ping-zai sits on the laptop edge, holding a tiny checkmark sign. Mood: upload the schedule, preview the differences before importing.
+Scene: Xiao Li scans the QR square on the machine with a phone; the phone shows a simple converter page with a work-order dropdown icon, three input boxes shown as grey bars with icons (a weight scale, a stack of sheets, a ruler), and one box filled in with a green highlight. Ping-zai sits on the machine table beside the phone, pointing at the filled box. Mood: scan, pick the work order, enter one value.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：客戶分配
+## 第 4 格：結果
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a customer representative (clearly a different person: a man in a beige jacket) at his own laptop, on which each batch row has a pallet-sheet type selector and quantity bars that fill up to a green full bar; a small pallet icon and a counter icon update beside the bar. Xiao Li watches on a side monitor from the other site. Ping-zai stands on the desk beside the customer's laptop pointing at the full green bar. Mood: the customer allocates by himself and sees the totals match instantly.
+Scene: a phone close-up held in Xiao Li's hand: the three value boxes are all filled in green with a small equals-sign icon between them, plus a small conversion-ratio badge under them. He copies the numbers onto a waste report form on a clipboard with a pen. A tiny calculator icon is set aside with a cross over it. Ping-zai stands on the clipboard edge, giving a thumbs-up. Mood: the other two values appear instantly, ready to fill in.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the salesperson in a light-blue shirt reviews the customer's submission on her laptop with a checklist, then a return arrow icon sends one batch back with a small question-mark note icon; beside her a document icon shows a version badge with a small lock for the finalized version. A small page icon of an Excel file with a missing column highlighted in orange reminds that the planning sheet needs a particular code column. Ping-zai sits on the desk holding a tiny stamp. Mood: review, return and version control, formal PDF only after a person confirms.
+Scene: Xiao Li looks at the phone showing an orange warning bar and a work-order icon with a half-empty data card (missing data), then picks up the calculator and the paper method again. In the background Lao Chen and a planning staff member (clearly a different person, a woman with short black hair in a light-blue shirt) edit the spreadsheet icon on a laptop to fix data. A small Wi-Fi icon shows the phone must be on the same network as the server. Ping-zai stands on the table pointing at the warning bar. Mood: when data is missing or odd, report it and calculate by hand.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a bright sales office. The salesperson in a light-blue shirt and the customer representative in a beige jacket shake hands near a laptop displaying a neat formal schedule document icon with a green check; production line icons for three lines appear on a wall board. Lao Chen gives a thumbs-up and Xiao Li stands behind. Ping-zai stands on the desk holding a small flag. Mood: a trial with one customer on three lines is running smoothly; no numbers shown.
+Scene: a bright factory floor with several slitting machines in a row, each with a small QR-style square on its side panel. Xiao Li and the warehouse assistant in a navy polo (clearly different people) smile, with the assistant finishing earlier and closing the report folder. Lao Chen nods near a wall dashboard of simple colored bars that look the same everywhere. Ping-zai stands in the foreground holding a small flag. Mood: officially rolled out, consistent numbers across stations; no numbers shown.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 業務要拿著排程表，用信件和電話跟客戶反覆確認每批的棧板紙分配。 |
-| 2 | 把流程搬上線：業務排程、客戶分配、業務確認、客戶線上確認。 |
-| 3 | 生管的排程 Excel 可直接上傳，系統先預覽差異，業務確認後才寫入。 |
-| 4 | 客戶自己登入分配每批的棧板紙，系統即時算棧板數，確認分配完整。 |
-| 5 | 業務審核可退回修改，定稿後產生正式 PDF；生管 Excel 也要有客戶料號代碼欄。 |
-| 6 | 已由一家代工客戶以三條產線試行，排程、分配到客戶確認整段流程都能在線上完成。 |
+| 1 | 分切後的廢料要手算公斤、片數和公尺才能填報表，慢又容易算錯。 |
+| 2 | 在每台機台貼上換算用 QR Code，數值都取自全廠共用的同一份 BOM。 |
+| 3 | 掃 QR Code、選工單代號，輸入公斤、片數或公尺任一個數值。 |
+| 4 | 系統立刻算出其餘兩個數值和換算率，直接填進廢料報表。 |
+| 5 | 工單不在 BOM 或資料不全時不換算，要通報並改用手算；也需連同一個 Wi-Fi。 |
+| 6 | 2026/11/24 起正式上線，各站別與儀表板的數值都來自同一份 BOM。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個系統運作時沒有用 AI（Claude Code 只用在開發、測試與寫說明），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。
-- 案例狀態是試行中，成果只寫到一家客戶、三條產線；不要畫成全面導入。限制（需客戶料號代碼欄、匯入只適用編排中排程）在第 5 格帶到。
-- 客戶、品牌、產品名稱一律不要出現，排程與 PDF 只用色塊與灰色色條。
-- 案例有 12 次需求變更、161 個自動測試等數字，屬開發過程資訊，漫畫不放。
-- ChatGPT 容易把甘特圖畫成滿滿文字，請提醒只畫彩色橫條。
+- 這個換算工具運作時沒有用 AI（AI 只用在協助寫換算邏輯與驗證公式），所以說明文字不寫「AI」，瓶仔只是導覽吉祥物。
+- 案例限制：只適用單排分切產品與 BL、BF、BFR、BCC 站別，且 BOM 資料不完整的代號不換算、須改手算；第 5 格刻意畫出，不要畫成萬能。
+- 案例沒有量化的工時或加班節省，成果格只寫已上線與數值一致，不放數字。
+- 工單代號、公斤、片數、公尺等數值一律不要畫出，輸入框只用色塊與灰色色條。
+- ChatGPT 容易把分切機畫得不像，請它維持簡單的機台與膜捲示意；案例若已有截圖，漫畫放在成果後面。

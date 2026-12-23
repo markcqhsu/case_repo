@@ -1,4 +1,4 @@
-# case-019 宏全集團 AI 授權需求評估計算機：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-019 宏全國際集團建廠專案資料庫：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a management meeting room. Several department heads, clearly different people in business wear, each hold a request form with a different size of stack, while one points at a big headcount board made of colored blocks. Xiao Li sits with a laptop at the end, looking unsure how to judge them. Lao Chen frowns with arms crossed. Ping-zai is not in this panel. Mood: requests based on headcount or feeling, hard to explain and compare.
+Scene: an office meeting room table covered with stacks of printed change reports, loose inspection photos and printed pages spread everywhere. Xiao Li, a young employee, searches through the piles with a puzzled look while Lao Chen points at two different piles, worried the sheets from two different plants are being mixed up. Only scribbles and grey bars on the papers, no readable writing. Ping-zai is not in this panel. Mood: scattered paperwork, confusion about which plant the data belongs to.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a laptop showing a simple calculator page: a few question cards each with a slider icon and a set of option buttons, and a result card with a meter icon, all with grey bars. Xiao Li smiles at it. Ping-zai stands on the table next to the laptop pointing at the question cards like a guide. Lao Chen leans in with interest. Mood: a spark of an idea, answer a few questions to get a suggestion.
+Scene: Xiao Li at a desk in the office gathers the reports, photos and short video clips into one organized stack and scans them with a document scanner next to a computer. Ping-zai sits on the desk beside the scanner, pointing at a simple folder-tree icon on the monitor that is split into two colored branches, one blue and one orange. Lao Chen stands behind them with his arms crossed, nodding. Mood: a spark of an idea, put everything in one knowledge base while keeping the original evidence.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a close view of a department head, clearly a different person, answering on a laptop, with input boxes for team size and potential users drawn as grey bars, and a small warning icon where the user count would exceed the team total. Ping-zai sits on the desk beside the laptop pointing at the warning icon. Xiao Li looks on. Mood: easy input, mistakes caught.
+Scene: a close view of a laptop showing a login page as abstract icons: a lock icon and two empty input boxes, then a plant-selection page with two big buttons in different colors representing two different plants. Xiao Li taps one button. Ping-zai stands on the desk next to the laptop, holding up a small key prop with a proud expression. Lao Chen watches from the side. Mood: only logged-in people get in, and each plant is kept separate.
 No text, letters, numbers or logos anywhere.
 
-## 第 4 格：做法（續）
+## 第 4 格：功能亮點
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: the laptop shows a result area with a gauge, a seat count icon and a bundle of key icons for license groups, and a rule panel opened with weights drawn as bars of different lengths. Xiao Li clicks a copy icon. Ping-zai stands on the desk holding a small tape measure prop. Lao Chen nods. Mood: transparent rules, result updates instantly.
+Scene: a large monitor shows a ledger-like table made of colored category tabs, grey bars and a small bar chart of amounts (no numbers), next to a photo viewer window with a big photo, small thumbnails below and left and right arrow icons. Xiao Li browses with the arrows on the keyboard while a new colleague, clearly a different person with short black hair and a light blue shirt, leans in to learn why changes were made. Ping-zai stands on the desk pointing at a design-guideline card with a lightbulb icon. Mood: easy searching, new people understand quickly.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a meeting table where Lao Chen and a budget officer, clearly a different person with a calculator and a folder, discuss the printed result together with icons of a money bag, a policy book and a shield. Xiao Li listens. Ping-zai sits on the table pointing at the three icons. Mood: the result is a reference, budget and policy still apply.
+Scene: Lao Chen and Xiao Li stand together at a desk comparing the website on a laptop against a thick approved report binder and a printed latest site-record sheet, each item marked with a small check icon or a small refresh icon. A small padlock icon floats beside a folder of photos to show that sensitive files are handled carefully. Ping-zai holds a small magnifying glass over the binder. Mood: careful verification, the website needs regular updating and the approved report is the final authority.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a meeting room where a department head, a different person, shows the copied summary on a tablet to the management reviewers, and a comparison board of several units uses colored bars. Xiao Li and Lao Chen nod. Ping-zai stands on the table cheering with raised arms. Mood: clear basis, easy to compare, fair allocation.
+Scene: a bright office where Xiao Li, Lao Chen and a sales colleague (a clearly different person in a gray blazer with a lanyard) gather around a wall display showing the plant database with tabs, a photo gallery and a small bar chart (no numbers). The sales colleague points at the screen while explaining to a visiting client, clearly a different person in a beige suit. Ping-zai stands on the table holding a small flag. Mood: confident cross-department explanation, the site is live and in use.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 工具授權常依部門人數或主觀感覺申請，缺少一致標準，也很難說明理由。 |
-| 2 | 用簡單問答，把工作頻率、節省時間、適用程度等需求轉成可說明的授權建議。 |
-| 3 | 填單位人數和潛在使用人數，再回答工作需求與使用模式，輸入不合理時會提醒。 |
-| 4 | 選項一改，需求指數、使用人數與授權組數立即更新，計算規則也公開。 |
-| 5 | 計算結果只是配置參考，還要搭配預算、政策與資安規範，填答也要以多數實際使用者為準。 |
-| 6 | 申請單位有了一致的依據，管理單位也能用同一標準比較各單位需求。 |
+| 1 | 建廠追加減報告、驗收文字和現場照片散落各處，不同廠區的資料還容易混在一起。 |
+| 2 | 把報告、照片與影片集中整理成一個資料庫，原始佐證都保留下來。 |
+| 3 | 要先登入、再選廠區，兩個廠的資料分開，不會混算。 |
+| 4 | 可依工程分類與金額查變更，照片影片同一視窗切換，新進同仁也看得懂。 |
+| 5 | 金額、狀態與驗收結果仍以核准報告和現場最新紀錄為準，網站要定期更新。 |
+| 6 | 網站已正式上線，業務和客戶都能用有佐證的資料說清楚工程決策。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個計算機運作時只是加權計分的公式，沒有用 AI（AI 只用在協助開發與畫面裝飾），所以說明文字不寫『AI』，改用『工具授權』。
-- 案例的限制：結果只是資源配置參考，仍須配合預算、政策與資安規範，第 5 格已呈現，不要畫成計算機決定一切。
-- 案例寫到 2～3 分鐘可取得建議，但這是單位自述的使用感受，說明文字刻意不放具體數字。
-- 畫面只用滑桿、卡片與灰色色條，不要出現數字或單位名稱；PET 包材品牌線稿只是畫面裝飾，漫畫不必畫。
-- 案例若已有封面圖或截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。
+- 這個網站運作時只是資料庫與瀏覽功能；AI 只用在協助閱讀報告、整理分類與調整文案，所以 ai_in_operation 設為 false，說明文字不寫「AI」。
+- 案例資料為內部工程報告，照片、報告、金額一律畫成灰色色條與抽象圖示，不要出現實際文字、數字、廠名或金額。
+- 兩個廠區要用不同顏色區分（例如藍與橘），ChatGPT 容易把兩個廠區畫成同一種，請檢查。
+- 限制是金額與驗收結果須以核准報告為準，且影音檔需遵守資訊安全規範，所以第 5 格強調核對與保密。
+- 本案例若已有封面圖或截圖，漫畫放在「執行成果、產生價值」後面，不取代它們。

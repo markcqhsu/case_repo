@@ -1,4 +1,4 @@
-# case-015 訂單與財務智慧分析平台（THC Report）：ChatGPT 手動製作用 prompt（瓶仔版）
+# case-015 最美發言人小工具（每日市場報告自動彙整）：ChatGPT 手動製作用 prompt（瓶仔版）
 
 規格與已完成的案例相同：6 格、橫式 3:2、同一組角色（小李、老陳、瓶仔）、同一種畫風、圖中不含任何文字（文字由網站疊上去）。
 
@@ -15,55 +15,55 @@ I uploaded the character reference sheet with three characters: Xiao Li, Lao Che
 ## 第 1 格：痛點
 
 Panel 1 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a group headquarters office. Xiao Li is surrounded by paper order sheets, folders and spreadsheet printouts in many colors and several envelopes marked by different colored coin icons, trying to combine them. A few sales staff, clearly different people in plain shirts, bring more reports. Lao Chen waits with an impatient look at a clock icon. Ping-zai is not in this panel. Mood: scattered reports, different currencies and formats, slow to combine.
+Scene: a company spokesperson office in the late afternoon. Xiao Li, acting as the spokesperson's assistant, has several browser windows open on two monitors, each showing different chart-like pages made of colored lines and grey bars, and copies figures by hand onto a paper form, looking rushed. A wall clock icon shows time pressure. Lao Chen stands at the door tapping his wrist. Ping-zai is not in this panel. Mood: many sites to check, easy to miss or mis-copy a figure.
 No text, letters, numbers or logos anywhere.
 
 ## 第 2 格：想法
 
 Panel 2 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a desk with a scanner and a laptop. Xiao Li feeds a paper order into a scanner while a PDF icon and an Excel icon appear on the monitor, both flowing into one funnel icon. Ping-zai stands on the desk watching the funnel like a guide. Lao Chen leans in with curiosity. Mood: a spark of an idea, bring all sources into one platform.
+Scene: a desk with a laptop showing a single clean page with a text box filled with grey lines and a big copy button icon. Xiao Li looks at it with relief. Ping-zai sits next to the laptop holding a small clipboard prop like a guide. Lao Chen leans in with interest. Mood: a spark of an idea, one page with a ready-made report.
 No text, letters, numbers or logos anywhere.
 
 ## 第 3 格：做法
 
 Panel 3 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a monitor showing an order upload result: a scanned order thumbnail on the left with colored highlight boxes, and extracted fields in a list of grey bars on the right, one pair marked with a small duplicate warning icon. Xiao Li compares the thumbnail and the fields carefully. Ping-zai sits beside the monitor holding a small magnifying glass prop. Mood: recognized, but check suspected duplicates.
+Scene: a stylized scene of a calendar and a clock with two time markers, a smaller afternoon marker for a currency snapshot and a later evening marker for the other data, connected by arrows to a small gear icon and a file icon storing the text. Xiao Li points at the clock while Lao Chen watches. Ping-zai stands on the desk holding a small stopwatch prop. Mood: scheduled, automatic, orderly.
 No text, letters, numbers or logos anywhere.
 
 ## 第 4 格：做法（續）
 
 Panel 4 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a dashboard on a large monitor with a bubble chart in several greens, a ranked bar list, a regional split drawn as simple colored blocks, and a currency exchange icon with a small settings gear. Xiao Li adjusts the gear setting while Lao Chen watches the charts. Ping-zai stands on the desk pointing at the biggest bubble. Mood: many angles from one dataset, exchange rate set by an administrator.
+Scene: a laptop where Xiao Li presses a refresh button, and the screen shows six small data cards in a row, five with green tick marks and one with a yellow warning triangle and grey bars, the others still showing normally. Ping-zai points at the yellow card with one arm. Lao Chen nods. Mood: refresh anytime, one failure doesn't break the others.
 No text, letters, numbers or logos anywhere.
 
 ## 第 5 格：核對與限制
 
 Panel 5 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a meeting table with a laptop showing a chart where a few bars are patterned as incomplete with a small note icon, and a finance staff member, clearly a different person with glasses, checks a printed order against the screen. Ping-zai sits on the table beside a small hand icon showing that someone must set the exchange rate manually. Xiao Li and Lao Chen discuss. Mood: careful, some data still incomplete, humans confirm.
+Scene: a desk where Xiao Li compares the report on the laptop with a printed number slip from a manual check, using a small magnifying glass, the two lists matching closely but not exactly drawn with slightly different bar lengths. A small calendar icon beside shows an oil can icon with a once-a-day sun icon. Ping-zai sits beside with a tick-shaped sign. Lao Chen reminds with a raised finger. Mood: careful, reference figures may differ slightly.
 No text, letters, numbers or logos anywhere.
 
 ## 第 6 格：成果
 
 Panel 6 of 6. Same characters and style, wide 3:2 landscape.
-Scene: a conference room where managers in business wear, clearly different people, look at a wall display of the dashboard in green tones, one pointing at a bubble in the chart. Xiao Li presents, Lao Chen smiles. Ping-zai stands on the table cheering with raised arms. Mood: shared view, core customers visible, confident discussion.
+Scene: a spokesperson's office where the spokesperson, clearly a different person in a formal suit, pastes the finished report text into a message window on a tablet to send to the chairman, shown only as a window with grey bars and a send icon. Xiao Li stands relaxed with a cup of tea. Ping-zai stands on the desk cheering. Lao Chen smiles at the door. Mood: relaxed, report ready, no more manual copying.
 No text, letters, numbers or logos anywhere.
 
 ## 每格說明文字（不用貼給 ChatGPT，之後由網站疊上去）
 
 | 格 | 正體中文 |
 |---|---|
-| 1 | 訂單與財務資料散在各業務單位，格式、幣別都不同，管理層要彙整很費工。 |
-| 2 | 把紙本、PDF 訂單與 SAP 匯出的 Excel、財報檔，都匯入同一個平台。 |
-| 3 | OCR 辨識訂單內容並建立結構化資料，疑似重複的訂單會標示出來讓人確認。 |
-| 4 | 集團總覽、區域與客戶分析一次看，金額依公司匯率設定換算後再加總。 |
-| 5 | 部分成本還沒登入時毛利率會排除並提示，匯率要手動維護，OCR 結果也要人工確認。 |
-| 6 | 管理層可即時看到集團與各單位的銷售與毛利表現，也能找出核心客戶。 |
+| 1 | 每天要開好幾個網站查大盤、股價、匯率、原油與美股，再手動抄寫排版，很容易抄錯或漏掉。 |
+| 2 | 打開一個頁面，就有當天預先組好的固定格式報告文字，可以直接複製。 |
+| 3 | 排程在每個交易日固定時間自動抓取各項資料，組成報告文字並存檔。 |
+| 4 | 需要最新資料時按『重新讀取』；某個資料源失敗，其他項目照常顯示，並標出失敗的是哪一項。 |
+| 5 | 成交量與人工查詢可能有些許落差，原油價為每日更新的參考價，資料源調整格式時也要跟著改。 |
+| 6 | 發言人不用再逐一開網站抄數字，開頁面就能拿到當日現成的報告文字。 |
 
 簡體說明由 `tools/build_zhcn.py` 自動轉換，不需另外製作。
 
 ## 與案例內容對齊的注意事項
-- 這個平台的訂單辨識有用 OCR／AI，開發也用了 Claude Code，ai_in_operation 設為 true。
-- 案例的限制很重要：成本未登入會排除毛利、匯率手動維護、OCR 需人工確認、僅限帳號權限內使用，第 5 格已呈現，不要畫成全自動。
-- 案例有列出訂單筆數、客戶數等數字，漫畫與說明刻意不放具體數字。
-- 畫面一律用色塊、泡泡與灰色色條，不要出現客戶名、金額或網址。
+- 這個小工具運作時是排程與資料抓取，沒有用 AI（AI 只用在探查資料來源、開發與除錯），所以說明文字不寫『AI』。
+- 案例的限制：成交量口徑可能與人工查詢有落差、原油為每日參考價、部分資料源非官方 API，第 5 格已呈現。
+- 不要在畫面上出現具體股價、指數或匯率數字，一律用色條與圖示表示。
+- 漫畫裡的『總裁』不畫出真人，只用一個簡單的訊息視窗表示，避免出現真實人物。
 - 案例若已有封面圖或截圖，漫畫放在『執行成果、產生價值』後面，不取代它們。
