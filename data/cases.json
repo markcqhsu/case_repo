@@ -1794,7 +1794,7 @@
         "category": [
           "管理與業務工具"
         ],
-        "unit_request": "",
+        "unit_request": "總管理處",
         "unit_owner": "數位發展部",
         "author": "徐馬克",
         "status": "",
@@ -1872,7 +1872,7 @@
         "category": [
           "Management & Business Tools"
         ],
-        "unit_request": "",
+        "unit_request": "General Administration Office",
         "unit_owner": "Digital Development Dept.",
         "author": "Mark Hsu",
         "status": "",
@@ -1950,7 +1950,7 @@
         "category": [
           "管理与业务工具"
         ],
-        "unit_request": "",
+        "unit_request": "总管理处",
         "unit_owner": "数位发展部",
         "author": "徐馬克",
         "status": "",
@@ -3317,7 +3317,8 @@
           "依現場照片標註風險位置，並產生改善前後的模擬對比圖。",
           "產出的圖像與說明，要由職安衛專業人員確認符合法規與現場，才能正式對外宣導。",
           "圖像化的教材更直觀，職安衛中心也能自己快速做出宣導教材。"
-        ]
+        ],
+        "unit_request": "職安衛中心"
       },
       "en": {
         "title": "AI-Assisted EHS Training Material Production",
@@ -3393,7 +3394,8 @@
           "Risk locations are marked on site photos, and simulated before-and-after comparison images of improvements are generated.",
           "The images and explanations produced must be confirmed by EHS professionals as consistent with regulations and the site before they can be formally used for outreach.",
           "Visual materials are more intuitive, and the EHS center can also quickly produce awareness materials on its own."
-        ]
+        ],
+        "unit_request": "Occupational Safety & Health Center"
       },
       "zh-CN": {
         "title": "AI 职安卫教育训练教材制作",
@@ -3469,7 +3471,8 @@
           "依现场照片标注风险位置，并产生改善前后的仿真对比图。",
           "产出的图像与说明，要由职安卫专业人员确认符合法规与现场，才能正式对外宣导。",
           "图像化的教材更直观，职安卫中心也能自己快速做出宣导教材。"
-        ]
+        ],
+        "unit_request": "职安卫中心"
       }
     },
     "comic": [
@@ -14635,7 +14638,7 @@
           "管理與業務工具",
           "資料整合與分析"
         ],
-        "unit_request": "",
+        "unit_request": "研發技術處",
         "unit_owner": "研發技術處",
         "author": "吳承運",
         "status": "內網正式上線，持續優化中",
@@ -14762,7 +14765,7 @@
           "Management & Business Tools",
           "Data Integration & Analysis"
         ],
-        "unit_request": "",
+        "unit_request": "R&D Technology Division",
         "unit_owner": "R&D Technology Division",
         "author": "Cheng-Yun Wu",
         "status": "Live on the intranet, under continuous improvement",
@@ -14889,7 +14892,7 @@
           "管理与业务工具",
           "数据整合与分析"
         ],
-        "unit_request": "",
+        "unit_request": "研发技术处",
         "unit_owner": "研发技术处",
         "author": "吳承運",
         "status": "内网正式上线，持续优化中",
@@ -29526,7 +29529,7 @@
           "生產與品保",
           "管理與業務工具"
         ],
-        "unit_request": "",
+        "unit_request": "海外技術處",
         "unit_owner": "海外技術處",
         "author": "張佳揚",
         "status": "已有可供測試的系統版本；正式上線與現場導入範圍待確認",
@@ -29634,7 +29637,7 @@
           "Production & QA",
           "Management & Business Tools"
         ],
-        "unit_request": "",
+        "unit_request": "Overseas Technical Division",
         "unit_owner": "Overseas Technical Division",
         "author": "Chang Chia-Yang",
         "status": "A testable version of the system exists; official go-live and the scope of on-site rollout are to be confirmed",
@@ -29742,7 +29745,7 @@
           "生产与品保",
           "管理与业务工具"
         ],
-        "unit_request": "",
+        "unit_request": "海外技术处",
         "unit_owner": "海外技术处",
         "author": "張佳揚",
         "status": "已有可供测试的系统版本；正式上线与现场导入范围待确认",
